@@ -1,4 +1,4 @@
 # Introduction
-Quick Start Guide
-Platform Architecture
-Building Software
+## Quick Start Guide
+### Platform Architecture
+# Building Software
