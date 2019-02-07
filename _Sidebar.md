@@ -1,1 +1,1 @@
-*[abc](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-User-Guide)
+*[Safari Demo User Guide](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-User-Guide)
