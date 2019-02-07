@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Install Required Hardware](https://github.com/ArrowElectronics/)
+2. [Install Required Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Install-Hardware-(Safari-Demo))
 3. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/)
 4. [Install Required Software](https://github.com/ArrowElectronics/)
 5. [Run the Demonstration](https://github.com/ArrowElectronics/)
