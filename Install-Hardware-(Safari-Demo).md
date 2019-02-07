@@ -18,4 +18,4 @@ Additional components-
 * Assemble the 3 boards as shown in the image below:
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/kit_numbered.PNG" width="800" />
 
-[**Return to Quick Start Guide Table of Contents**](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/ADRV9371-Platform-Quick-Start-Guide)
+[**Return to Quick Start Guide Table of Contents**](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-Quick-Start-Guide)
