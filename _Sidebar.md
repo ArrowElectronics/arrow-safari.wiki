@@ -1,1 +1,1 @@
-*[abc]()
+*[abc](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-User-Guide)
