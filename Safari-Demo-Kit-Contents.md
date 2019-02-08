@@ -17,4 +17,4 @@ The Safari Platform Demo is comprised of these components:
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_demo_side.jpeg" width="800" />
 
-[**Return to Quick Start Guide Table of Contents**](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+[**Return to User Guide Table of Contents**](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
