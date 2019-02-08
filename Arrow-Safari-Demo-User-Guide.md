@@ -1,6 +1,3 @@
-# Introduction
-# Table of Contents
-1. [Quick Start Guide](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-Quick-Start-Guide)
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
