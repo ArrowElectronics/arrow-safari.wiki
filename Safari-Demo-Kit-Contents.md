@@ -11,8 +11,9 @@ The Safari Platform Demo is comprised of these components:
 7. Adafruit 3290 PT100 RTD temperature probe
 8. Sensirion p/n differential pressure sensor
 ### Additional components-
-9. Linix 24VDC 3-phase brushless motor
-10. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
+9. Linix 24VDC 3-phase brushless motor with fan blade
+10. Custom ESC NA 3D printed motor mounts and fan shroud
+11. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_demo_side.jpeg" width="800" />
 
