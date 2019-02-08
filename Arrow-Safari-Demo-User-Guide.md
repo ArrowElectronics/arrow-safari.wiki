@@ -9,7 +9,4 @@
 7. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
 
 ## Introduction
-
-This Quick Start Guide describes the hardware and software setup needed to run the Example Design.
-
-In addition this Guide instructs the user how to use the example design to verify interoperability between the FPGA and the AD9371. This is done by using the IIO Oscilloscope application to generate outbound DAC waveforms that are looped back to the ADC and displayed in time or frequency domains.
+a
