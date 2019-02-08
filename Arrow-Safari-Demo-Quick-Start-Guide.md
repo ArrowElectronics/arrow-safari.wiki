@@ -1,5 +1,6 @@
 # Table of Contents
 1. [Introduction](#introduction)
+2. [Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Install-Hardware-(Safari-Demo))
 2. [Install Required Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Install-Hardware-(Safari-Demo))
 3. [Install Required Software](https://github.com/ArrowElectronics/arrow-safari/wiki/Install-Software-(Safari-Demo))
 4. [Run the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Run-Safari-Demo)
