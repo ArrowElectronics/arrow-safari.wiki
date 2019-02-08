@@ -14,6 +14,7 @@ The Safari Platform Demo is comprised of these components:
 9. Linix 24VDC 3-phase brushless motor with fan blade
 10. Custom ESC NA 3D printed motor mounts and fan shroud
 11. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
+12. Pelican case (not shown)
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_demo_side.jpeg" width="800" />
 
