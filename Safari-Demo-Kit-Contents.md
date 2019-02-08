@@ -1,4 +1,4 @@
-## Install Required Hardware
+## Hardware
 The Safari Platform Demo is comprised of these components:
 Boards-
 1. Arrow Safari multi-sensor input 96Boards mezzanine card
