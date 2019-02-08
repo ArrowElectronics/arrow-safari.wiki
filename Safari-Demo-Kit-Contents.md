@@ -9,7 +9,7 @@ The Safari Platform Demo is comprised of these components:
 ### Sensors-
 6. Analog Devices ADXL203B accelerometer eval board
 7. Adafruit 3290 PT100 RTD temperature probe
-8. Sensirion p/n differential pressure sensor
+8. Sensirion SDP816-125PA differential pressure sensor
 ### Additional components-
 9. Linix 24VDC 3-phase brushless motor with fan blade
 10. Custom ESC NA 3D printed motor mounts and fan shroud
