@@ -6,6 +6,7 @@
 4. [Run the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Run-Safari-Demo)
 5. [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
 6. [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
+7. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
 
 ## Introduction
 
