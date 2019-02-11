@@ -11,6 +11,6 @@ This section describes how to run the Safari demo software. If you encounter pro
 1.	Power up the Safari demo kit
 2.	Wait approximately 15 seconds for the demo kit to fully power up
 3.	Launch Safari GUI software
-4.	Connecting Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device.
-        a.	If there is no suitable Wi-Fi network, the demo will still function however the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
+4.	Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device.
+        a. If there is no suitable Wi-Fi network, the demo will still function however the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
 5.	Connect your laptop to the safari demo kit by plugging the attached USB cable into your laptop
