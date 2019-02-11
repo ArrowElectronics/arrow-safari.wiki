@@ -7,7 +7,7 @@ This section describes how to run the Safari demo software. If you encounter pro
 4.5 Running the Demo
 4.6 Understanding the Data
 
-# 4.1 Initial Setup
+## 4.1 Initial Setup
 1.	Power up the Safari demo kit
 2.	Wait approximately 15 seconds for the demo kit to fully power up
 3.	Launch Safari GUI software
