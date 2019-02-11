@@ -1,4 +1,4 @@
-[Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
-[Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
-[Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
-[Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
+1. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
+2. [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
+3. [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
+4. [Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
