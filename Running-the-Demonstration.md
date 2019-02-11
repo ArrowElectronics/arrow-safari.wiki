@@ -2,8 +2,8 @@ This section describes how to run the Safari demo software. If you encounter pro
 
 4.1 [Initial Setup](#initial-setup)
 4.2 [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
-4.3 Connecting the Demo Kit to Wifi
-4.4 Connecting the PC to Arrow Connect
+4.3 [Connecting the Demo Kit to WiFi](connecting-the-demo-kit-to-wifi)
+4.4 [Connecting the PC to Arrow Connect](connecting-the-pc-to-arrow-connect)
 4.5 Running the Demo
 4.6 Understanding the Data
 
@@ -39,3 +39,11 @@ a.	To disconnect from the current network or to clear out any previous Wi-Fi con
 a.	The demo kit will now attempt to connect to the specified network. In some cases, it may be necessary to reboot the Safari board in order to complete the Wi-Fi connection. If this is needed, the GUI will prompt the user to reset the device with a pop-up dialog box. If this happens, click Ok in the dialog box and then press the reset button on the Safari board. The reset button is located at the top left corner of the board near pin 1 of connector J7 and is labeled “MCU RST”.
  
 b.	If a Wi-Fi connection cannot be made on the demo kit, sensor data will be sent across the serial connection instead of to the cloud.
+
+## Connecting the PC to Arrow Connect
+1.	This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to section 7.5. Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
+a.	If the connection to Arrow Connect is successful, the Status field in the Arrow Connect section will indicate Connected and the Device Name and Device HID fields will update with values matching the demo kit.
+ 
+b.	If the connection to Arrow Connect is unsuccessful, the status field will indicate Disconnected. The most likely cause of this is that the network with restricted ports in step 7.1.4. Close the GUI, relaunch, and start again from step 7.1.1
+ 
+If problems still persist, please refer to the Troubleshooting section in the appendix.
