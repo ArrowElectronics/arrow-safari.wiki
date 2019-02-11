@@ -1,7 +1,7 @@
 ## This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
-4.1 [Initial Setup](#initial-setup)
-4.2 [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
+[Initial Setup](#initial-setup)
+[Connecting to the Demo Kit](#connecting-to-the-demo-kit)
 4.3 [Connecting the Demo Kit to WiFi](connecting-the-demo-kit-to-wifi)
 4.4 [Connecting the PC to Arrow Connect](connecting-the-pc-to-arrow-connect)
 4.5 Running the Demo
