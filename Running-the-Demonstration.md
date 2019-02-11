@@ -4,7 +4,7 @@
 2. [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
 3. [Connecting the Demo Kit to WiFi](#connecting-the-demo-kit-to-wifi)
 4. [Connecting the PC to Arrow Connect](#connecting-the-pc-to-arrow-connect)
-5. [Running the Demo](#running-the-demo)
+5. [Run the Demo](#run-the-demo)
 6. [Understanding the Data](#understanding-the-data)
 
 ## 4.1 Initial Setup
@@ -47,3 +47,36 @@ a.	If the connection to Arrow Connect is successful, the Status field in the Arr
 b.	If the connection to Arrow Connect is unsuccessful, the status field will indicate Disconnected. The most likely cause of this is that the network with restricted ports in step 7.1.4. Close the GUI, relaunch, and start again from step 7.1.1
  
 If problems still persist, please refer to the Troubleshooting section in the appendix.
+
+## Run the Demo
+1.	Navigate to the Safari Data tab in the GUI
+2.	Click the Start Demo button in the Safari section of the GUI
+ 
+3.	Click the Stop Demo button to stop the demo
+ 
+# Understanding the Data
+1.	Navigate to the Safari Data tab in the GUI to view the data
+2.	The Data Streaming Method indicates how the GUI software is receiving the data. This field will either indicate “Cloud” if data is being received from Arrow Connect via MQTT or “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
+a.	None
+ 
+b.	Cloud
+ 
+c.	Serial
+ 
+3.	When the Data Format radio button at the bottom Safari Data tab is set to Raw:
+ 
+a.	The top subplot, Channel 0 Voltage, shows the raw voltage from channel 0 of the AD7124 (accelerometer). Note the X-axis is sample number and the Y-axis is Voltage. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+ 
+b.	The next subplot, Channel 4 Voltage, shows the raw voltage from channel 4 of the AD7124 (temperature sensor). Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is Voltage regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+ 
+c.	The bottom subplot, Channel 6 Voltage, shows the raw voltage from channel 6 of the AD7124 (pressure sensor). Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is Voltage regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received.
+ 
+4.	When the Data Format radio button at the bottom Safari Data tab is set to Converted:
+ 
+a.	The top subplot, Accelerometer, shows the reading from the accelerometer. Note the X-axis is sample number and the Y-axis is acceleration measured in G’s. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+ 
+b.	The next subplot, Temperature, shows the reading from the temperature sensor. Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is temperature measured in degrees Celsius regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+ 
+c.	The bottom subplot, Pressure, shows the reading from the pressure sensor. Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is pressure measured in Pascals regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+
+
