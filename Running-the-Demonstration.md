@@ -1,4 +1,4 @@
-This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
+## This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 4.1 [Initial Setup](#initial-setup)
 4.2 [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
