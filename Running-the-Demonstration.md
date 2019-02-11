@@ -19,3 +19,23 @@ This section describes how to run the Safari demo software. If you encounter pro
 1.	In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button.
 <INSERT IMAGE. 
 2.	Wait approximately 10 seconds for the connection to complete
+## Connecting the Demo Kit to WiFi
+1.	The demo kit will attempt to connect to the last Wi-Fi network it used.
+2.	If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
+ 
+3.	If you would like to change the current network, click the Change button. If the current network is correct, skip to step 7.4.
+ 
+4.	If the demo kit cannot connect to a network or the Change button was clicked (step 7.3.3 above), the GUI will prompt for the SSID and Password of the desired network.
+a.	Demo kit could not connect to Wi-Fi
+ 
+b.	Change button clicked
+ 
+5.	Enter the SSID and Password of the network for the demo kit to connect to. This should be the same network used in step 7.1.4 above.
+ 
+a.	To disconnect from the current network or to clear out any previous Wi-Fi connections, simply leave BOTH the SSID and Password fields blank
+  
+6.	Click the Connect button.
+ 
+a.	The demo kit will now attempt to connect to the specified network. In some cases, it may be necessary to reboot the Safari board in order to complete the Wi-Fi connection. If this is needed, the GUI will prompt the user to reset the device with a pop-up dialog box. If this happens, click Ok in the dialog box and then press the reset button on the Safari board. The reset button is located at the top left corner of the board near pin 1 of connector J7 and is labeled “MCU RST”.
+ 
+b.	If a Wi-Fi connection cannot be made on the demo kit, sensor data will be sent across the serial connection instead of to the cloud.
