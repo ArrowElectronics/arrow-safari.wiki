@@ -6,10 +6,8 @@
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 6. [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 7. [Schematics](https://github.com/ArrowElectronics/arrow-safari/wiki/Schematics)
-8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Run-Safari-Demo)
-[Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
-[Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
-[Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
+8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
+
  
 ## Introduction
 a
