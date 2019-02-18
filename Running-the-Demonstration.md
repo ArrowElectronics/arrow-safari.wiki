@@ -20,7 +20,8 @@
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/7.2.1_Serial_Connect[EDITED].PNG"/>
 
 2.	Wait approximately 10 seconds for the connection to complete
-3. Selected File-> Reboot. This resets the MCU on the Meerkat board.
+3. Selected File-> Reboot. 
+4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
 ## Connecting the Demo Kit to WiFi
 1.	The demo kit will attempt to connect to the last Wi-Fi network it used.
 2.	If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
