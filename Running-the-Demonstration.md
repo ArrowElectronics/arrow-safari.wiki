@@ -16,10 +16,10 @@
 5.	Connect your laptop to the safari demo kit by plugging the attached USB cable into your laptop
 
 ## 4.2 Connecting to the Demo Kit
-1.	In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button.
+1.	In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify) 
 <INSERT IMAGE. 
 2.	Wait approximately 10 seconds for the connection to complete
-3. Selected File-> Reboot
+3. Selected File-> Reboot. This resets the MCU on the Meerkat board.
 ## Connecting the Demo Kit to WiFi
 1.	The demo kit will attempt to connect to the last Wi-Fi network it used.
 2.	If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
