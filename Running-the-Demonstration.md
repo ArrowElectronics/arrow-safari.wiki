@@ -17,7 +17,8 @@
 
 ## 4.2 Connecting to the Demo Kit
 1.	In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify) 
-<INSERT IMAGE. 
+<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/7.2.1_Serial_Connect[EDITED].PNG"/>
+
 2.	Wait approximately 10 seconds for the connection to complete
 3. Selected File-> Reboot. This resets the MCU on the Meerkat board.
 ## Connecting the Demo Kit to WiFi
