@@ -57,7 +57,7 @@ If problems still persist, please refer to the Troubleshooting section in the ap
  
 3.	Click the Stop Demo button to stop the demo
  
-# Understanding the Data
+## Understanding the Data
 1.	Navigate to the Safari Data tab in the GUI to view the data
 2.	The Data Streaming Method indicates how the GUI software is receiving the data. This field will either indicate “Cloud” if data is being received from Arrow Connect via MQTT or “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
 a.	None
