@@ -22,6 +22,7 @@
 2.	Wait approximately 10 seconds for the connection to complete
 3. Selected File-> Reboot. 
 4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
+5. Wait approximately 15 seconds for the demo kit to fully power up.
 ## Connecting the Demo Kit to WiFi
 1.	The demo kit will attempt to connect to the last Wi-Fi network it used.
 2.	If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
@@ -39,7 +40,7 @@ a.	To disconnect from the current network or to clear out any previous Wi-Fi con
   
 6.	Click the Connect button.
  
-a.	The demo kit will now attempt to connect to the specified network. In some cases, it may be necessary to reboot the Safari board in order to complete the Wi-Fi connection. If this is needed, the GUI will prompt the user to reset the device with a pop-up dialog box. If this happens, click Ok in the dialog box and then press the reset button on the Safari board. The reset button is located at the top left corner of the board near pin 1 of connector J7 and is labeled “MCU RST”.
+a.	The demo kit will now attempt to connect to the specified network. In some cases, it may be necessary to reboot the Safari board in order to complete the Wi-Fi connection. If this is needed, the GUI will prompt the user to reset the device with a pop-up dialog box. If this happens, click Ok in the dialog box and then select File-> Reboot, then press the reset button on the Safari board. The reset button is located at the top left corner of the board near pin 1 of connector J7 and is labeled “MCU RST”. Finally, Wait approximately 15 seconds for the demo kit to fully power up.
  
 b.	If a Wi-Fi connection cannot be made on the demo kit, sensor data will be sent across the serial connection instead of to the cloud.
 
