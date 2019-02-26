@@ -7,7 +7,7 @@
 5. [Run the Demo](#run-the-demo)
 6. [Understanding the Data](#understanding-the-data)
 
-## 4.1 Initial Setup
+## Initial Setup
 1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC.
 </p>
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/USB.jpeg" width="500" />
@@ -31,7 +31,7 @@ Then click 'Run anyway':
 5. Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device. If there is no suitable Wi-Fi network, the demo will still function. However, the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
 </p>
 
-## 4.2 Connecting to the Demo Kit
+## Connecting to the Demo Kit
 1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
