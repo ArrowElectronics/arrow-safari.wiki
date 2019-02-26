@@ -11,6 +11,7 @@
 1. Power up the Safari demo kit
 2. Wait approximately 15 seconds for the demo kit to fully power up
 3. Launch Safari GUI software
+</p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/windows_protect.JPG"/>
@@ -20,7 +21,7 @@ Then click 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG"/>
    </p>
 4. Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device.
-   1. If there is no suitable Wi-Fi network, the demo will still function however the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
+   If there is no suitable Wi-Fi network, the demo will still function. However, the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
 5. Connect your laptop to the safari demo kit by plugging the attached USB cable into your laptop
 
 ## 4.2 Connecting to the Demo Kit
