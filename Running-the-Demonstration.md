@@ -14,7 +14,7 @@
    </p>
 <p>
 
-2. Power up the Safari demo kit
+2. Connect the power cord and power up the Safari demo kit
 3. Wait approximately 15 seconds for the demo kit to fully power up
 4. Launch Safari GUI software
 </p>
