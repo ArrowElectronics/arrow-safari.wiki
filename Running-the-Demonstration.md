@@ -71,18 +71,30 @@
    2. If a Wi-Fi connection cannot be made on the demo kit, sensor data will be sent across the serial connection instead of to the cloud.
 
 ## Connecting the PC to Arrow Connect
-1.	This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to section 7.5. Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
-a.	If the connection to Arrow Connect is successful, the Status field in the Arrow Connect section will indicate Connected and the Device Name and Device HID fields will update with values matching the demo kit.
+1. This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to section 7.5. Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
+   a. If the connection to Arrow Connect is successful, the Status field in the Arrow Connect section will indicate Connected and the Device Name and Device HID fields will update with values matching the demo kit.
+   <p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AC_Connected.PNG"/>
+      </p>
  
-b.	If the connection to Arrow Connect is unsuccessful, the status field will indicate Disconnected. The most likely cause of this is that the network with restricted ports in step 7.1.4. Close the GUI, relaunch, and start again from step 7.1.1
+   b. If the connection to Arrow Connect is unsuccessful, the status field will indicate Disconnected. The most likely cause of this is that the network with restricted ports in step 7.1.4. Close the GUI, relaunch, and start again from step 7.1.1
+   <p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AC_Disconnected.PNG"/>
+      </p>
  
 If problems still persist, please refer to the Troubleshooting section in the appendix.
 
 ## Run the Demo
-1.	Navigate to the Safari Data tab in the GUI
-2.	Click the Start Demo button in the Safari section of the GUI
+1. Navigate to the Safari Data tab in the GUI
+2. Click the Start Demo button in the Safari section of the GUI
+<p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Start.PNG"/>
+      </p>
  
-3.	Click the Stop Demo button to stop the demo
+3. Click the Stop Demo button to stop the demo
+<p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Stop.PNG"/>
+      </p>
  
 ## Understanding the Data
 1.	Navigate to the Safari Data tab in the GUI to view the data
