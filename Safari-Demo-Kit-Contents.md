@@ -1,3 +1,6 @@
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   </p>
 ## Hardware
 The Safari Platform Demo is comprised of these components:
 ### Boards-
