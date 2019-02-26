@@ -1,9 +1,9 @@
+## The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
    </p>
 
-## Hardware
-The Safari Platform Demo is comprised of these components:
+
 ### Boards-
 1. Arrow Safari multi-sensor input 96Boards mezzanine card
 2. Novtech Meerkat 96Board
@@ -17,8 +17,9 @@ The Safari Platform Demo is comprised of these components:
 ### Additional components-
 9. Custom ESC NA 3D printed motor mounts and fan shroud
 10. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
-11. Linix 24VDC 3-phase brushless motor with fan blade
-12. Pelican case (not shown)
+11. Linix 24VDC 3-phase brushless motor
+12. Motor-mounted fan blade (not visible)
+13. Pelican case (not shown)
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_demo_side.jpeg" width="800" />
 
