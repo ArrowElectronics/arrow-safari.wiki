@@ -1,1 +1,1 @@
-* [Safari Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+* [Safari Demo User Guide Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
