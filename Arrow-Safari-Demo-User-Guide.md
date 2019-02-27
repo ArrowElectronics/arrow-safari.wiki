@@ -14,4 +14,4 @@ The Safari Demonstration Kit features Arrow Electronics’ Safari 96Boards senso
 Used in conjunction with Novtech’s ‘Meerkat’ 96Board featuring an i.MX7 MCU, this demo allows one to view the outputs from the sensors graphically on the User’s PC, either directly via an application or in an Internet browser via the ‘Arrow Connect’ web-based platform.
 This User Guide contains instructions on how to set up and install software, connect the hardware and run the demonstration.
 
-## [Next- Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
+### [Next- Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
