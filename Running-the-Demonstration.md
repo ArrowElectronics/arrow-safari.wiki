@@ -170,4 +170,6 @@ If problems still persist, please refer to the Troubleshooting section in the ap
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
       </p>
 
+### [Next-Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
+
 
