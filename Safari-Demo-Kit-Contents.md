@@ -1,4 +1,4 @@
-## The Safari Platform Demo is comprised of these components as indicated by the picture:
+### The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
    </p>
