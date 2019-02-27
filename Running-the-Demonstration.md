@@ -20,12 +20,12 @@
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
 </p>
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/windows_protect.JPG" width="700" />
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/windows_protect.JPG" width="600" />
    </p>
 <p>
 Then click 'Run anyway':
 </p>
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="700" />
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="600" />
    </p>
 <p>
 5. Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device. If there is no suitable Wi-Fi network, the demo will still function. However, the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
