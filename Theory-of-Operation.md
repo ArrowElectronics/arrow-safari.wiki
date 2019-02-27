@@ -24,3 +24,6 @@ This describes the conversion from V to g’s, degC, Pa
 5.3.1	Accelerometer
 5.3.2	RTD
 5.3.3	Pressure Sensor
+
+### [Next- Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
+
