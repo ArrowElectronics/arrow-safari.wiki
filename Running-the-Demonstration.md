@@ -7,7 +7,7 @@
 5. [Run the Demo](#run-the-demo)
 6. [Understanding the Data](#understanding-the-data)
 
-### Initial Setup
+## Initial Setup
 1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC.
 </p>
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/USB.jpeg" width="500" />
