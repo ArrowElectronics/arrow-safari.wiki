@@ -1,4 +1,4 @@
-1. [Initial Setup](#initial-setup)
+1. [Description of data flow](#description-of-data-flow)
 2. [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
 3. [Connecting the Demo Kit to WiFi](#connecting-the-demo-kit-to-wifi)
 4. [Connecting the PC to Arrow Connect](#connecting-the-pc-to-arrow-connect)
