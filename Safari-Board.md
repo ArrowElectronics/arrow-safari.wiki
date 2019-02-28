@@ -16,7 +16,7 @@ The Safari board has the following components- refer to pictures:
 4. LEDs to indicate power for both Safari and Meerkat boards
 5. 40-Pin low-speed connector
 6. Jumpers for inputs AIN15 and AIN16 to select between on-board voltage reference and external inputs
-7. Jumpers to configure resistive dividers on inputs AIN15 and AIN16
+7. Jumpers to configure resistive dividers on inputs AIN6 and AIN7
 8. Analog Devices ADP7118ARDZ-3.3-R7 3.3V Low Dropout Voltage Regulator
 9. Analog Devices ADR4525BRZ-R7 Precision 2.5V Voltage Reference
 <p align="center">
@@ -24,4 +24,5 @@ The Safari board has the following components- refer to pictures:
    </p>
 
 ### Overview
+Safari has been designed to accommodate analog sensors such as but not limited to temperature, acceleration, pressure, humidity and more, basically anything that puts out an analog voltage. Input range is 0-2.5V; additionally inputs AIN6 and AIN7 have on-board resistive divider networks which extend the input range to 0-3.3V. 
 
