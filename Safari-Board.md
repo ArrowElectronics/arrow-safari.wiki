@@ -10,7 +10,7 @@ Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface B
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
 The Safari board has the following components- refer to pictures:
-1. Analog Devices AD7124-8 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
+1. Analog Devices AD7124-8 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC </p>
 2. Analog Devices ADM1185ARMZ-1 4-Input Microprocessor Reset
 3. Screw-terminal inputs for all 16 channels and external voltage reference
 4. LEDs to indicate power for both Safari and Meerkat boards
