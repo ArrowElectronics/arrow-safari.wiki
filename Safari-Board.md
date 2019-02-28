@@ -8,13 +8,15 @@ Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface B
 ### Overview
 Safari has been designed to accommodate analog sensors such as but not limited to temperature, acceleration, pressure, humidity and more, basically anything that puts out an analog voltage. Input range is 0-2.5V; additionally inputs AIN6 and AIN7 have on-board resistive divider networks which extend the input range to 0-3.3V. 
 
+
+
 ### Components
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
 
 The Safari board has the following components- refer to diagrams:
-1. Analog Devices AD7124-8 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
+1. Analog Devices AD7124-8BBCPZ 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
 2. Analog Devices ADM1185ARMZ-1 4-Input Microprocessor Reset
 3. Screw-terminal inputs for all 16 channels and external voltage reference
 4. LEDs to indicate power for both Safari and Meerkat boards
