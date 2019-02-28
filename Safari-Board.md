@@ -3,13 +3,12 @@ Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface B
  
 ## Table of Contents
 1. [Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#components)
-2. 
+2. [Overview](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#overview)
 
-## Components
+### Components
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
-
 The Safari board has the following components- refer to pictures:
 1. Analog Devices AD7124-8 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
 2. Analog Devices ADM1185ARMZ-1 4-Input Microprocessor Reset
@@ -23,3 +22,6 @@ The Safari board has the following components- refer to pictures:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_bottom.JPG"/>
    </p>
+
+### Overview
+
