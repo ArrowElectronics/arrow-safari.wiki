@@ -15,7 +15,7 @@ Safari has been designed to accommodate analog sensors such as but not limited t
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
 
-The Safari board has the following components- refer to diagrams:
+The Safari board has the following major components- refer to diagrams:
 1. Analog Devices AD7124-8BBCPZ 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
 2. Analog Devices ADM1185ARMZ-1 4-Input Microprocessor Reset
 3. Screw-terminal inputs for all 16 channels and external voltage reference
