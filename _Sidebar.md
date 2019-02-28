@@ -7,9 +7,7 @@
 6. [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 7. [Schematics](https://github.com/ArrowElectronics/arrow-safari/wiki/Schematics)
 8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
-<p/>
-[Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
-[Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
-</p>
-[Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
-[Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
+</p/> [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Links)
+</p> [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
+</p> [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
+</p> [Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
