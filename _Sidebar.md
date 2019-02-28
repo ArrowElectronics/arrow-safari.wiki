@@ -1,5 +1,5 @@
 * [Safari Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
-* [Safari Board]()
+* [Safari Board](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 * [Safari Demo User Guide Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 2. [Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
