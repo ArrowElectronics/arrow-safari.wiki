@@ -1,3 +1,9 @@
+1. [Initial Setup](#initial-setup)
+2. [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
+3. [Connecting the Demo Kit to WiFi](#connecting-the-demo-kit-to-wifi)
+4. [Connecting the PC to Arrow Connect](#connecting-the-pc-to-arrow-connect)
+5. [Run the Demo](#run-the-demo)
+6. [Understanding the Data](#understanding-the-data)
 ## 5.1	Description of data flow-
 As mentioned previously there are 2 ways in which data can be sent from the Safari board to the user’s PC. One uses WiFi for the temperature and pressure data and the serial cable for the accelerometer data. This is useful for example if someone would like to view temperature and pressure data remotely. The other method uses the serial cable for all data.
 ### 5.1.1	Using WiFi and the Serial cable
