@@ -1,6 +1,6 @@
-5.1	Description of data flow-
+## 5.1	Description of data flow-
 As mentioned previously there are 2 ways in which data can be sent from the Safari board to the user’s PC. One uses WiFi for the temperature and pressure data and the serial cable for the accelerometer data. This is useful for example if someone would like to view temperature and pressure data remotely. The other method uses the serial cable for all data.
-5.1.1	Using WiFi and the Serial cable
+### 5.1.1	Using WiFi and the Serial cable
 When you first start up the GUI it goes through these steps:
 1.	Checks laptop system time, writes value to MCU (Meerkat)
 2.	Reads WiFi MAC address from Meerkat
@@ -9,7 +9,7 @@ When you first start up the GUI it goes through these steps:
 5.	The GUI then checks that the Meerkat ‘s WiFi network connection is operational.  If it is working, the user’s PC will display a message that it is up and running.
 6.	User can then view the data on the GUI.
 
-5.1.2	Using the Serial cable only
+### 5.1.2	Using the Serial cable only
 1.	GUI checks for WiFi connection between Meerkat and the cloud. 
 2.	As a result of no WiFi connection, all sensor data is sent serially over the UART-to-USB connection.  
 
