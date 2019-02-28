@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [Overview](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#overview)
-2. [Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#components)
+2. [Main Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#main-components)
 
 ### Overview
 Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface Board compatible with the 96Boards Mezzanine Card standards. It features Analog Devices' AD7124-8 19.2kSPS 24-bit Delta-Sigma ADC and allows the User to connect up to 8 differential analog sensors (16 single-ended). 
@@ -10,7 +10,7 @@ Safari has been designed to accommodate analog sensors such as but not limited t
 
 
 
-### Components
+### Main Components
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
