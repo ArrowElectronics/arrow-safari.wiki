@@ -55,7 +55,7 @@ For each channel-
 
 Global for all channels-
 
-7. Power level (low, medium, high)- channel sequencing- diagnostics- etc.
+7. Power level (low, medium, high)- channel sequencing- diagnostics- clock source- etc.
 
 ### AD7124-8 Block Diagram
 <p align="center">
