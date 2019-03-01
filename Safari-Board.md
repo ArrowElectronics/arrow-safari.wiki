@@ -35,18 +35,16 @@ The Safari board has the following major components- refer to diagrams:
 ### Configurability
 Safari offers a lot of flexibility for the User from both a hardware and software perspective. 
 
-#### Hardware
+### Hardware
 The board has 4 multiple-input connectors running along 3 sides. Each connector uses convenient screw-terminals for attaching sensor leads. Additionally, each connector has its own AVdd and GND connections to allow for a simpler and more streamlined layout when connecting multiple sensors. There are inputs for connecting two different external voltage references (REF1 and REF2) which can be utilized by the AD7124-8's ADC when performing conversions. 
 Jumpers JP5 and JP6 enable the User to select between the on-board precision voltage reference or an external reference for the 'REF2' inputs. Note these can also be used to connect one or two more sensors as well, since REF2+ and AIN14 share an input on the ADC, as do REF2- and AIN15.
 Jumpers JP1-4 are connected to resistive dividers which allows use of Sensors with a maximum output of either 2.5V or 3.3V on inputs AIN6 and AIN7.  
 If the User wishes to use an external supply voltage source for 5V, AVdd or IOVdd, the board has been designed to accommodate this; zero ohm resistors R61, R62 or R63 can be unsoldered and the external supply connected to TP53, TP59 and/or AVdd.
 For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement by hand soldering. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
 
-#### Software
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
-   </p>
+### Software
 The main component on Safari is the AD7124-8 Analog-to-Digital converter. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
+
 For each channel-
 1. Enable or disable, Positive and Negative input sources 
 2. Gain- selectable from 1 to 128
@@ -54,6 +52,10 @@ For each channel-
 4. Digital filter settings- type of filter, sampling rate, notch filters
 5. Voltage reference used by the ADC- internal, external- REF1, REF2, AVdd- as well as whether buffers are enabled on the + or - signals from the reference
 6. Internal current sources and bias voltages which can be sent out from the I.C., turning the input into an output source
-And more
+7. And more
+
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
+   </p>
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
