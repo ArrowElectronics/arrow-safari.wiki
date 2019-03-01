@@ -1,5 +1,5 @@
 1. [There is no WiFi network available](#there-is-no-WiFi-network-available)
-2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.]
+2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.](#I-get-an-error-message)
 3. [When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC]
 4. [The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud]
 5. [You can only see Accelerometer Data]
