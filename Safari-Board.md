@@ -57,9 +57,9 @@ Global for all channels-
 
 7. Power level (low, medium, high)- channel sequencing- diagnostics- etc.
 
+### AD7124-8 Block Diagram
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
    </p>
-AD7124-8 Block Diagram
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
