@@ -52,7 +52,9 @@ For each channel-
 4. Digital filter settings- type of filter, sampling rate, notch filters
 5. Voltage reference used by the ADC- internal, external- REF1, REF2, AVdd- as well as whether buffers are enabled on the + or - signals from the reference
 6. Internal current sources and bias voltages which can be sent out from the I.C., turning the input into an output source
-7. And more
+
+Global for all channels-
+7. Power level (low, medium, high)- channel sequencing- diagnostics- etc.
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
