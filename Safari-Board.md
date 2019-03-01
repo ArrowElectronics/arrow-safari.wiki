@@ -50,9 +50,9 @@ For each channel-
 1. Enable or disable, Positive and Negative input source selection 
 2. Gain- selectable from 1 to 128
 3. Input Buffers to allow for use of high-impedance sensors 
-4. Digital filter settings- type of filter, sampling rate, notch filters
+4. Digital filters- type of filter, sampling rate, notch filters
 5. Voltage reference used by the ADC- internal, external- REF1, REF2, AVdd- as well as whether buffers are enabled on the + or - signals from the reference
-6. Internal current sources and bias voltages which can be sent out from the I.C., turning inputs into an output sources
+6. Internal current sources and bias voltages which can be sent out from the I.C., turning inputs into output sources
 
 Global for all channels-
 
