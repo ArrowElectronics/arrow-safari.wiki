@@ -8,10 +8,6 @@ Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface B
 
 Safari has been designed to accommodate analog sensors such as but not limited to: temperature, acceleration, pressure, humidity and more- basically anything that puts out an analog voltage can be processed. Input range is 0-2.5V; additionally inputs AIN6 and AIN7 have on-board resistive divider networks which extend the input range to 0-3.3V. 
 
-
-
-
-
 ### Main Components
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
@@ -31,6 +27,8 @@ The Safari board has the following major components- refer to diagrams:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_bottom.JPG"/>
    </p>
+
+#### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 
 ### Configurability
 Safari offers a lot of flexibility for the User from both a hardware and software perspective. 
