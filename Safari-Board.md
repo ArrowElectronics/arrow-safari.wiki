@@ -44,16 +44,16 @@ For maximum configurability all surface-mount passive components (resistors, cap
 
 #### Software
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
    </p>
 The main component on Safari is the AD7124-8 Analog-to-Digital converter. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
 For each channel-
-Positive and Negative input sources 
-Gain- selectable from 1 to 128
-Input Buffers
-Digital filter settings- type of filter, sampling rate, notch filters
-Voltage reference used by the ADC- internal, external- REF1, REF2, AVdd- as well as whether buffers are enabled on the + or - signals from the reference
-Internal current sources and bias voltages which can be sent out from the I.C., turning the input into an output source
+1. Enable or disable, Positive and Negative input sources 
+2. Gain- selectable from 1 to 128
+3. Input Buffers
+4. Digital filter settings- type of filter, sampling rate, notch filters
+5. Voltage reference used by the ADC- internal, external- REF1, REF2, AVdd- as well as whether buffers are enabled on the + or - signals from the reference
+6. Internal current sources and bias voltages which can be sent out from the I.C., turning the input into an output source
 And more
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
