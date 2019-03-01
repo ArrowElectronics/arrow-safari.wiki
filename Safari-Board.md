@@ -34,6 +34,8 @@ The Safari board has the following major components- refer to diagrams:
 ### Configurability
 
 Hardware
+
+
 Software
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
