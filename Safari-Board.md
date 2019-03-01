@@ -33,10 +33,17 @@ The Safari board has the following major components- refer to diagrams:
    </p>
 
 ### Configurability
+Safari offers a lot of flexibility for the User from both a hardware and software perspective. 
 
-Hardware
+#### Hardware
+The board has 4 multiple-input connectors running along 3 sides. Each connector uses convenient screw-terminals for attaching sensor leads. Additionally, each connector has its own AVdd and GND connections to allow for a simpler and more streamlined layout. There are inputs for connecting two different external voltage references; these are used by the AD7124-8's ADC when performing conversions. 
+Jumpers JP5 and JP6 enable the User to select between the on-board precision voltage reference or an external reference for the 'REF2' inputs.
+Jumpers JP1-4 are connected to resistive dividers which allows use of Sensors with a maximum output of either 2.5V or 3.3V on inputs AIN6 and AIN7.  
+If the User wishes to use an external supply voltage source for AVdd or IOVdd, the board has been designed to accommodate this; zero ohm resistors R61, R62 or R63 can be unsoldered and the external supply connected to TP53, TP59 or AVdd.
+For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement by hand soldering. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
 
+#### Software
+The main component on Safari is the AD7124-8 Analog-to-Digital converter. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
 
-Software
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
