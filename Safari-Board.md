@@ -54,6 +54,7 @@ For each channel-
 6. Internal current sources and bias voltages which can be sent out from the I.C., turning the input into an output source
 
 Global for all channels-
+
 7. Power level (low, medium, high)- channel sequencing- diagnostics- etc.
 
 <p align="center">
