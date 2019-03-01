@@ -1,4 +1,4 @@
-1. [There is no WiFi network available](#there-is-no-WiFi-network-available)
+1. [There is no WiFi network available](#1.-there-is-no-WiFi-network-available)
 2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.](#I-get-an-error-message)
 3. [When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC](#3.)
 4. [The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud]
@@ -14,7 +14,7 @@
 14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.]
 15. [Motor control board does not spin motor when SW2 is pushed several times; the blue/green LED is lit up]
 
-#### There is no WiFi network available
+#### 1. There is no WiFi network available
 #### I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.
 #### 3. When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC
 #### The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud
