@@ -43,6 +43,9 @@ If the User wishes to use an external supply voltage source for 5V, AVdd or IOVd
 For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement by hand soldering. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
 
 #### Software
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
+   </p>
 The main component on Safari is the AD7124-8 Analog-to-Digital converter. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
 For each channel-
 Positive and Negative input sources 
