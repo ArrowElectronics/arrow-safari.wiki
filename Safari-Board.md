@@ -3,12 +3,12 @@
 2. [Main Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#main-components)
 3. [Configurability](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#configurability)
 
-### Overview
+## Overview
 Arrow Electronics' 'Safari' is a multiple-input multi-channel Sensor Interface Board compatible with the 96Boards Mezzanine Card standards. It features Analog Devices' AD7124-8 19.2kSPS 24-bit Delta-Sigma ADC and allows the User to connect up to 8 differential or 16 single-ended output analog sensors, amplify, bias, digitize and filter the signals and forward to a 96Boards-compatible MCU board, where signals can be processed and sent via WiFi to the cloud.   
 
 Safari has been designed to accommodate analog sensors such as but not limited to: temperature, acceleration, pressure, humidity and more- basically anything that puts out an analog voltage can be processed. Input range is 0-2.5V; additionally inputs AIN6 and AIN7 have on-board resistive divider networks which extend the input range to 0-3.3V. 
 
-### Main Components
+## Main Components
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_components_top.JPG"/>
    </p>
@@ -30,10 +30,10 @@ The Safari board has the following major components- refer to diagrams:
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 
-### Configurability
+## Configurability
 Safari offers a lot of flexibility for the User from both a hardware and software perspective. 
 
-### Hardware
+## Hardware
 The board has 4 multiple-input connectors running along 3 sides. Each connector uses convenient screw-terminals for attaching sensor leads. Additionally, each connector has its own AVdd and GND connections to allow for a simpler and more streamlined layout when connecting multiple sensors. 
 
 There are inputs for connecting two different external voltage references (REF1 and REF2) which can be utilized by the AD7124-8's ADC when performing conversions. Jumpers JP5 and JP6 enable the User to select between the on-board precision voltage reference or an external reference for the 'REF2' inputs. Note these can also be used to connect one or two more sensors as well, since REF2+ and AIN14 share an input on the ADC, as do REF2- and AIN15.
@@ -43,7 +43,7 @@ If the User wishes to use an external supply voltage source for 5V, AVdd or IOVd
 
 For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement using hand soldering techniques. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
 
-### Software
+## Software
 The main component on Safari is the AD7124-8 Analog-to-Digital converter- see Block Diagram taken from its datasheet. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram configurable settings include:
 
 For each channel-
@@ -63,7 +63,7 @@ Global for all channels-
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
    </p>
 
-For a full list of configuration settings refer to the 'Registers' section in the AD7124-8 datasheet which can be found by clicking [here](https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf) or going to [analog.com](https://www.analog.com).
+For a full list of configuration settings refer to the 'Registers' section in the AD7124-8 datasheet which can be found by clicking [here](https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf) or by doing a search on [analog.com](https://www.analog.com).
 
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
