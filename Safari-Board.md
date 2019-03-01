@@ -40,10 +40,10 @@ The board has 4 multiple-input connectors running along 3 sides. Each connector 
 Jumpers JP5 and JP6 enable the User to select between the on-board precision voltage reference or an external reference for the 'REF2' inputs. Note these can also be used to connect one or two more sensors as well, since REF2+ and AIN14 share an input on the ADC, as do REF2- and AIN15.
 Jumpers JP1-4 are connected to resistive dividers which allows use of Sensors with a maximum output of either 2.5V or 3.3V on inputs AIN6 and AIN7.  
 If the User wishes to use an external supply voltage source for 5V, AVdd or IOVdd, the board has been designed to accommodate this; zero ohm resistors R61, R62 or R63 can be unsoldered and the external supply connected to TP53, TP59 and/or AVdd.
-For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement by hand soldering. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
+For maximum configurability all surface-mount passive components (resistors, capacitors, inductors) are sized 0805 which is large enough for removal and replacement using hand soldering techniques. If the User wishes to modify the low-pass filter on an input for example they can do so this way.
 
 ### Software
-The main component on Safari is the AD7124-8 Analog-to-Digital converter. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
+The main component on Safari is the AD7124-8 Analog-to-Digital converter- see Block Diagram taken from its datasheet. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram taken from the datasheet, configurable settings include:
 
 For each channel-
 1. Enable or disable, Positive and Negative input sources 
@@ -60,5 +60,6 @@ Global for all channels-
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/AD7124_block_numbered.JPG"/>
    </p>
+AD7124-8 Block Diagram
 
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
