@@ -25,5 +25,5 @@ Why Python? </p>
 A: Python was used because of it's portability across platforms, allowing the Safari demo to be run on any 96Boards platform with Python support.
 
 ### [Previous- Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
-### [Next- Modifying the demo for alternate sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
+### [Next- Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors)
 ### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
