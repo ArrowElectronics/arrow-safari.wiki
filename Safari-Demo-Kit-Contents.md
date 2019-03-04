@@ -21,6 +21,6 @@
 12. Motor-mounted fan blade (not visible)
 13. Pelican case (not shown)
 
-### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 ### [Next-Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
+### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
