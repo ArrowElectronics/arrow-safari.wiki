@@ -8,7 +8,7 @@
 8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are all lit](#8)
 9. [The GUI doesn’t show any serial devices or COM ports](#9)
 10. [The GUI shows the Data Streaming Method as Cloud or Serial but no data appears](#10)
-11. [When you run the GUI the motor doesn’t spin](#11_
+11. [When you run the GUI the motor doesn’t spin](#11)
 12. [Motor doesn’t spin and the blue/green LED on Kinetis board is not lit up](#12)
 13. [Motor doesn’t spin and blue/green LED on Kinetis is lit up](#13)
 14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.](#14)
@@ -61,6 +61,7 @@ Problem: Motor control board spins motor when button SW2 on the Kinetis board is
 Solution: The control signal from the Meerkat is not reaching the Kinetis. Check that the 2 wires connecting the Meerkat to the Kinetis board are connected.
 #### 15 
 Problem: Motor control board does not spin motor, even after pushing button SW2 several times; however, the blue/green LED _is_ lit up  </p>
-Solution: 
+Solution: Board is receiving power but there is something wrong with the control instructions from the Kinetis MCU to the motor control board. Contact ESC for help. You may be able to reprogram the Kinetis board using downloadable files. 
 
+### [Previous- Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links)
 ### [Next- FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
