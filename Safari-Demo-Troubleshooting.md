@@ -4,15 +4,15 @@
 4. [The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud](#4)
 5. [I only see Accelerometer Data](#5)
 6. [I only see temperature and pressure sensor data](#6)
-7. [The setup process has been completed but the demo isn’t working as expected]
-8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are all lit]
-9. [The GUI doesn’t show any serial devices or COM ports]
-10. [The GUI shows the Data Streaming Method as Cloud or Serial but no data appears]
-11. [When you run the GUI the motor doesn’t spin]
-12. [Motor doesn’t spin and the blue/green LED on Kinetis board is not lit up]
-13. [Motor doesn’t spin and blue/green LED on Kinetis is lit up]
-14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.]
-15. [Motor control board does not spin motor, even after pushing button SW2 several times; however, the blue/green LED _is_ lit up]
+7. [The setup process has been completed but the demo isn’t working as expected](#7)
+8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are all lit](#8)
+9. [The GUI doesn’t show any serial devices or COM ports](#9)
+10. [The GUI shows the Data Streaming Method as Cloud or Serial but no data appears](#10)
+11. [When you run the GUI the motor doesn’t spin](#11_
+12. [Motor doesn’t spin and the blue/green LED on Kinetis board is not lit up](#12)
+13. [Motor doesn’t spin and blue/green LED on Kinetis is lit up](#13)
+14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.](#14)
+15. [Motor control board does not spin motor, even after pushing button SW2 several times; however, the blue/green LED _is_ lit up](#15)
 
 #### 1 
 Problem: There is no WiFi network available </p>
