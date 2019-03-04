@@ -24,6 +24,11 @@ If there is no WiFi, all sensor data goes across serial connection
 
 ### ADC Configuration Settings
 For the demonstration, the AD7124-8 has been configured as shown here:
+
+[Global Settings]
+
+[Individual Channel Settings]
+
 <INSERT A TABLE HERE>
 ### Demo Sensor Conversion Formulas
 This describes the conversion from V to g’s, degC, Pa. Note each formula is specific to the particular sensors used in the demo; conversions are done on the Meerkat board.
