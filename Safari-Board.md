@@ -46,7 +46,7 @@ For maximum configurability all surface-mount passive components (resistors, cap
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 
 ## Software
-The main component on Safari is the AD7124-8 Analog-to-Digital converter- see Block Diagram taken from its datasheet. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram configurable settings include:
+The main component on Safari is the AD7124-8 Analog-to-Digital converter- see diagram below. This is more than just a simple ADC; it offers a high level of integration, replacing many discrete components with a single I.C. As shown in the block diagram configurable settings include:
 
 For each channel-
 1. Enable or disable, Positive and Negative input source selection 
