@@ -27,12 +27,12 @@ For the demonstration, the AD7124-8 has been configured as shown here:
 
 Global Settings
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/global_config.JPG"/>
    </p>
 
 Individual Channel Settings
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/channel_config.JPG"/>
    </p>
 
 <INSERT A TABLE HERE>
