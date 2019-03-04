@@ -1,7 +1,7 @@
 1. [Description of data flow](#description-of-data-flow)
 2. [Using WiFi and the Serial cable](#Using-WiFi-and-the-Serial-cable)
 3. [Using the Serial cable only](#Using-the-Serial-cable-only)
-4. [ADC Configuration Settings](ADC-Configuration-Settings)
+4. [ADC Configuration Settings](#ADC-Configuration-Settings)
 
 ## Description of data flow-
 As mentioned previously there are 2 ways in which data can be sent from the Safari board to the user’s PC. One uses WiFi for the temperature and pressure data and the serial cable for the accelerometer data. This is useful for example if someone would like to view temperature and pressure data remotely. The other method uses the serial cable for all data.
@@ -25,9 +25,15 @@ If there is no WiFi, all sensor data goes across serial connection
 ### ADC Configuration Settings
 For the demonstration, the AD7124-8 has been configured as shown here:
 
-[Global Settings]
+Global Settings
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   </p>
 
-[Individual Channel Settings]
+Individual Channel Settings
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   </p>
 
 <INSERT A TABLE HERE>
 ### Demo Sensor Conversion Formulas
