@@ -2,7 +2,7 @@
 2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.](#2)
 3. [When I click on the ‘safari.exe’ file I get an error message saying Windows protected my PC](#3)
 4. [The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud](#4)
-5. [I only see Accelerometer Data](#5)
+5. [I only see accelerometer Data](#5)
 6. [I only see temperature and pressure sensor data](#6)
 7. [The setup process has been completed but the demo isn’t working as expected](#7)
 8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are lit up](#8)
@@ -27,7 +27,7 @@ Solution: Click on the ‘More info’ link, then click ‘Run Anyway’
 Problem: The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud </p>
 Solution: The port used for MQTT (1883) is most likely blocked/restricted on the network preventing data from being sent from the demo kit as well as data being received from Arrow Connect. Try using a different Wi-Fi network.
 #### 5 
-Problem: I only see Accelerometer Data </p>
+Problem: I only see accelerometer Data </p>
 Solution: Data from Arrow Connect is not being received by your laptop. This is most likely due to a blocked or disconnected WiFi connection. 
 To fix try one of these two methods:
 1.	Disconnect Meerkat from WiFi by clicking the ‘change’ button in the GUI. See Section 7.4 step 5a for details. 
