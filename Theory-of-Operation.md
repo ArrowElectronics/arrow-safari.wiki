@@ -2,7 +2,7 @@
 2. [Using WiFi and the Serial cable](#Using-WiFi-and-the-Serial-cable)
 3. [Using the Serial cable only](#Using-the-Serial-cable-only)
 4. [ADC Configuration Settings](#ADC-Configuration-Settings)
-5. [Sensor output conversion formulas](#Sensor-output-Conversion Formulas)
+5. [Sensor output conversion formulas](#Sensor-output-Conversion-Formulas)
 
 
 ## Description of data flow-
@@ -37,9 +37,9 @@ Individual Channel Settings
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/channel_config.JPG"/>
    </p>
 
-<INSERT A TABLE HERE>
 ### Sensor Conversion Formulas
-This describes the conversion from V to g’s, degC, Pa. Note each formula is specific to the particular sensors used in the demo; conversions are done on the Meerkat board.
+The 3 sensors used in the demonstration all output voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note each formula is specific to the particular sensors used in the demo and may not work if alternate sensors are connected.
+
 Accelerometer- ADXL203: 
 RTD (temperature)- 
 Pressure Sensor- 
