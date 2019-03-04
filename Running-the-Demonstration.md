@@ -31,6 +31,8 @@ Then click 'Run anyway':
 5. Connect your laptop to any network without restricted ports, preferably a hotspot from a mobile device. If there is no suitable Wi-Fi network, the demo will still function. However, the data will only be sent across the serial connection and not to the cloud. See section 7.6.b for more details.
 </p>
 
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+
 ## Connecting to the Demo Kit
 1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
 <p align="center">
@@ -41,6 +43,9 @@ Then click 'Run anyway':
 3. Selected File-> Reboot. 
 4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
 5. Wait approximately 15 seconds for the demo kit to fully power up.
+
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+
 ## Connecting the Demo Kit to WiFi
 1. The demo kit will attempt to connect to the last Wi-Fi network it used.
 2. If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
@@ -86,6 +91,8 @@ Then click 'Run anyway':
 
    2. If a Wi-Fi connection cannot be made on the demo kit, sensor data will be sent across the serial connection instead of to the cloud.
 
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+
 ## Connecting the PC to Arrow Connect
 1. This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to section 7.5. Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
 </p>
@@ -112,6 +119,8 @@ If problems still persist, please refer to the Troubleshooting section in the ap
 <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Stop.PNG"/>
       </p>
+
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
  
 ## Understanding the Data
 1. Navigate to the Safari Data tab in the GUI to view the data
@@ -171,7 +180,7 @@ If problems still persist, please refer to the Troubleshooting section in the ap
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
       </p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
 ### [Next-Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 ### [Previous- Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
