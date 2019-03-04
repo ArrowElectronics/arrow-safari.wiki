@@ -31,6 +31,9 @@ Accelerometer- ADXL203:
 RTD (temperature)- 
 Pressure Sensor- 
 
-
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 ### [Next- Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
+### [Previous- Theory of Operation]()
+### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+
 
