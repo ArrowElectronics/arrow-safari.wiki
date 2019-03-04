@@ -1,5 +1,7 @@
 * [Arrow Electronics](http://www.arrow.com)
-* [try this]<a href="http://www.arrow.com/" target="_blank"></a>
+* [try this] <a href="http://www.arrow.com/" target="_blank"></a>
+<a href="http://www.arrow.com/" target="_blank"></a>
+
 * [Analog Devices AD7124 Product Page](https://www.analog.com/en/products/ad7124-8.html) 
 * [Novtech Meerkat Product Page](http://www.novtech.com/meerkat)
 * [NXP FRDM-KV31F MCU board](https://www.nxp.com/support/developer-resources/evaluation-and-development-boards/freedom-development-boards/mcu-boards/freedom-development-platform-for-kinetis-kv3x-family-mcus:FRDM-KV31F?) and [FRDM-MC-LVPMSM Motor Control board](https://www.nxp.com/support/developer-resources/evaluation-and-development-boards/freedom-development-boards/mcu-boards/nxp-freedom-development-platform-for-low-voltage-3-phase-pmsm-motor-control:FRDM-MC-LVPMSM)
