@@ -32,6 +32,9 @@ Solution: Data from Arrow Connect is not being received by your laptop. This is 
 To fix try one of these two methods:
 1.	Disconnect Meerkat from WiFi by clicking the ‘change’ button in the GUI. See Section 7.4 step 5a for details. 
 2.	Connect your laptop to an unblocked network to allow for the transmission of MQTT data. 
+
+### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
+
 #### 6 
 Problem: I only see temperature and pressure sensor data </p>
 Solution: The serial cable between the User’s PC and the Meerkat has been disconnected. Temperature and pressure data is sent to the cloud and then to the user’s PC; accelerometer data is only sent across the serial cable. 
@@ -47,6 +50,9 @@ Solution: Check the Device Manager on your PC to see if the serial device is pre
 #### 10 
 Problem: The GUI shows the Data Streaming Method as Cloud or Serial but no data appears  </p>
 Solution: There is most likely a problem communicating with the Safari mezzanine card. Close the GUI software and power off the demo kit. Wait approximately 30 seconds and then restart the demo.
+
+### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
+
 #### 11 
 Problem: When I run the GUI the motor doesn’t spin  </p>
 Solution: Check Kinetis MCU board (bottom board) to see if the blue/green LED is lit up.
@@ -63,6 +69,7 @@ Solution: The control signal from the Meerkat is not reaching the Kinetis. Check
 Problem: Motor control board does not spin motor, even after pushing button SW2 several times; however, the blue/green LED _is_ lit up  </p>
 Solution: Board is receiving power but there is something wrong with the control instructions from the Kinetis MCU to the motor control board. Contact ESC for help. You may be able to reprogram the Kinetis board using downloadable files. 
 
+### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
 ### [Previous- Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links)
 ### [Next- FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
 ### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
