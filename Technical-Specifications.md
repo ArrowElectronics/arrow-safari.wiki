@@ -4,5 +4,5 @@ Inputs AIN6 and AIN7 have a resistive divider network consisting of R6A/R6B and 
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 ### [Next- Schematics](https://github.com/ArrowElectronics/arrow-safari/wiki/Schematics)
-### [Previous- Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
-### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+### [Previous- Configurability](https://github.com/ArrowElectronics/arrow-safari/wiki/configurability)
+### [Return to Home Page](https://github.com/ArrowElectronics/arrow-safari/wiki)
