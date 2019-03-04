@@ -65,3 +65,4 @@ Solution: Board is receiving power but there is something wrong with the control
 
 ### [Previous- Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links)
 ### [Next- FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
+### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
