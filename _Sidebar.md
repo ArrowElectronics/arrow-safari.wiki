@@ -1,8 +1,8 @@
 * [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
 
 * [Safari Board](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
-1. []
-2. []
+1. [Overview]
+2. [Main Components]
 3. [Configurability]
 
 * [Safari Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
