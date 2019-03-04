@@ -5,7 +5,7 @@
 5. [I only see Accelerometer Data](#5)
 6. [I only see temperature and pressure sensor data](#6)
 7. [The setup process has been completed but the demo isn’t working as expected](#7)
-8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are all lit](#8)
+8. [Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are lit up](#8)
 9. [The GUI doesn’t show any serial devices or COM ports](#9)
 10. [The GUI shows the Data Streaming Method as Cloud or Serial but no data appears](#10)
 11. [When you run the GUI the motor doesn’t spin](#11)
@@ -39,7 +39,7 @@ Solution: The serial cable between the User’s PC and the Meerkat has been disc
 Problem: The setup process has been completed but the demo isn’t working as expected </p>
 Solution: Check that all 4 LEDs on the Safari board are lit up. Check also that the blue/green LED on the Kinetis MCU board (bottom board) is lit. If one or more is unlit one of the power sources is out. Use DVM along with schematics to locate problem. 
 #### 8 
-Problem: Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are all lit  </p>
+Problem: Demo doesn’t work and all 4 Safari LEDs and the blue/green Kinetis LED are lit up  </p>
 Solution: Close the GUI software and power off the demo kit by unplugging the line cord. Wait approximately 30 seconds, plug back in and restart the demo.
 #### 9 
 Problem: The GUI doesn’t show any serial devices or COM ports  </p>
