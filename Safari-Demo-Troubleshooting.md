@@ -18,13 +18,10 @@
 Problem: There is no WiFi network available </p>
 Solution: Proceed running the demo without connecting to Wi-Fi. All the data will be received using the serial connection and can be viewed on the User’s PC.
 #### 2 
-Problem: I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.
-</p>
+Problem: I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi. </p>
 Solution: Ignore error message; demo will run locally on User’s PC.
 #### 3 
-Problem: When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC
-</p>
-
+Problem: When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC </p>
 Solution: Click on the ‘More info’ link, then click ‘Run Anyway’.
 #### 4 
 Problem: The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud
