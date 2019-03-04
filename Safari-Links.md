@@ -1,5 +1,5 @@
 * [Arrow Electronics](http://www.arrow.com)
-* [try this] <a href="http://www.arrow.com/" target="_blank"></a>
+* [try this]<a href="http://www.arrow.com/" target="_blank">does this work?</a>
 <a href="http://www.arrow.com/" target="_blank"></a>
 
 * [Analog Devices AD7124 Product Page](https://www.analog.com/en/products/ad7124-8.html) 
