@@ -2,8 +2,8 @@
 2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.](#2)
 3. [When I click on the ‘safari.exe’ file I get an error message saying Windows protected your PC](#3)
 4. [The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud](#4)
-5. [You can only see Accelerometer Data]
-6. [You can only see temperature and pressure sensor data]
+5. [I only see Accelerometer Data](#5)
+6. [I only see temperature and pressure sensor data](#6)
 7. [The setup process has been completed but the demo isn’t working as expected]
 8. [Demo doesn’t work; 4 Safari LEDs and blue/green Kinetis LED are all lit]
 9. [The GUI doesn’t show any serial devices or COM ports]
@@ -24,9 +24,9 @@ When I click on the ‘safari.exe’ file I get an error message saying Windows 
 #### 4 
 The PC and demo kit are connected to Wi-Fi but there doesn’t appear to be any data received from the cloud
 #### 5 
-You can only see Accelerometer Data
+I only see Accelerometer Data
 #### 6 
-You can only see temperature and pressure sensor data
+I only see temperature and pressure sensor data
 #### 7 
 The setup process has been completed but the demo isn’t working as expected.
 #### 8 
