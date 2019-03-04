@@ -2,6 +2,8 @@
 2. [Using WiFi and the Serial cable](#Using-WiFi-and-the-Serial-cable)
 3. [Using the Serial cable only](#Using-the-Serial-cable-only)
 4. [ADC Configuration Settings](#ADC-Configuration-Settings)
+5. [Sensor output conversion formulas](#Sensor-output-Conversion Formulas)
+
 
 ## Description of data flow-
 As mentioned previously there are 2 ways in which data can be sent from the Safari board to the user’s PC. One uses WiFi for the temperature and pressure data and the serial cable for the accelerometer data. This is useful for example if someone would like to view temperature and pressure data remotely. The other method uses the serial cable for all data.
@@ -36,7 +38,7 @@ Individual Channel Settings
    </p>
 
 <INSERT A TABLE HERE>
-### Demo Sensor Conversion Formulas
+### Sensor Conversion Formulas
 This describes the conversion from V to g’s, degC, Pa. Note each formula is specific to the particular sensors used in the demo; conversions are done on the Meerkat board.
 Accelerometer- ADXL203: 
 RTD (temperature)- 
