@@ -5,7 +5,7 @@
 2. [Main Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#main-components)
 3. [Configurability](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#configurability)
 4. [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
-5. [Schematics](https://github.com/ArrowElectronics/arrow-safari/wiki/Schematics)
+5. [Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_schematics_v1.1.pdf)
 
 * [Safari Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
