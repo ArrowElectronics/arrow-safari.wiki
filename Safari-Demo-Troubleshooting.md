@@ -14,8 +14,7 @@
 14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.]
 15. [Motor control board does not spin motor when SW2 is pushed several times; the blue/green LED is lit up]
 
-#### 1 
-There is no WiFi network available
+#### 1 There is no WiFi network available
 Solution: 
 #### 2 
 I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.
