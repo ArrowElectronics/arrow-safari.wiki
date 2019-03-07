@@ -69,6 +69,8 @@ Global for all channels-
 
 For a full list of configuration settings refer to the 'Registers' section in the AD7124-8 datasheet which can be found by clicking [here](https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf).
 
+#### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
+
 ## Technical Specifications
 Safari is compatible with the [96Boards Mezzanine Specifications](https://github.com/96boards/documentation/blob/master/mezzanine/files/mezzanine-design-guidelines.pdf)
 VCC: 5V from 96Boards provided to low-speed connector per 96Boards CE specification.
