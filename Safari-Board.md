@@ -1,5 +1,5 @@
 
-<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"  width="500" align="right" />
+<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"  width="400" align="right" />
 <br>
 
 ## Table of Contents
