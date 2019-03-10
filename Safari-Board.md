@@ -1,8 +1,7 @@
-## Table of Contents
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"  width="400" align="right" />
 <br>
 
-
+## Table of Contents
 1. [Overview](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#overview)
 2. [Main Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#main-components)
 3. [Configurability](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#configurability)
