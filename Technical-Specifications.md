@@ -2,7 +2,7 @@ Safari is compatible with the [96Boards Mezzanine Specifications](https://github
 
 https://github.com/ArrowElectronics/arrow-safari/blob/master/images/table.JPG
 
-
+https://github.com/ArrowElectronics/arrow-safari/blob/master/images/footnotes.JPG
 
 VCC: 5V from 96Boards provided to low-speed connector per 96Boards CE specification.
 LPF on each input (except for AIN2, AIN3, AIN6, AIN7) consisting of 1kohm and 0.01uF. Single-pole, -20dB/decade, BW=1/(2 x pi x 1kohm x 0.01uF)= 15.9kHz. 
