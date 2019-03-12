@@ -21,7 +21,7 @@ Safari has been designed to accommodate analog sensors such as but not limited t
 The Safari board has the following major components- refer to diagrams:
 1. Analog Devices AD7124-8BBCPZ 24-bit 16-Channel 19.2kSPS Delta-Sigma ADC
 2. Analog Devices ADM1185ARMZ-1 Quad-Input Voltage Monitor and Power Sequencer
-3. Screw-terminal inputs for all 16 channels and external voltage reference
+3. Screw-terminal inputs for all 16 channels and external voltage references
 4. LEDs to indicate power for both Safari and Meerkat boards
 5. 40-Pin low-speed connector compatible with 96Boards specifications
 6. Jumpers for inputs AIN15 and AIN16 to select between on-board voltage reference and external inputs
