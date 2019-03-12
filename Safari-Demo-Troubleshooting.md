@@ -14,11 +14,9 @@
 14. [Motor control board spins motor when button SW2 on the Kinetis board is pushed; however the GUI will not start the motor.](#14)
 15. [Motor control board does not spin motor, even after pushing button SW2 several times; however, the blue/green LED _is_ lit up](#15)
 
-#### 1 
-Problem: There is no WiFi network available </p>
+#### 1 Problem: There is no WiFi network available </p>
 Solution: Proceed running the demo without connecting to Wi-Fi. All the data will be received using the serial connection and can be viewed on the User’s PC.
-#### 2 
-Problem: I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi. </p>
+#### 2  Problem: I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi. </p>
 Solution: Ignore error message; demo will run locally on User’s PC
 #### 3 
 Problem: When I click on the ‘safari.exe’ file I get an error message saying Windows protected my PC </p>
