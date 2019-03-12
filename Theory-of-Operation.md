@@ -2,7 +2,7 @@
 2. [Using WiFi and the Serial cable](#Using-WiFi-and-the-Serial-cable)
 3. [Using the Serial cable only](#Using-the-Serial-cable-only)
 4. [ADC Configuration Settings](#ADC-Configuration-Settings)
-5. [Sensor output conversion formulas](#Sensor-output-Conversion-Formulas)
+5. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
 
 
 ## Description of data flow-
