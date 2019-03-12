@@ -13,7 +13,7 @@
 3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
 4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
-6. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
+6. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
 a. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links)
 * [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
 * [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ)
