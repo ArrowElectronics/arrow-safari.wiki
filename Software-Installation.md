@@ -1,6 +1,6 @@
 ## Download Software
 For the demonstration, the only software used is an executable file 'safari.exe' which is downloaded to the User's PC.
-The file can be found on the 'Code' tab of this Github site.
+The file can be found on the [Code](https://github.com/ArrowElectronics/arrow-safari) tab of this Github site.
 To download, click on the file name:
 </p>
 <p align="center">
