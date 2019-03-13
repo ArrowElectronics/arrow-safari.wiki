@@ -72,4 +72,5 @@ Global for all channels-
 
 For a full list of configuration settings refer to the 'Registers' section in the AD7124-8 datasheet which can be found by clicking [here](https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf).
 
+#### [Next- Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
