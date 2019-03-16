@@ -11,7 +11,7 @@
 4. NXP motor driver board
 5. SparkFun FT-231X UART-to-USB board
 ### Sensors-
-6. Analog Devices ADXL203B accelerometer eval board
+6. Analog Devices ADXL203EB accelerometer eval board
 7. Adafruit 3290 PT100 RTD temperature probe
 8. Sensirion SDP816-125PA differential pressure sensor
 ### Additional components-
