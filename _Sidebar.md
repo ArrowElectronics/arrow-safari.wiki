@@ -18,3 +18,4 @@ a. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links) <
 b. [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting) <br>
 c. [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ) <br>
 d. [Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors) <br>
+e. [Sensor Wiring Diagram](https://github.com/ArrowElectronics/arrow-safari/wiki/Sensor-Wiring-Diagram) <br>
