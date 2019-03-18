@@ -40,7 +40,16 @@ Individual Channel Settings
 ### Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note each formula is specific to the particular sensors used in the demo and may not work if alternate sensors are connected.
 
-Accelerometer- ADXL203: 
+Accelerometer- Analog Devices [ADXL203CE](https://www.analog.com/en/products/adxl203.html)
+ 
+Formula: Output= Vdd/2 +/- 620mV/g for Vdd=3.3V.
+So to convert mV to g’s, use this formula:
+Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV
+where Vmeas= output of accelerometer and Vdd=3.3V <br>
+For example, if Output=2.05V:
+Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g
+
+
 RTD (temperature)- 
 Pressure Sensor- 
 
