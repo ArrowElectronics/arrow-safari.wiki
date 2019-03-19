@@ -94,7 +94,7 @@ Then click 'Run anyway':
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
 
 ## Connecting the PC to Arrow Connect
-1. This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to section 7.5. Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
+1. This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to [Run the Demo](#run-the-demo). Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
 </p>
    a. If the connection to Arrow Connect is successful, the Status field in the Arrow Connect section will indicate Connected and the Device Name and Device HID fields will update with values matching the demo kit.
    <p align="center">
