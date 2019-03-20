@@ -5,7 +5,7 @@
 
 ### Connections from the Meerkat's UART to the FTDI UART-to-USB board
 <p align="center">
-   <img src=" "/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/FTDI_to_Meerkat_wiring.png"/>
    </p>
 
 ### Connections from Safari/Meerkat to the NXP Motor Control/MCU boards
