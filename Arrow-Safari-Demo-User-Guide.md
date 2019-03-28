@@ -6,7 +6,7 @@ The sensors are connected to the Safari board which performs signal processing a
 
 Results are viewed graphically on the User's PC using a software GUI and in the cloud using Arrow Connect and an Internet browser.  
 
-
+To borrow one of these demo kits contact Arrow's [Testdrive](https://arrowelectronics.sharepoint.com/sites/ArrowEngineering/Pages/Testdrive.aspx) department. Analog Devices FAEs contact the ESC. 
 
 # Table of Contents
 1. [Introduction](#introduction)
