@@ -1,5 +1,6 @@
 Safari is compatible with the [96Boards Mezzanine Specifications](https://github.com/96boards/documentation/blob/master/mezzanine/files/mezzanine-design-guidelines.pdf)
 
+# NOTE: INSERT UPDATED TABLE FROM SAFARI USER GUIDE V0.5 WORD DOCUMENT
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/table.JPG"/>
    </p>
