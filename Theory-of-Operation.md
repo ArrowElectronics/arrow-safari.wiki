@@ -71,7 +71,7 @@ b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 #### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
 Range: -12.5 to 125 Pascal <br> 
-Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 [see datasheet page 4, Section 3.1, Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf) <br>
+Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
 where Vmeas= output voltage of sensor, and Vdd=3.3V <br>
 Example: Let Vmeas= 875mV <br>
 Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
