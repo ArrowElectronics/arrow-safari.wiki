@@ -40,7 +40,7 @@ Individual Channel Settings
 ### Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
-#### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.analog.com/en/products/adxl203.html) <br>
+#### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
 Range: +/-1.7g <br> 
 Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
 Convert to g’s: <br>
@@ -71,8 +71,15 @@ b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 #### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
 Range: -12.5 to 125 Pascal <br> 
-Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
-where Vmeas= output voltage of sensor, and Vdd=3.3V <br>
+Formula: Differential Pressure (DP)= (190 x Aout)/Vdd – 38 (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
+where Aout= output voltage of sensor <br>
+This particular pressure sensor has an output of 90% of Vdd; for Vdd=3.3V this translates to 3.3 x 0.9= 2.97V. For this measurement we have elected to use the Safari's on-board 2.5V precision reference, so the sensor output needs to be scaled down accordingly. Using Safari's resistive dividers we attenuate the signal by 2.5/3.3.
+So the AD7124 input sees: Vin= Aout x (2.5/3.3)
+And the formula we actually use is:
+Differential Pressure (DP)= 190 x {Vin x (3.3/2.5)}/Vdd – 38
+Which, since Vdd=3.3V translates to:
+DP= 190 x Vin/2.5 - 38
+
 Example: Let Vmeas= 875mV <br>
 Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
 
