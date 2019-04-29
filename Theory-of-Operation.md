@@ -50,26 +50,45 @@ For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
-####RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
+#### RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
 Range: -200 to 550 degrees Celsius <br>
 Resistance of RTD= 100 ohms + 0.385/degC <br>
 To calculate the temperature: <br>
 a) Calculate resistance of the RTD <br>
 b) Use this value to determine the temperature <br>
-If you have the inputs configured in Unipolar mode you can use this formula: <br>
+If you have the inputs configured in Unipolar mode use this formula: <br>
 RTD= (Code x 5.11kohms)/ (2^24 × 16)   (see detailed explanation below) <br>
 Where RTD= resistance of the Resistive Temperature Device <br>
 Code= digital output of AD7124-8 A/D  <br>
-5.11kohms= value of the precision resistor connected to board <br>
+5.11kohms= value of the precision resistor connected to the board <br>
 24= number of bits of the ADC in the AD7124 <br>
 16= gain of PGA within the AD7124 <br>
 Once you calculate the value of the RTD, substitute into this equation: <br>
-Temp(degC)= (RTD-100ohms)/(0.385ohms/degC) -> Temp(degC)= (RTD-100)/0.385 <br>
-Example: Code=5862504
-a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms
-b) Temp= (111.6- 100)/0.385= 30.1degC 
+Temp(degC)= (RTD-100)/0.385 <br>
+Example: Code=5862504 <br>
+a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
+b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
-Pressure Sensor- 
+#### Pressure Sensor- 
+
+##### Details of Temperature Calculation
+
+Code=(2^N × AIN x Gain)/VREF (page 48 of datasheet, Unipolar mode) <br>
+Where Code=digital output of the ADC, N=number of bits of the ADC  <br>
+AIN= input voltage and VREF=reference voltage used by the ADC  <br>
+For our temperature measurement, input AIN= voltage drop measured across the RTD (let’s call this VRTD),  <br>
+and reference voltage VREF=voltage drop measured across the external precision resistor RREF.  <br>
+Substituting VRTD for AIN and rearranging we have:  <br>
+Code= (2N × Gain) x VRTD/VREF  <br>
+For our test we are putting the same 500uA through both the RTD and the reference resistor. So the ratio  <br>
+VRTD/VREF= (RTD x Itest)/( RREF x Itest)= R(RTD)/RREF  <br>
+Substituting R(RTD)/ RREF for V(RTD)/VREF we have:  <br>
+Code= (2^N × Gain) x R(RTD)/ RREF  <br>
+
+Rearranging in terms of RTD:  <br>
+R(RTD)= (Code x RREF)/ (2^N × Gain)
+Since we know the values of RREF (5.11kohms), N(24 bit ADC) and Gain(16), by reading the Code we can solve for R(RTD):  <br>
+RTD= (Code x 5.11kohms)/ (224 × 16)  <br>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 ### [Next- Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
