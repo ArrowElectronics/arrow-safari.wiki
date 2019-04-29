@@ -40,28 +40,34 @@ Individual Channel Settings
 ### Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
-Accelerometer- [Analog Devices ADXL203CE](https://www.analog.com/en/products/adxl203.html) <br>
+#### Accelerometer- [Analog Devices ADXL203CE](https://www.analog.com/en/products/adxl203.html) <br>
 Range: +/-1.7g <br> 
-Formula: Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
-So to convert to g’s, use this formula: <br>
+Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
+Convert to g’s: <br>
 Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV <br>
-where Vmeas= output of accelerometer and Vdd=3.3V <br> <br>
+where Vmeas= output of accelerometer and Vdd=3.3V <br>
 For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
-RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
+####RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
 Range: -200 to 550 degrees Celsius <br>
-Resistance of RTD: RTD = 100 ohms + 0.385/degC <br>
-To calculate the temperature we first: a) calculate resistance of the RTD; b) use this value to determine the temperature <br>
-If you have the inputs configured in Unipolar mode you can use this formula:
-R(RTD)= (Code x 5.11kohms)/ (2^24 × 16)   (see detailed explanation below)
-Where R(RTD)= resistance of the Resistive Temperature Device and
-Code= digital output of AD7124-8 A/D
-Once you have the value of the RTD, substitute into this equation: <br>
+Resistance of RTD= 100 ohms + 0.385/degC <br>
+To calculate the temperature: <br>
+a) Calculate resistance of the RTD <br>
+b) Use this value to determine the temperature <br>
+If you have the inputs configured in Unipolar mode you can use this formula: <br>
+RTD= (Code x 5.11kohms)/ (2^24 × 16)   (see detailed explanation below) <br>
+Where RTD= resistance of the Resistive Temperature Device <br>
+Code= digital output of AD7124-8 A/D  <br>
+5.11kohms= value of the precision resistor connected to board <br>
+24= number of bits of the ADC in the AD7124 <br>
+16= gain of PGA within the AD7124 <br>
+Once you calculate the value of the RTD, substitute into this equation: <br>
 Temp(degC)= (RTD-100ohms)/(0.385ohms/degC) -> Temp(degC)= (RTD-100)/0.385 <br>
-
-
+Example: Code=5862504
+a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms
+b) Temp= (111.6- 100)/0.385= 30.1degC 
 
 Pressure Sensor- 
 
