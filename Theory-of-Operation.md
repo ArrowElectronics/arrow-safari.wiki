@@ -57,12 +57,12 @@ To calculate the temperature: <br>
 a) Calculate resistance of the RTD <br>
 b) Use this value to determine the temperature <br>
 If you have the inputs configured in Unipolar mode use this formula: <br>
-RTD= (Code x 5.11kohms)/ (2^24 × 16)   (see detailed explanation below) <br>
+RTD= (Code x 5.11kohms)/ (2^24 × 16)  [click for detailed explanation](#Details-of-Temperature-Calculation) <br>
 Where RTD= resistance of the Resistive Temperature Device <br>
 Code= digital output of AD7124-8 A/D  <br>
 5.11kohms= value of the precision resistor connected to the board <br>
 24= number of bits of the ADC in the AD7124 <br>
-16= gain of PGA within the AD7124 <br>
+16= gain setting of PGA within the AD7124 <br>
 Once you calculate the value of the RTD, substitute into this equation: <br>
 Temp(degC)= (RTD-100)/0.385 <br>
 Example: Code=5862504 <br>
