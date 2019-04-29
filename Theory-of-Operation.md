@@ -40,7 +40,7 @@ Individual Channel Settings
 ### Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
-#### Accelerometer- [Analog Devices ADXL203CE](https://www.analog.com/en/products/adxl203.html) <br>
+#### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.analog.com/en/products/adxl203.html) <br>
 Range: +/-1.7g <br> 
 Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
 Convert to g’s: <br>
@@ -50,7 +50,7 @@ For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
-#### RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
+#### RTD (motor temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
 Range: -200 to 550 degrees Celsius <br>
 Resistance of RTD= 100 ohms + 0.385/degC <br>
 To calculate the temperature: <br>
@@ -69,7 +69,20 @@ Example: Code=5862504 <br>
 a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
-#### Pressure Sensor- 
+#### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
+Range: -12.5 to 125 Pascal <br> 
+Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 <br>
+where Vmeas= output voltage of sensor, and Vdd=3.3V <br>
+
+
+Output(V)=  for Vdd=3.3V <br>
+Convert to g’s: <br>
+Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV <br>
+where Vmeas= output of accelerometer and Vdd=3.3V <br>
+For example, if Output=2.05V: <br>
+Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
+
+
 
 ##### Details of Temperature Calculation
 
