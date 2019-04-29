@@ -51,7 +51,18 @@ Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
 RTD (temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
-Range: 
+Range: -200 to 550 degrees Celsius <br>
+Resistance of RTD: RTD = 100 ohms + 0.385/degC <br>
+To calculate the temperature we first: a) calculate resistance of the RTD; b) use this value to determine the temperature <br>
+If you have the inputs configured in Unipolar mode you can use this formula:
+R(RTD)= (Code x 5.11kohms)/ (2^24 × 16)   (see detailed explanation below)
+Where R(RTD)= resistance of the Resistive Temperature Device and
+Code= digital output of AD7124-8 A/D
+Once you have the value of the RTD, substitute into this equation: <br>
+Temp(degC)= (RTD-100ohms)/(0.385ohms/degC) -> Temp(degC)= (RTD-100)/0.385 <br>
+
+
+
 Pressure Sensor- 
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
