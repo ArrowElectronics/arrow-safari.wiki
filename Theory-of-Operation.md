@@ -71,17 +71,10 @@ b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 #### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
 Range: -12.5 to 125 Pascal <br> 
-Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 <br>
+Formula: Differential Pressure (DP)= (190 x Vmeas)/Vdd – 38 [see datasheet page 4, Section 3.1, Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf) <br>
 where Vmeas= output voltage of sensor, and Vdd=3.3V <br>
-
-
-Output(V)=  for Vdd=3.3V <br>
-Convert to g’s: <br>
-Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV <br>
-where Vmeas= output of accelerometer and Vdd=3.3V <br>
-For example, if Output=2.05V: <br>
-Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
-
+Example: Let Vmeas= 875mV <br>
+Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
 
 
 ##### Details of Temperature Calculation
@@ -92,15 +85,15 @@ AIN= input voltage and VREF=reference voltage used by the ADC  <br>
 For our temperature measurement, input AIN= voltage drop measured across the RTD (let’s call this VRTD),  <br>
 and reference voltage VREF=voltage drop measured across the external precision resistor RREF.  <br>
 Substituting VRTD for AIN and rearranging we have:  <br>
-Code= (2N × Gain) x VRTD/VREF  <br>
+Code= (2^N × Gain) x VRTD/VREF  <br>
 For our test we are putting the same 500uA through both the RTD and the reference resistor. So the ratio  <br>
 VRTD/VREF= (RTD x Itest)/( RREF x Itest)= R(RTD)/RREF  <br>
-Substituting R(RTD)/ RREF for V(RTD)/VREF we have:  <br>
-Code= (2^N × Gain) x R(RTD)/ RREF  <br>
+Substituting RTD/RREF for VRTD/VREF we have:  <br>
+Code= (2^N × Gain) x RTD/RREF  <br>
 
 Rearranging in terms of RTD:  <br>
-R(RTD)= (Code x RREF)/ (2^N × Gain)
-Since we know the values of RREF (5.11kohms), N(24 bit ADC) and Gain(16), by reading the Code we can solve for R(RTD):  <br>
+RTD= (Code x RREF)/ (2^N × Gain)
+Since we know the values of RREF (5.11kohms), N(24 bit ADC) and Gain(16), by reading the Code we can solve for RTD:  <br>
 RTD= (Code x 5.11kohms)/ (224 × 16)  <br>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
