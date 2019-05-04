@@ -83,7 +83,7 @@ DP= 190 x Vin/2.5 - 38
 Example: Let Vmeas= 875mV <br>
 Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
 
-
+--------------------------------------------------
 ##### Details of Temperature Calculation
 
 Code=(2^N × AIN x Gain)/VREF (page 48 of datasheet, Unipolar mode) <br>
