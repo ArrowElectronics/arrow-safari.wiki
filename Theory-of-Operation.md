@@ -65,7 +65,7 @@ Code= digital output of AD7124-8 A/D  <br>
 24= number of bits of the ADC in the AD7124 <br>
 16= gain setting of PGA within the AD7124 <br>
 Once you calculate the value of the RTD, substitute into this equation: <br>
-**Temp(degC)= (RTD-100)/0.385 ** <br> <br>
+**Temp(degC)= (RTD-100)/0.385** <br> <br>
 Example: Code=5862504 <br>
 a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
