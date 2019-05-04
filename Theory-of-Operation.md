@@ -43,9 +43,9 @@ The 3 sensors used in the demonstration all output analog voltages. Conversion f
 #### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
 Range: +/-1.7g <br> 
 Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
-Convert to g’s: <br>
-Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV <br>
-where Vmeas= output of accelerometer and Vdd=3.3V <br>
+**Convert to g’s: <br>**
+**Acceleration(g)= (Vmeas-Vdd/2) x 1g/620mV** <br>
+where Vmeas= output of accelerometer and Vdd=3.3V <br> <br>
 For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
@@ -57,28 +57,32 @@ To calculate the temperature: <br>
 a) Calculate resistance of the RTD <br>
 b) Use this value to determine the temperature <br>
 If you have the inputs configured in Unipolar mode use this formula: <br>
-RTD= (Code x 5.11kohms)/ (2^24 × 16)  [click for detailed explanation](#Details-of-Temperature-Calculation) <br>
-Where RTD= resistance of the Resistive Temperature Device <br>
+**RTD= (Code x 5.11kohms)/ (2^24 × 16)**  [click for detailed explanation](#Details-of-Temperature-Calculation) <br>
+Where  <br>
+RTD= resistance of the Resistive Temperature Device <br>
 Code= digital output of AD7124-8 A/D  <br>
 5.11kohms= value of the precision resistor connected to the board <br>
 24= number of bits of the ADC in the AD7124 <br>
 16= gain setting of PGA within the AD7124 <br>
 Once you calculate the value of the RTD, substitute into this equation: <br>
-Temp(degC)= (RTD-100)/0.385 <br>
+**Temp(degC)= (RTD-100)/0.385 ** <br> <br>
 Example: Code=5862504 <br>
 a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 #### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
 Range: -12.5 to 125 Pascal <br> 
-Formula: Differential Pressure (DP)= (190 x Aout)/Vdd – 38 (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
-where Aout= output voltage of sensor <br>
-This particular pressure sensor has an output of 90% of Vdd; for Vdd=3.3V this translates to 3.3 x 0.9= 2.97V. For this measurement we have elected to use the Safari's on-board 2.5V precision reference, so the sensor output needs to be scaled down accordingly. Using Safari's resistive dividers we attenuate the signal by 2.5/3.3.
-So the AD7124 input sees: Vin= Aout x (2.5/3.3)
-And the formula we actually use is:
-Differential Pressure (DP)= 190 x {Vin x (3.3/2.5)}/Vdd – 38
-Which, since Vdd=3.3V translates to:
-DP= 190 x Vin/2.5 - 38
+Differential Pressure (DP)= (190 x Aout)/Vdd – 38  <br>
+where Aout= output voltage of sensor (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
+This particular pressure sensor has an output of 90% of Vdd; for Vdd=3.3V this translates to 3.3 x 0.9= 2.97V. For this measurement we have elected to use the Safari's on-board 2.5V precision reference, so the sensor output needs to be scaled down accordingly. Using Safari's on-board resistive dividers R6A, R6B and R6C we remove jumper JP1 and connect jumper JP2 to attenuate the signal by 2.5/3.3. <br>
+So the AD7124 input sees: Vin= Aout x (2.5/3.3) <br>
+Where <br>
+Aout= output of sensor and <br>
+Vin= input to AD7124 after the resistive divider <br>
+And the formula used by the Meerkat to calculate pressure is: <br>
+Differential Pressure (DP)= 190 x {Vin x (3.3/2.5)}/Vdd – 38  <br>
+Since Vdd=3.3V this translates to: <br>
+**DP= 190 x Vin/2.5 - 38** <br> <br>
 
 Example: Let Vmeas= 875mV <br>
 Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
