@@ -37,6 +37,8 @@ Individual Channel Settings
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/channel_config.JPG"/>
    </p>
 
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
+
 ### Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
