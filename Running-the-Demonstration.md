@@ -16,7 +16,7 @@
 
 2. Connect the power cord and power up the Safari demo kit
 3. Wait approximately 15 seconds for the demo kit to fully power up
-4. Launch Safari GUI software by clicking on file 'safari.exe'
+4. Launch Safari GUI software by clicking on file 'safari.exe'. Note: it can take up to 30 seconds for this to open.
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
 </p>
