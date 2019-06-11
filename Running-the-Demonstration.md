@@ -48,6 +48,7 @@ Then click 'Run anyway':
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
 
 ## Connecting the Demo Kit to WiFi
+Note: This demo can be run in one of two modes- either with or without a WiFi connection. To use the WiFi connection continue reading. If not skip to [Run the Demo](#run-the-demo). Your laptop will automatically connect to Arrow Connect using credentials read from the demo kit during step 2.
 1. The demo kit will attempt to connect to the last Wi-Fi network it used.
 2. If the demo kit successfully connects to a network, the Status field in the Wi-Fi section will update to "Connected", and the SSID and IP Address fields will show the current network settings
 <p align="center">
