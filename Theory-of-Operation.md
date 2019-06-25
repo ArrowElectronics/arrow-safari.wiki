@@ -24,7 +24,7 @@ Accelerometer goes directly across UART serial connection to PC
 RTD and Pressure Sensor goes across WiFi to Arrow Connect, back to user’s PC 
 If there is no WiFi, all sensor data goes across serial connection
 
-### ADC Configuration Settings
+## ADC Configuration Settings
 For the demonstration, the AD7124-8 has been configured as shown here:
 
 Global Settings
@@ -39,10 +39,10 @@ Individual Channel Settings
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 
-### Sensor Conversion Formulas
+## Sensor Conversion Formulas
 The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
-#### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
+### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
 Range: +/-1.7g <br> 
 Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
 **Convert to g’s: <br>**
@@ -52,7 +52,7 @@ For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
-#### RTD (motor temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
+### RTD (motor temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
 Range: -200 to 550 degrees Celsius <br>
 Resistance of RTD= 100 ohms + 0.385/degC <br>
 To calculate the temperature: <br>
@@ -72,7 +72,7 @@ Example: Code=5862504 <br>
 a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
-#### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
+### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
 Range: -12.5 to 125 Pascal <br> 
 Differential Pressure (DP)= (190 x Aout)/Vdd – 38  <br>
 where Aout= output voltage of sensor (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
@@ -90,7 +90,7 @@ Example: Let Vmeas= 875mV <br>
 Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
 
 --------------------------------------------------
-##### Details of Temperature Calculation
+### Details of Temperature Calculation
 
 Code=(2^N × AIN x Gain)/VREF (page 48 of datasheet, Unipolar mode) <br>
 Where Code=digital output of the ADC, N=number of bits of the ADC  <br>
