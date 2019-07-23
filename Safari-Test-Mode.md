@@ -5,4 +5,5 @@ Jumper for JP5 is across pins 2-3 and jumper for JP6 is across pins 1-2 to allow
 
 Connect a 2.5V precision voltage between input pins REFIN1+ and AVdd.
 
-When running in test mode the voltages on all 16 inputs are displayed simultaneously For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
+When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
+For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
