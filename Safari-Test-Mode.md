@@ -11,4 +11,4 @@ For details on the registers see On-Chip Registers starting on page 78 of the AD
 ## Troubleshooting
 Q: The screen says I am connected to the COM port but when I hit 'Start Test' nothing happens </p>
 
-A: Check that microSD card is properly inserted into the Meerkat board. If not, stop test, disconnect from COM port, insert card, reconnect and rerun test. 
+A: Check that microSD card is properly inserted into the Meerkat board. If not, stop test, disconnect from COM port, exit out of 'safari_text.exe' GUI, unplug Meerkat from power supply. Insert microSD card, plug p/s back in, start up safari.exe, reconnect to COM port and rerun test. 
