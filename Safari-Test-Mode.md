@@ -7,3 +7,7 @@ Connect a 2.5V precision voltage between input pins REFIN1+ and AVdd.
 
 When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
+
+## Troubleshooting
+Q: The screen says I am connected to the COM port but when I hit 'Start Test' nothing happens
+A: Check that microSD card is properly inserted into the Meerkat board. If not, stop test, disconnect from COM port, insert card, reconnect and rerun test. 
