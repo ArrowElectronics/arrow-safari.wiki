@@ -1,26 +1,14 @@
 1. [Description of data flow](#description-of-data-flow)
-2. [Using WiFi and the Serial cable](#Using-WiFi-and-the-Serial-cable)
-3. [Using the Serial cable only](#Using-the-Serial-cable-only)
-4. [ADC Configuration Settings](#ADC-Configuration-Settings)
-5. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
+2. [ADC Configuration Settings](#ADC-Configuration-Settings)
+3. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
 
 
 ## Description of data flow-
-As mentioned previously there are 2 ways in which data can be sent from the Safari board to the user’s PC. One uses WiFi for the temperature and pressure data and the serial cable for the accelerometer data. This is useful for example if someone would like to view temperature and pressure data remotely. The other method uses the serial cable for all data.
-### Using WiFi and the Serial cable
-When you first start up the GUI it goes through these steps:
-1.	Checks laptop system time, writes value to MCU (Meerkat)
-2.	Reads WiFi MAC address from Meerkat
-3.	This is then converted into a device name and device UID (unique identifier).
-4.	The GUI will search Arrow Connect for the UID of your particular demo unit. It will then establish an MQTT connection between the User’s PC and Arrow Connect.
-5.	The GUI then checks that the Meerkat ‘s WiFi network connection is operational.  If it is working, the user’s PC will display a message that it is up and running.
-6.	User can then view the data on the GUI.
 
-### Using the Serial cable only
-1.	GUI checks for WiFi connection between Meerkat and the cloud. 
-2.	As a result of no WiFi connection, all sensor data is sent serially over the UART-to-USB connection.  
+All Sensors feed LPF which is present on each input on board prior to being input to the AD7124-8. Each of the 8 inputs (16 single-ended) goes into a MUX where one input is selected at a time to go to the ADC. The AD7124 provides analog signal conditioning via a PGA as well as a pre-charge buffer. Note this buffer is present on the B-grade only; this is why it was selected for Safari. The analog signal now enters the 24-bit Sigma-Delta ADC where output is converted to digital and digital filtering (user-selectable) is applied. From here the parallel digital data is serialized and sent out a SPI interface to the host board, which for Safari is the Meerkat 96Board.
+On the Meerkat, 
 
-Accelerometer goes directly across UART serial connection to PC
+directly across UART serial connection to PC
 RTD and Pressure Sensor goes across WiFi to Arrow Connect, back to user’s PC 
 If there is no WiFi, all sensor data goes across serial connection
 
