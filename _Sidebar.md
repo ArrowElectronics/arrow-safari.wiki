@@ -9,7 +9,7 @@
 
 ###  [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
 
-### [Safari Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+### [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 2. [Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
 3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
