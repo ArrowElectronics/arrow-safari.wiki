@@ -5,6 +5,7 @@ Welcome to the arrow-safari wiki.
 To access desired pages click below or links to the right
 ## [Safari Board](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 ## [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
+## [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 ## [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 
 <p align="center">
