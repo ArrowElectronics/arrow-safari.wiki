@@ -12,7 +12,7 @@ Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enabl
 |JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference
 |JP6|across pins 3-4|enables negative output (GND) from precision voltage reference
 
-When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
+When running in test mode the voltages on all 16 inputs are displayed simultaneously. Voltage displayed for inputs IN0-IN5 and IN8-IN13 should all be 2.5V. Voltage displayed for inputs IN6 and IN7 should both be 1.894V 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
 
 ## Troubleshooting
