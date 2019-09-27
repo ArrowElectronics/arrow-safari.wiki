@@ -10,7 +10,7 @@ Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enabl
 |JP3|off|bypasses 32k resistor R7A when on
 |JP4|on|enables resistive divider on input IN7
 |JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference
-|JP6|on|enables negative output (GND) from precision voltage reference
+|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference
 
 When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
