@@ -3,7 +3,7 @@ Before running in Test mode, make sure jumpers are set as follows:
 JP1 and JP3 on, JP2 and JP4 off;
 Jumper for JP5 is across pins 2-3 and jumper for JP6 is across pins 1-2 to allow access to IN14 and IN15 inputs 
 
-Connect a 2.5V precision voltage between input pins REFIN1+ and AVdd.
+Connect a 2.5V precision voltage between input pins REFIN1+ and AGND.
 
 When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
