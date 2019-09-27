@@ -1,9 +1,16 @@
 The Safari board's 16 inputs IN0-IN15 can be quickly tested by using the program 'safari_test.exe'. 
 Before running in Test mode, make sure jumpers are set as follows: 
-JP1 and JP3 on, JP2 and JP4 off;
-Jumper for JP5 is across pins 2-3 and jumper for JP6 is across pins 1-2 to allow access to IN14 and IN15 inputs 
+JP1 and JP3 off, JP2 and JP4 on;
+Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enable the on-board precision voltage reference for the ADC. 
 
-Connect a 2.5V precision voltage between input pins REFIN1+ and AGND.
+|Jumper|Settings| Description
+-------|--------|-------------
+|JP1|off|bypasses 32k resistor R6A when on
+|JP2|on|enables resistive divider on input IN6
+|JP3|off|bypasses 32k resistor R7A when on
+|JP4|on|enables resistive divider on input IN7
+|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference
+|JP6|on|enables negative output (GND) from precision voltage reference
 
 When running in test mode the voltages on all 16 inputs are displayed simultaneously. 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
