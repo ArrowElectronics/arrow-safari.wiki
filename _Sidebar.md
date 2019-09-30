@@ -7,9 +7,7 @@
 * [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 * [Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_schematics_v1.1.pdf)
 
-###  [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
 ### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
-
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 2. [Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
 3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
@@ -21,4 +19,5 @@ b. [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safar
 c. [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ) <br>
 d. [Modifying the Demo for Alternate Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-for-Alternate-Sensors) <br>
 e. [Demo Wiring Diagrams](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Wiring-Diagrams) <br>
+###  [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
 ### [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
