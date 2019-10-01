@@ -22,5 +22,5 @@
 13. Pelican case (not shown)
 
 ### [Next-Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
-### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
+### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo#introduction)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
