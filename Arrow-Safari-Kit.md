@@ -10,17 +10,17 @@ RTD
 
 
 ### Boards-
-1. Arrow Safari multi-sensor input 96Boards mezzanine card
-2. Novtech Meerkat 96Board and power supply
-3. SparkFun FT-231X UART-to-USB board
+Arrow Safari multi-sensor input 96Boards mezzanine card
+Novtech Meerkat 96Board and power supply
 
 ### Sensors-
-6. Analog Devices ADXL203EB accelerometer eval board
-7. Adafruit 3290 PT100 RTD temperature probe
+Analog Devices ADXL203EB accelerometer eval board
+Adafruit 3290 PT100 RTD temperature probe
 
 #### Also-
-8. Precision 5.11kohm resistor 1/4W through-hole mount
-9. Jumper wires for connecting RTD
-10. microSD card pre-programmed with code for Safari customer demo?
+UART-to-USB cable (required to run the customer Graphical User Interface [GUI])
+Precision 5.11kohm resistor 1/4W through-hole mount
+Jumper wires for connecting RTD
+microSD card pre-programmed with code for Safari customer demo?
 
 #### Go to [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
