@@ -5,7 +5,7 @@ Analog Devices ADXL203EB accelerometer eval board
 RTD
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
-   <img src="/images/Kit_numbered.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
    </p>
 
 
