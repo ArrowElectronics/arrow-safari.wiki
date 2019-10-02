@@ -17,7 +17,3 @@ RTD
 ### Sensors-
 6. Analog Devices ADXL203EB accelerometer eval board
 7. Adafruit 3290 PT100 RTD temperature probe
-
-### [Next-Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
-### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo#introduction)
-### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
