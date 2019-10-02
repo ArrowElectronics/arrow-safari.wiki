@@ -7,8 +7,8 @@ Results are viewed graphically on the User's PC using a software GUI.
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Customer-Demo-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
-4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
+4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 6. [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 7. [Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_schematics_v1.1.pdf)
