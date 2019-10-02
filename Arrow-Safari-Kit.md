@@ -18,4 +18,9 @@ RTD
 6. Analog Devices ADXL203EB accelerometer eval board
 7. Adafruit 3290 PT100 RTD temperature probe
 
+#### Also-
+8. Precision 5.11kohm resistor 1/4W through-hole mount
+9. Jumper wires for connecting RTD
+10. microSD card pre-programmed with code for Safari customer demo?
+
 #### Go to [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
