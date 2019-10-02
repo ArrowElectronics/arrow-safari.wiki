@@ -11,11 +11,10 @@
 
 ### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo#introduction)
-2. [Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Customer-Demo-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
-4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
-5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
-6. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
+2. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
+3. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+4. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
+5. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
 a. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links) <br>
 b. [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting) <br>
 c. [Frequently Asked Questions](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-FAQ) <br>
