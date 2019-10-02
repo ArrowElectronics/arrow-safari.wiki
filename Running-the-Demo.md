@@ -1,19 +1,19 @@
 ### This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 1. [Initial Setup](#initial-setup)
-2. [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
+2. [Connecting PC to the Demo Kit](#connecting-to-the-demo-kit)
 3. [Run the Demo](#run-the-demo)
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC.
+1. Connect the included USB-to-UART cable between connector ? on the Meerkat board and any available port on your PC.
 </p>
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/USB.jpeg" width="500" />
+   <img src="" width="500" />
    </p>
 <p>
 
-2. Connect the power cord and power up the Safari demo kit
-3. Wait approximately 15 seconds for the demo kit to fully power up
+2. Connect the 12V power supply to the Meerkat board. Or connected a USB cable from the Meerkat to your PC.
+3. Wait approximately 15 seconds for the Meerkat to fully boot.
 4. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
@@ -30,7 +30,7 @@ Then click 'Run anyway':
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 
-## Connecting to the Demo Kit
+## Connecting PC to the Demo Kit
 1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
@@ -89,11 +89,6 @@ Then click 'Run anyway':
    2. The next subplot, Channel 4 Voltage, shows the raw voltage from channel 4 of the AD7124 (temperature sensor). Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is Voltage regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.PNG"/>
-      </p>
- 
-   3. The bottom subplot, Channel 6 Voltage, shows the raw voltage from channel 6 of the AD7124 (pressure sensor). Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is Voltage regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received.
-   <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_6_Voltage.PNG"/>
       </p>
  
 4. When the Data Format radio button at the bottom Safari Data tab is set to Converted:
