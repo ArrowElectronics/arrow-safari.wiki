@@ -28,7 +28,7 @@ Then click 'Run anyway':
    </p>
 <p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 
 ## Connecting to the Demo Kit
 1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
@@ -41,7 +41,7 @@ Then click 'Run anyway':
 4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
 5. Wait approximately 15 seconds for the demo kit to fully power up.
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 
 
 ## Run the Demo
@@ -56,7 +56,7 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Stop.PNG"/>
       </p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
  
 ## Understanding the Data
 1. Navigate to the Safari Data tab in the GUI to view the data
@@ -116,7 +116,7 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
       </p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 ### [Next-Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 ### [Previous- Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
