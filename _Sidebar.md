@@ -26,8 +26,8 @@ e. [Demo Wiring Diagrams](https://github.com/ArrowElectronics/arrow-safari/wiki/
 ### [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide#introduction)
 2. [FAE Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
-4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
+4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE_Demo)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 6. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
 a. [Links](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Links) <br>
