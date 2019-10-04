@@ -20,6 +20,6 @@ If this happens, click on 'More Info', then 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG"/>
    </p>
 
-### [FAE Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
+### [Next- Running the FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 ### [Previous- Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
