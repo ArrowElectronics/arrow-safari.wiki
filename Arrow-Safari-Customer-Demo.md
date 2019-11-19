@@ -21,4 +21,4 @@ Used in conjunction with Novtech’s ‘Meerkat’ 96Board featuring an i.MX7 MC
 
 This User Guide contains instructions on how to set up and install software, connect the hardware and run the demonstration.
 
-### [Next- Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Kit-Contents)
+### [Next- Arrow Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit-Contents)
