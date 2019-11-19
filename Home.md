@@ -11,3 +11,4 @@ To access desired pages click below or links to the right
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"/>
    </p>
 
+### [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
