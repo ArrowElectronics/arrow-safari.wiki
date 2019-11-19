@@ -9,7 +9,7 @@ Results are viewed graphically on the User's PC using a software GUI.
 2. [Arrow Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit-Contents)
 3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
+5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
 6. [Technical Specifications](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
 7. [Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_schematics_v1.1.pdf)
 8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
