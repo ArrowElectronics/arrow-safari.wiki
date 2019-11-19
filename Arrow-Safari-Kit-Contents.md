@@ -1,25 +1,16 @@
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Kit_numbered.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/.JPG"/>
    </p>
 
 
 ### Boards-
 1. Arrow Safari multi-sensor input 96Boards mezzanine card
-2. Novtech Meerkat 96Board
-3. NXP 'Kinetis' MCU board
-4. NXP motor driver board
-5. SparkFun FT-231X UART-to-USB board
+2. Novtech Meerkat 96Board and power supply
+3. SparkFun FT-231X UART-to-USB board
 ### Sensors-
-6. Analog Devices ADXL203EB accelerometer eval board
-7. Adafruit 3290 PT100 RTD temperature probe
-8. Sensirion SDP816-125PA differential pressure sensor
-### Additional components-
-9. Custom ESC NA 3D printed motor mounts and fan shroud
-10. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
-11. Linix 24VDC 3-phase brushless motor
-12. Motor-mounted fan blade (not visible)
-13. Pelican case (not shown)
+4. Analog Devices ADXL203EB accelerometer eval board
+5. Adafruit 3290 PT100 RTD temperature probe
 
 ### [Next- FAE Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
 ### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo#introduction)
