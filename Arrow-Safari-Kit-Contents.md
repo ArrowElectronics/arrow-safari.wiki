@@ -9,8 +9,8 @@
 2. Novtech Meerkat 96Board and power supply
 3. SparkFun FT-231X UART-to-USB board
 ### Sensors-
-A. Analog Devices ADXL203EB accelerometer eval board
-B. Adafruit 3290 PT100 RTD temperature probe
+4. Analog Devices ADXL203EB accelerometer eval board
+5. Adafruit 3290 PT100 RTD temperature probe
 
 ### [Next- FAE Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
 ### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo#introduction)
