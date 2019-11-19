@@ -14,7 +14,7 @@
 ### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo#introduction)
 2. [Arrow Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Software-Installation)
+3. [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
 5. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
