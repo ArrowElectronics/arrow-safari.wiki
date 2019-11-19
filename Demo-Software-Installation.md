@@ -22,4 +22,4 @@ If this happens, click on 'More Info', then 'Run anyway':
 
 ### [Next-Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 ### [Previous- Arrow Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit-Contents)
-### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
