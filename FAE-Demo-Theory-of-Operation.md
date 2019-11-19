@@ -95,7 +95,7 @@ RTD= (Code x 5.11kohms)/ (224 × 16)  <br>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 ### [Next- Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
-### [Previous- Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Previous- Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 
 
