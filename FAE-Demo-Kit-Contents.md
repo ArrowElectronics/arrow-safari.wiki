@@ -22,5 +22,5 @@
 13. Pelican case (not shown)
 
 ### [Next- FAE Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
-### [Previous- Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo#introduction)
+### [Previous- Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
