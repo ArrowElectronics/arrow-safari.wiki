@@ -11,7 +11,7 @@ To borrow one of these demo kits contact Arrow's [Testdrive](https://arrowelectr
 # Table of Contents
 1. [Introduction](#introduction)
 2. [FAE Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software-Installation)
+3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
 4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 6. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
