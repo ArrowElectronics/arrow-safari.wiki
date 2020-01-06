@@ -77,7 +77,7 @@ Then DP= (190 x 0.875V)/3.3V -38= 12.38Pa <br>
 --------------------------------------------------
 ### Details of Temperature Calculation
 
-Code=(2^N × AIN x Gain)/VREF (page 48 of datasheet, Unipolar mode) <br>
+Code=(2^N × AIN x Gain)/VREF (page 48 of AD7124-8 datasheet, Unipolar mode) <br>
 Where Code=digital output of the ADC, N=number of bits of the ADC  <br>
 AIN= input voltage and VREF=reference voltage used by the ADC  <br>
 For our temperature measurement, input AIN= voltage drop measured across the RTD (let’s call this VRTD),  <br>
