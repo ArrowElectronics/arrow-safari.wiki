@@ -57,7 +57,7 @@ a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 ### Pressure Sensor- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
-Note: This sensor must be purchased separately as it is not included in the Safari kit. It is not necessary if the User only wants to measure acceleration/vibration and temperature.
+Note: This sensor must be purchased separately as it is not included in the Safari kit. It is not necessary if the User only wants to measure acceleration/vibration and temperature. <br>
 Range: -12.5 to 125 Pascal <br> 
 Differential Pressure (DP)= (190 x Aout)/Vdd – 38  <br>
 where Aout= output voltage of sensor (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
