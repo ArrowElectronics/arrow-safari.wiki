@@ -12,7 +12,7 @@
    </p>
 <p>
 
-2. Connect the 12V power supply to the Meerkat board. Or connected a USB cable from the Meerkat to your PC.
+2. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
 3. Wait approximately 15 seconds for the Meerkat to fully boot.
 4. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
