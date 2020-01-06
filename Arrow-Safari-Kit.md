@@ -1,8 +1,8 @@
-The Arrow Safari Kit comes with everything you need to get up and running with a multiple-sensor solution.
-Arrow Safari Mezzanine Board
-Novtech Meerkat 96Board 
-Analog Devices ADXL203EB accelerometer eval board
-RTD
+The Arrow Safari Kit comes with everything you need to get up and running with a multiple-sensor solution. </p>
+Arrow Safari Mezzanine Board </p>
+Novtech Meerkat 96Board </p>
+Analog Devices ADXL203EB accelerometer eval board </p>
+RTD </p>
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
