@@ -9,7 +9,7 @@ All Sensors feed LPF which is present on each input on board prior to being inpu
 On the Meerkat the data is sent out via a UART interface to a UART-to-USB cable; the cable connects to a USB port on the User's PC.
 
 ## ADC Configuration Settings
-For the demonstration mode the AD7124-8 is configured as shown here:
+For the demonstration the AD7124-8 is configured as shown here:
 
 Global Settings
 <p align="center">
@@ -24,7 +24,7 @@ Individual Channel Settings
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
 
 ## Sensor Conversion Formulas
-The 3 sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
+The sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
 ### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
 Range: +/-1.7g <br> 
@@ -57,6 +57,7 @@ a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
 ### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
+Note: this sensor must be purchased separately as it is not included in the Safari kit.
 Range: -12.5 to 125 Pascal <br> 
 Differential Pressure (DP)= (190 x Aout)/Vdd – 38  <br>
 where Aout= output voltage of sensor (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
