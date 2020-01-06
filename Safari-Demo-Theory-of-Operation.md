@@ -26,7 +26,7 @@ Individual Channel Settings
 ## Sensor Conversion Formulas
 The sensors used in the demonstration all output analog voltages. Conversion from V to g’s, degC, Pa is done by the MCU residing on the Meerkat board. Note: each formula is specific to the particular sensors used in the demo and may not be accurate if alternate sensors are connected.
 
-### Accelerometer (motor vibration)- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
+### Accelerometer- [Analog Devices ADXL203CE](https://www.arrow.com/en/products/adxl203eb/analog-devices) <br>
 Range: +/-1.7g <br> 
 Output(V)= Vdd/2 +/- 620mV/g for Vdd=3.3V <br>
 **Convert to g’s: <br>**
@@ -36,7 +36,7 @@ For example, if Output=2.05V: <br>
 Acceleration(g)= (2.05V-1.65V=400mV) x 1g/620mV=0.645g <br>
 
 
-### RTD (motor temperature)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
+### Resistance Temperature Device (RTD)- [Adafruit 3290 PT100 RTD](https://www.arrow.com/en/products/3290/adafruit-industries) <br>
 Range: -200 to 550 degrees Celsius <br>
 Resistance of RTD= 100 ohms + 0.385/degC <br>
 To calculate the temperature: <br>
@@ -56,8 +56,8 @@ Example: Code=5862504 <br>
 a) RTD= (Code x 5.11kohms)/(2^24 × 16)= 111.6 ohms  <br>
 b) Temp= (111.6- 100)/0.385= 30.1degC  <br>
 
-### Pressure Sensor (fan output)- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
-Note: this sensor must be purchased separately as it is not included in the Safari kit.
+### Pressure Sensor- [Sensirion SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag)
+Note: This sensor must be purchased separately as it is not included in the Safari kit. It is not necessary if the User only wants to measure acceleration/vibration and temperature.
 Range: -12.5 to 125 Pascal <br> 
 Differential Pressure (DP)= (190 x Aout)/Vdd – 38  <br>
 where Aout= output voltage of sensor (see datasheet page 4, Section 3.1, [Linear configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Differential_Pressure/Sensirion_Differential_Pressure_Sensors_SDP8xx_Analog_Datasheet.pdf)) <br>
