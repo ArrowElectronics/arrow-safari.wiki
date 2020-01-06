@@ -5,7 +5,7 @@
 
 ## Description of data flow-
 
-All Sensors feed LPF which is present on each input on board prior to being input to the AD7124-8. Each of the 8 inputs (16 single-ended) goes into a MUX where one input is selected at a time to go to the ADC. The AD7124 provides analog signal conditioning via a PGA as well as a pre-charge buffer. Note this buffer is present on the B-grade only; this is why it was selected for Safari. The analog signal now enters the 24-bit Sigma-Delta ADC where output is converted to digital and digital filtering (user-selectable) is applied. From here the parallel digital data is serialized and sent out a SPI interface to the host board, which for Safari is the Meerkat 96Board.
+All Sensors feed LPF which is present on each input on board prior to being input to the AD7124-8. Each of the 8 inputs (16 single-ended) goes into a MUX where one input is selected at a time to go to the ADC. The AD7124 provides analog signal conditioning via a PGA as well as a pre-charge buffer. Note this buffer is present on the AD7124-8 B-grade only; this is why it was selected for Safari. The analog signal now enters the 24-bit Sigma-Delta ADC where output is converted to digital and digital filtering (user-selectable) is applied. From here the parallel digital data is serialized and sent out a SPI interface to the host board, which for Safari is the Meerkat 96Board.
 On the Meerkat the data is sent out from its UART interface where it is received by the FTDI chip and converted to USB.
 
 ## ADC Configuration Settings
