@@ -6,15 +6,16 @@
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC. Make sure the microSD card is fully inserted into the Meerkat board.
+1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC. 
 </p>
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/USB.jpeg" width="500" />
    </p>
 <p>
 
-2. Connect the power cord and power up the Safari demo kit. Check that all 4 of the colored LEDs located near the top right of the Safari board are lit. [INSERT PIC]
-3. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.  [INSERT PIC]
-4. Launch Safari GUI software by clicking on file 'safari.exe'. 
+2. Make sure the microSD card is fully inserted into the Meerkat board. [INSERT PIC]
+3. Connect the power cord and power up the Safari demo kit. Check that all 4 of the colored LEDs located near the top right of the Safari board are lit. [INSERT PIC]
+4. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.  [INSERT PIC]
+5. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
