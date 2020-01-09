@@ -1,7 +1,7 @@
 # Safari Kit
 1. [Kit Contents](#kit-contents)
 2. [Block Diagram](#system-block-diagram)
-# Kit Contents
+## Kit Contents
 The Arrow Safari Kit comes with everything you need to get up and running with a multiple-sensor solution. 
 
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
@@ -28,7 +28,7 @@ Precision 5.11kohm resistor 1/4W through-hole mount
 Jumper wires for connecting RTD
 microSD card pre-programmed with code for Safari customer demo?
 
-# System Block Diagram
+## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
