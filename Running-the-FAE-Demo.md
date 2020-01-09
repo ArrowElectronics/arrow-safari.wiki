@@ -12,8 +12,8 @@
    </p>
 <p>
 
-2. Connect the power cord and power up the Safari demo kit
-3. Wait approximately 15 seconds for the demo kit to fully power up
+2. Connect the power cord and power up the Safari demo kit. Check that all 4 of the colored LEDs located near the top right of the Safari board are lit. [INSERT PIC]
+3. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.  [INSERT PIC]
 4. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
