@@ -6,7 +6,7 @@
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC.
+1. Connect the included USB cable between the microUSB port on the red FTDI board and any available port on your PC. Make sure the microSD card is fully inserted into the Meerkat board.
 </p>
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/USB.jpeg" width="500" />
    </p>
