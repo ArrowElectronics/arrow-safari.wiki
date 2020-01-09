@@ -1,3 +1,7 @@
+# Safari Kit
+1. [Kit Contents](#kit-contents)
+2. [Block Diagram](#system-block-diagram)
+# Kit Contents
 The Arrow Safari Kit comes with everything you need to get up and running with a multiple-sensor solution.
 
 Arrow Safari Mezzanine Board
@@ -27,4 +31,5 @@ Precision 5.11kohm resistor 1/4W through-hole mount
 Jumper wires for connecting RTD
 microSD card pre-programmed with code for Safari customer demo?
 
+# System Block Diagram
 #### Go to [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
