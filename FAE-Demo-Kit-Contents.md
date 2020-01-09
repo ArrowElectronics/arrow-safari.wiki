@@ -15,11 +15,12 @@
 7. Adafruit 3290 PT100 RTD temperature probe
 8. Sensirion SDP816-125PA differential pressure sensor
 ### Additional components-
-9. Custom ESC NA 3D printed motor mounts and fan shroud
+9. 8GB microSD card programmed with Linux OS and demo code
 10. Meanwell RID-125-1224 12V/24V dual power supply and 100W 10ohm load resistor 
 11. Linix 24VDC 3-phase brushless motor
-12. Motor-mounted fan blade (not visible)
-13. Pelican case (not shown)
+12. Custom Arrow ESC 3D printed motor mounts and fan shroud
+13. Motor-mounted fan blade (not visible)
+14. Pelican case (not shown)
 
 ### [Next- FAE Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
 ### [Previous- Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
