@@ -3,7 +3,7 @@ For the demonstration, the microSD card inserted into the Meerkat has been pre-p
 
 The only other software required is an executable file 'safari.exe' which is downloaded to the User's PC in order to run the GUI.
 This file can be found on the [Code](https://github.com/ArrowElectronics/arrow-safari) tab of this Github site.
-To download, click on the file name and click 'download':
+To download, click on the file name then click 'download':
 </p>
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/download_safari.JPG"/>
