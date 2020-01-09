@@ -6,27 +6,14 @@ The Arrow Safari Kit comes with everything you need to get up and running with a
 
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
 
-Arrow Safari Mezzanine Board
-
-Novtech Meerkat 96Board
-
-Analog Devices ADXL203EB accelerometer eval board
-
-RTD
-
-### Boards-
-Arrow Safari multi-sensor input 96Boards mezzanine card
-Novtech Meerkat 96Board and power supply
-
-### Sensors-
-Analog Devices ADXL203EB accelerometer eval board
-Adafruit 3290 PT100 RTD temperature probe
-
-#### Also-
-UART-to-USB cable (required to run the customer Graphical User Interface [GUI])
-Precision 5.11kohm resistor 1/4W through-hole mount
-Jumper wires for connecting RTD
-microSD card pre-programmed with code for Safari customer demo?
+1. Arrow Safari multi-sensor input 96Boards mezzanine card
+2. Novtech Meerkat 96Board 
+3. Power Supply
+4. Analog Devices ADXL203EB accelerometer eval board
+5. Adafruit 3290 PT100 RTD temperature probe
+6. UART-to-USB cable
+7. Precision 5.11kohm resistor 1/4W through-hole mount
+8. 8GB MicroSD card
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
