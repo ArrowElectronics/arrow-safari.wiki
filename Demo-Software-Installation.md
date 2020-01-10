@@ -1,5 +1,6 @@
 ## Download Software
 For the demonstration, the microSD card inserted into the Meerkat has been pre-programmed with the Linux OS as well as all of the Python code required to set the ADC registers, read the sensor data and make it available via UART on the Meerkat.
+If the microSD card is missing you will need to purchase a replacement and transfer the required data onto it. Complete instructions are available [here](https://github.com/ArrowElectronics/arrow-safari/how_to_update_image)
 
 The only other software required is an executable file 'safari.exe' which is downloaded to the User's PC in order to run the GUI. This file can be found on the [Code](https://github.com/ArrowElectronics/arrow-safari) tab of this Github site.
 To download, click on the file name:
