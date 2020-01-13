@@ -8,6 +8,6 @@ Safari is compatible with the [96Boards Mezzanine Specifications](https://github
    </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
-### [Next- Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_schematics_v1.1.pdf)
+### [Next- Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_schematics_all.pdf)
 ### [Previous- Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board#table-of-contents)
 ### [Return to Home Page](https://github.com/ArrowElectronics/arrow-safari/wiki)
