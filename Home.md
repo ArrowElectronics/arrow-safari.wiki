@@ -8,6 +8,9 @@ To access desired pages click below or links to the right
 ## [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
 ## [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 <p align="center">
+   <img src=""/>
+   </p>
+<p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"/>
    </p>
 
