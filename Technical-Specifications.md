@@ -3,10 +3,10 @@ Note: These apply specifically to the Safari board. Please consult the [AD7124-8
 Safari is compatible with the [96Boards Mezzanine Specifications](https://github.com/96boards/documentation/blob/master/mezzanine/files/mezzanine-design-guidelines.pdf)
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/table.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Table.JPG"/>
    </p>
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/footnotes.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Footnotes.JPG"/>
    </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Technical-Specifications)
