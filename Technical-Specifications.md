@@ -1,4 +1,4 @@
-Note: These apply specifically to the Safari board. Please consult the [AD7124-8](https://www.analog.com/en/products/ad7124-8.html){target="_blank"} datasheet for all other specifications such as sample rate, digital filtering, setting registers etc.
+Note: These apply specifically to the Safari board. Please consult the [AD7124-8](https://www.analog.com/en/products/ad7124-8.html)(target="_blank") datasheet for all other specifications such as sample rate, digital filtering, setting registers etc.
 
 Safari is compatible with the [96Boards Mezzanine Specifications](https://github.com/96boards/documentation/blob/master/mezzanine/files/mezzanine-design-guidelines.pdf)
 
