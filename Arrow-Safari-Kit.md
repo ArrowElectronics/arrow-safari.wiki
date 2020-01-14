@@ -2,7 +2,7 @@
 1. [Kit Contents](#kit-contents)
 2. [Block Diagram](#system-block-diagram)
 ## Kit Contents
-The Arrow Safari Kit comes with everything you need to get up and running with a multiple-sensor solution. 
+The Arrow Safari Kit comes with almost everything you need to get up and running with a multiple-sensor solution. 
 
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
 
@@ -14,6 +14,11 @@ The Arrow Safari Kit comes with everything you need to get up and running with a
 6. UART-to-USB cable
 7. Precision 5.11kohm resistor 1/4W through-hole mount
 8. 8GB MicroSD card
+
+The only other requirements are:
+* PC running Windows 10
+* Small pieces of 22-24 gauge wire for connecting RTD temp sensor
+* Internet access for downloading software GUI
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
