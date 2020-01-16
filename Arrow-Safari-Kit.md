@@ -22,7 +22,7 @@ The only other requirements are:
 * Internet access for downloading software GUI
 
 ## Assembling the Kit
-<PUT INSTRUCTIONS AND DIAGRAMS HERE>
+* PUT INSTRUCTIONS AND DIAGRAMS HERE
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
