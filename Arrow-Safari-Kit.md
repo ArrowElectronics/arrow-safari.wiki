@@ -1,6 +1,7 @@
 # Safari Kit
 1. [Kit Contents](#kit-contents)
-2. [Block Diagram](#system-block-diagram)
+2. [Assembling Kit](#assembling-the-kit)
+3. [Block Diagram](#system-block-diagram)
 ## Kit Contents
 The Arrow Safari Kit comes with almost everything you need to get up and running with a multiple-sensor solution. 
 
@@ -19,6 +20,9 @@ The only other requirements are:
 * PC running Windows 10
 * Small pieces of 22-24 gauge wire for connecting RTD temp sensor
 * Internet access for downloading software GUI
+
+## Assembling the Kit
+<PUT INSTRUCTIONS AND DIAGRAMS HERE>
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
