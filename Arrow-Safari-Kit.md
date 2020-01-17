@@ -22,13 +22,22 @@ The only other requirements are:
 * Internet access for downloading software GUI
 
 ## Assembling the Kit
-* PUT INSTRUCTIONS AND DIAGRAMS HERE
+* PUT DIAGRAMS HERE
+A. Boards
+
 Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors
-*Accelerometer
+
+B. Accelerometer 
+
 Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V; using a small screwdriver connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground).
 
-*RTD Temperature Probe
-This is a little tricky. 
+C. RTD Temperature Probe
+
+This is a little tricky. Using 22-26 gauge wire, cut small pieces and insert into terminal J2 on Safari as shown in these diagrams, tightening down on corresponding screws:
+
+Now take the RTD probe and determine which two wires are connected together at one end by using an ohmmeter. Resistance should be approximately zero ohms. Take the wire which is not connected directly to the others and connect to J2 pin 6 (IN4) (will have to loosen screw first). Take one of the remaining wires and connect to J2 pin 5 (IN5) and the other wire to J2 pin 6 (HDRM).
+
+You are now ready to move on to the section on running the customer demo.
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
