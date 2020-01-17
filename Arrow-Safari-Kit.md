@@ -23,6 +23,12 @@ The only other requirements are:
 
 ## Assembling the Kit
 * PUT INSTRUCTIONS AND DIAGRAMS HERE
+Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors
+*Accelerometer
+Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V; using a small screwdriver connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground).
+
+*RTD Temperature Probe
+This is a little tricky. 
 
 ## System Block Diagram
 ### The Safari Platform Demo is comprised of these components as indicated by the picture:
