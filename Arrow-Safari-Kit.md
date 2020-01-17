@@ -29,7 +29,7 @@ Assemble Safari board on top of Meerkat board using the low-speed and high-speed
 
 B. Accelerometer 
 
-Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V; using a small screwdriver connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground).
+Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V on the ADLX203EB; connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down using a small screwdriver. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground).
 
 C. RTD Temperature Probe
 
