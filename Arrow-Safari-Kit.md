@@ -41,6 +41,16 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 4. Connect precision resistor between REF+ and REF-
 5. Now take the RTD probe and determine which two wires are connected together at one end by using an ohmmeter. Resistance should be approximately zero ohms. Take the wire which is not connected directly to the others (resistance approx 100 ohms) and connect to J2 pin 6 (IN4) (will have to loosen screw first). Take one of the remaining wires and connect to J2 pin 5 (IN5) and the other wire to J2 pin 6 (HDRM).
 
+D. UART-to-USB Cable
+
+Connect to connector J3 located in the corner of the Meerkat board next to the power input connector as follows:
+J3 pin B goes to GND
+J3 pin W (middle pin) goes to RX
+J3 pin G goes to TX (not GND)
+
+
+
+
 You are now ready to move on to the section on running the customer demo.
 
 ## System Block Diagram
