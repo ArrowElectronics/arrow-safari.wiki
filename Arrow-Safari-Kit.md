@@ -44,9 +44,9 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 D. UART-to-USB Cable
 
 Connect to connector J3 located in the corner of the Meerkat board next to the power input connector as follows:
-J3 pin B goes to GND
-J3 pin W (middle pin) goes to RX
-J3 pin G goes to TX (not GND)
+* J3 pin B goes to GND
+* J3 pin W (middle pin) goes to RX
+* J3 pin G goes to TX (not GND)
 
 
 
