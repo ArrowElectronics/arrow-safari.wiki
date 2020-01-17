@@ -23,6 +23,7 @@ The only other requirements are:
 
 ## Assembling the Kit
 * PUT DIAGRAMS HERE
+
 A. Boards
 
 Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors
