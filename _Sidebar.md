@@ -9,8 +9,8 @@
 * [Bill of Materials](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_BOM.xlsx)
 ### [Safari Kit](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit)
 1. [Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#kit-contents)
-2. [Assembling Kit](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#assembling-kit)
-3. [Block Diagram](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#block-diagram)
+2. [Assembling Kit](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#assembling-the-kit)
+3. [Block Diagram](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#system-block-diagram)
 ###  [Safari Test Mode](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode)
 
 ### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
