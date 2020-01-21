@@ -24,15 +24,19 @@ The only other requirements are:
 ## Assembling the Kit
 * PUT DIAGRAMS HERE
 
-A. Boards
+A. Insert Memory Card
 
-Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors
+Insert microSD card containing Linux OS and Safari demo loaded into Meerkat. If you have a blank SD card and need to download image click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/How-to-Update-Image). 
 
-B. Accelerometer 
+B. Boards
+
+Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors. 
+
+C. Accelerometer 
 
 Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V on the ADLX203EB; connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down using a small screwdriver. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground).
 
-C. RTD Temperature Probe
+D. RTD Temperature Probe
 
 This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and insert into terminal J2 on Safari as shown in these diagrams, tightening down on corresponding screws.
 1. Connect wire between pins IN2 and REF+
@@ -41,15 +45,12 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 4. Connect precision resistor between REF+ and REF-
 5. Now take the RTD probe and determine which two wires are connected together at one end by using an ohmmeter. Resistance should be approximately zero ohms. Take the wire which is not connected directly to the others (resistance approx 100 ohms) and connect to J2 pin 6 (IN4) (will have to loosen screw first). Take one of the remaining wires and connect to J2 pin 5 (IN5) and the other wire to J2 pin 6 (HDRM).
 
-D. UART-to-USB Cable
+E. UART-to-USB Cable
 
 Connect to connector J3 located in the corner of the Meerkat board next to the power input connector as follows:
 * J3 pin B goes to GND
 * J3 pin W (middle pin) goes to RX
 * J3 pin G goes to TX (not GND)
-
-
-
 
 You are now ready to move on to the section on running the customer demo.
 
