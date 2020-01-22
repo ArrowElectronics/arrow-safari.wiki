@@ -26,7 +26,7 @@ The only other requirements are:
 
 A. Insert Memory Card
 
-Insert microSD card containing Linux OS and Safari demo loaded into Meerkat. If you have a blank SD card and need to download image click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/How-to-Update-Image). 
+Insert microSD card containing Linux OS and Safari demo into Meerkat. If you have a blank SD card and need to download image click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/How-to-Update-Image). 
 
 B. Boards
 
