@@ -12,7 +12,7 @@ The Arrow Safari Kit comes with almost everything you need to get up and running
 3. [12V/2A Power Supply]() for Meerkat
 4. Analog Devices [ADXL203EB](https://www.arrow.com/en/products/adxl203eb/analog-devices) accelerometer eval board and 4-pin connector [cable](https://www.arrow.com/en/products/search?datasheets=true&selectedType=product&q=IDSS-04-S-06.00-ST4)
 5. Adafruit [3290](https://www.arrow.com/en/products/3290/adafruit-industries) PT100 RTD temperature probe
-6. Sparkfun UART-to-USB cable p/n [CAB-12977](https://www.arrow.com/en/products/cab-12977/sparkfun-electronics) 
+6. Sparkfun [CAB-12977](https://www.arrow.com/en/products/cab-12977/sparkfun-electronics) UART-to-USB cable 
 7. Precision [5.11kohm resistor](https://www.arrow.com/en/products/search?cat=&q=YR1B5K11CC+&r=true) 0.1% 15ppm 1/4W through-hole mount
 8. [8GB MicroSD card](https://www.arrow.com/en/products/3259/adafruit-industries)
 
