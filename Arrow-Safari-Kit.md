@@ -7,14 +7,14 @@ The Arrow Safari Kit comes with almost everything you need to get up and running
 
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
 
-1. Arrow Safari multi-sensor input 96Boards mezzanine card
+1. Arrow Safari multi-sensor input 96Boards mezzanine card p/n 96B-05SENSORADC-V2.0-ARROW
 2. [Novtech Meerkat 96Board](https://www.arrow.com/en/products/meerkat-001-013-0202/novtech-inc) 
 3. [12V/2A Power Supply]() for Meerkat
 4. Analog Devices [ADXL203EB](https://www.arrow.com/en/products/adxl203eb/analog-devices) accelerometer eval board and 4-pin connector [cable](https://www.arrow.com/en/products/search?datasheets=true&selectedType=product&q=IDSS-04-S-06.00-ST4)
 5. Adafruit [3290](https://www.arrow.com/en/products/3290/adafruit-industries) PT100 RTD temperature probe
 6. [UART-to-USB cable]()
 7. Precision [5.11kohm resistor](https://www.arrow.com/en/products/search?cat=&q=YR1B5K11CC+&r=true) 0.1% 15ppm 1/4W through-hole mount
-8. 8GB MicroSD card
+8. [8GB MicroSD card](https://www.arrow.com/en/products/3259/adafruit-industries)
 
 The only other requirements are:
 * PC running Windows 10
