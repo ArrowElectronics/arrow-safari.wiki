@@ -30,7 +30,7 @@ Insert microSD card containing Linux OS and Safari demo into Meerkat. If you hav
 
 B. Boards
 
-Assemble Safari board on top of Meerkat board using the low-speed and high-speed connectors. 
+Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
 
 C. Power Test
 
