@@ -56,6 +56,7 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Sensor_Wiring.JPG"
    </p>
+
 F. UART-to-USB Cable
 
 Connect to connector J3 located in the corner of the Meerkat board next to the power input connector as follows:
