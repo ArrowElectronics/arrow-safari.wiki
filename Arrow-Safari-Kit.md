@@ -8,11 +8,9 @@ The Arrow Safari Kit comes with almost everything you need to get up and running
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
 
 1. Arrow Safari multi-sensor input 96Boards mezzanine card p/n 96B-05SENSORADC-V2.0-ARROW
-<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"  width="400" align="right" />
-<br>
+<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"  width="400" align="center" />
 2. [Novtech Meerkat 96Board](https://www.arrow.com/en/products/meerkat-001-013-0202/novtech-inc) 
-<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat.jpeg"  width="400" align="right" />
-<br>
+<img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat.jpeg"  width="400" align="center" />
 3. [12V/2A Power Supply]() for Meerkat
 4. Analog Devices [ADXL203EB](https://www.arrow.com/en/products/adxl203eb/analog-devices) accelerometer eval board and 4-pin connector [cable](https://www.arrow.com/en/products/search?datasheets=true&selectedType=product&q=IDSS-04-S-06.00-ST4)
 5. Adafruit [3290](https://www.arrow.com/en/products/3290/adafruit-industries) PT100 RTD temperature probe
