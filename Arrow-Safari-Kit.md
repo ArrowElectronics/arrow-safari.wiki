@@ -28,9 +28,15 @@ A. Insert Memory Card
 
 Insert microSD card containing Linux OS and Safari demo into Meerkat. If you have a blank SD card and need to download image [click here](https://github.com/ArrowElectronics/arrow-safari/wiki/How-to-Update-Image) for instructions. 
 
-B. Boards
+B. Boards and USB connection
 
-Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
+1. Before connecting the Safari and Meerkat boards together it is necessary to bend the 3 pins on connector J3 located next to the power input jack on the Meerkat board. This provides clearance for the Safari board and allows access to these pins which is needed for the UART connection.
+2. Connect the UART-to-USB cable to these 3 pins as follows:
+Black wire/GND to pin 'B'
+Yellow wire/RXD to pin 'W'
+Orange wire/TXD to pin 'G'
+Leave the Red/VCC wire unconnected as it is not needed
+3. Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
 
 C. Power Test
 
