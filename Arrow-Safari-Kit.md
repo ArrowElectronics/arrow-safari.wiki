@@ -36,6 +36,10 @@ Black wire/GND to pin 'B'
 Yellow wire/RXD to pin 'W'
 Orange wire/TXD to pin 'G'
 Leave the Red/VCC wire unconnected as it is not needed
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
+   </p>
+
 3. Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
 
 C. Power Test
