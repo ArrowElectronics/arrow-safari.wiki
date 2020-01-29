@@ -67,13 +67,6 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Sensor_Wiring.JPG"
    </p>
 
-F. UART-to-USB Cable
-
-Connect to connector J3 located in the corner of the Meerkat board next to the power input connector as follows:
-* J3 pin B goes to GND
-* J3 pin W (middle pin) goes to RX
-* J3 pin G goes to TX (not GND)
-
 You are now ready to move on to the section on running the [customer demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo).
 
 ## System Block Diagram
