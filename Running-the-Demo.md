@@ -1,7 +1,7 @@
 ### This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 1. [Initial Setup](#initial-setup)
-2. [Connecting PC to the Demo Kit](#connecting-to-the-demo-kit)
+2. [Connecting PC to the Demo Kit](#connecting-PC-to-the-demo-kit)
 3. [Run the Demo](#run-the-demo)
 4. [Understanding the Data](#understanding-the-data)
 
