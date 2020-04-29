@@ -7,10 +7,9 @@
 
 ## Initial Setup
 1. Connect the included USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
-</p>
-   <img src="" width="500" />
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
-<p>
 
 2. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
 3. Wait approximately 15 seconds for the Meerkat to fully boot.
