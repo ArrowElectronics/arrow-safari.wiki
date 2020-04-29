@@ -51,7 +51,7 @@ Then click 'Run anyway':
 1. Navigate to the Safari Data tab in the GUI
 2. Click the Start Demo button in the Safari section of the GUI
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Start.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
       </p>
  
 3. Click the Stop Demo button to stop the demo
