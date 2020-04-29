@@ -49,14 +49,17 @@ Then click 'Run anyway':
 
 ## Run the Demo
 1. Navigate to the Safari Data tab in the GUI
-2. Click the Start Demo button in the Safari section of the GUI
+2. Click the Start Demo button
 <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
       </p>
- 
+3. You should see something similar to this depending on how you move the accelerometer. In this particular plot the accelerometer and temperature sensor are mounted to a motor.
+<p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Demo_plots.JPG"/>
+      </p> 
 3. Click the Stop Demo button to stop the demo
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Stop.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Stop_demo.JPG"/>
       </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
