@@ -7,11 +7,6 @@
 
 ## Initial Setup
 1. First the kit components must be connected together. Click on link [Assembling the Kit](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#assembling-the-kit) and follow the instructions if you haven't already done this.
-2. Connect the included USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
-   </p>
-
 2. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
 3. Wait approximately 15 seconds for the Meerkat to fully boot.
 4. Launch Safari GUI software by clicking on file 'safari.exe'. 
@@ -31,7 +26,15 @@ Then click 'Run anyway':
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 
 ## Connecting PC to the Demo Kit
-1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
+1. Connect the USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
+   </p>
+2. On your PC running Windows 10 open up Device Manager. Look under 'Ports' to see which COM port the Meerkat is connected to. Note: if there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
+   </p>
+3. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
    </p>
