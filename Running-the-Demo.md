@@ -6,7 +6,8 @@
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. Connect the included USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
+1. Click on link [Assembling the Kit](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit#assembling-the-kit) and follow the instructions including power test if you haven't already done this.
+2. Connect the included USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
