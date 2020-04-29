@@ -36,13 +36,13 @@ Then click 'Run anyway':
    </p>
 3. In the Serial Connection section of the Setup tab in the GUI, click on 'Refresh' then use the drop-down menu to select the appropriate serial port and click the connect button. 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_disconnected.JPG"/>
    </p>
 
-2. Wait approximately 10 seconds for the connection to complete
-3. Selected File-> Reboot. 
-4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
-5. Wait approximately 15 seconds for the demo kit to fully power up.
+4. Wait approximately 10 seconds for the connection to complete
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_connected.JPG"/>
+   </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 
