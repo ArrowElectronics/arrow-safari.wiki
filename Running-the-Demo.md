@@ -34,7 +34,7 @@ Then click 'Run anyway':
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
    </p>
-3. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. 
+3. In the Serial Connection section of the Setup tab in the GUI, click on 'Refresh' then use the drop-down menu to select the appropriate serial port and click the connect button. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
    </p>
