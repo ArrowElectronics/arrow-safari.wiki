@@ -6,7 +6,7 @@
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. Connect the included USB-to-UART cable between connector ? on the Meerkat board and any available port on your PC.
+1. Connect the included USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
 </p>
    <img src="" width="500" />
    </p>
