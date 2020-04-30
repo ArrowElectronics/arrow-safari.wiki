@@ -58,7 +58,7 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Demo_plots.JPG"/>
       </p> 
 
-Note:If you are not seeing the plots go to the [Troubleshooting]() section.
+Note: If you are not seeing these plots go to the [Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting) section.
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
  
