@@ -63,13 +63,13 @@ Then click 'Run anyway':
 ## Understanding the Data
 1. Navigate to the Safari Data tab in the GUI to view the data
 2. The Data Streaming Method will say “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
-   1. None
+   1. Serial
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Streaming_None.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Streaming_Serial.PNG"/>
       </p>
-   2. Serial
+   2. None
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Cloud_Streaming.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Streaming_none.PNG"/>
       </p>
  
 3. Default setting for units is g's for the accelerometer and degrees Celsius for the temperature probe. To view the actual voltages put out by the sensors click on 'Raw' by the Data Format radio button at the bottom of the plots:
