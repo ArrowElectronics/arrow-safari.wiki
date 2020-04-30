@@ -57,42 +57,32 @@ Then click 'Run anyway':
 <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Demo_plots.JPG"/>
       </p> 
-3. Click the Stop Demo button to stop the demo
-<p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Stop_demo.JPG"/>
-      </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
  
 ## Understanding the Data
 1. Navigate to the Safari Data tab in the GUI to view the data
-2. The Data Streaming Method indicates how the GUI software is receiving the data. This field will either indicate “Cloud” if data is being received from Arrow Connect via MQTT or “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
+2. The Data Streaming Method will say “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
    1. None
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Streaming_None.PNG"/>
       </p>
- 
-   2. Cloud
+   2. Serial
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Cloud_Streaming.PNG"/>
       </p>
  
-   3. Serial
-   <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Cloud_Streaming.PNG"/>
-      </p>
- 
-3. When the Data Format radio button at the bottom Safari Data tab is set to Raw:
+3. Default setting for units is g's for the accelerometer and degrees Celsius for the temperature probe. To view the actual voltages put out by the sensors click on 'Raw' by the Data Format radio button at the bottom of the plots:
     <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Format_Raw.PNG"/>
       </p>
  
-   1. The top subplot, Channel 0 Voltage, shows the raw voltage from channel 0 of the AD7124 (accelerometer). Note the X-axis is sample number and the Y-axis is Voltage. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   1. The top plot, Channel 0 Voltage, shows the raw voltage input to channel 0 of the AD7124 from the accelerometer. Note the X-axis is sample number and the Y-axis is Voltage. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_0_Voltage.PNG"/>
       </p>
  
-   2. The next subplot, Channel 4 Voltage, shows the raw voltage from channel 4 of the AD7124 (temperature sensor). Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is Voltage regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   2. The next plot, Channel 4 Voltage, shows the raw voltage input to channel 4 of the AD7124 from the temperature sensor. The X-axis corresponds to the sample number and the Y-axis is Voltage. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.PNG"/>
       </p>
@@ -115,6 +105,11 @@ Then click 'Run anyway':
    3. The bottom subplot, Pressure, shows the reading from the pressure sensor. Note when the demo kit receives data via the cloud, the X-axis is time in the format MM:SS.ms; when the demo kit receives data via serial, the X-axis is sample number. The Y-axis is pressure measured in Pascals regardless of how data is received. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
+      </p>
+
+3. When you are finished just click the Stop Demo button to stop the demo.
+<p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Stop_demo.JPG"/>
       </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
