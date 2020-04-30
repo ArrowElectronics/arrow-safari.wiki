@@ -65,11 +65,11 @@ Then click 'Run anyway':
 2. The Data Streaming Method will say “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
    1. Serial
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Streaming_Serial.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/streaming_serial.JPG"/>
       </p>
    2. None
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Streaming_none.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/streaming_none.JPG"/>
       </p>
  
 3. Default setting for units is g's for the accelerometer and degrees Celsius for the temperature probe. To view the actual voltages put out by the sensors click on 'Raw' by the Data Format radio button at the bottom of the plots:
