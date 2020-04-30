@@ -1,3 +1,4 @@
+### Note: this section needs to be redone to eliminate WiFi and cloud / ArrowConnect references
 1. [There is no WiFi network available](#1)
 2. [I get an error message telling me WiFi is not connected and instructing me to reboot. However, I don’t want to use WiFi.](#2)
 3. [When I click on the ‘safari.exe’ file I get an error message saying Windows protected my PC](#3)
