@@ -14,5 +14,5 @@
    </p>
 
 
-### [Return to FAE Demo Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-FAE-Demo-Appendix)
-### [Return to FAE Demo Main Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Demo-User-Guide)
+### [Return to FAE Demo Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Appendix)
+### [Return to FAE Demo Main Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
