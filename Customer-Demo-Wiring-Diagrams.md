@@ -1,11 +1,11 @@
 ### Connections from the sensors to the Safari board
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_sensor_wiring.png"/>
+   <img src=""/>
    </p>
 
-### Connections from the Meerkat to PC using UART-to-USB cable
+### Connections to the Meerkat using UART-to-USB cable
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/FTDI_to_Meerkat_wiring.png"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
 
 ### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
