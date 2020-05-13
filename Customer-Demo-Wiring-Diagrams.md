@@ -4,6 +4,7 @@
    </p>
 
 ### Connections to the Meerkat using UART-to-USB cable
+#### Note: Safari board removed for clarity
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
