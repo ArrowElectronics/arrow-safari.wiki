@@ -4,6 +4,10 @@
 3. [Block Diagram](#system-block-diagram)
 ## Kit Contents
 The Arrow Safari Kit comes with almost everything you need to get up and running with a multiple-sensor solution. 
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Group.jpg"
+   </p>
+
 
 [INSERT PHOTOS OF THE 2 BOARDS, 2 SENSORS, P/S, UART-TO-USB CABLE, PRECISION RESISTOR]
 
