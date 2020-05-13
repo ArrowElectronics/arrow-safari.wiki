@@ -1,6 +1,6 @@
 ### Connections from the sensors to the Safari board
 <p align="center">
-   <img src=""/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/raw/master/images/Sensor_Wiring.JPG"/>
    </p>
 
 ### Connections to the Meerkat using UART-to-USB cable
