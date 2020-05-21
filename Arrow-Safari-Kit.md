@@ -69,9 +69,12 @@ Red: 5VDC output from Meerkat
 
 Blue: 1.8VDC output from Meerkat
 </p>
+
 Yellow: 3.3VDC supply 'AVDD' on Safari board
 </p>
+
 Green: 1.8VDC supply 'IOVDD' on Safari board
+
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Power_LEDs.jpeg"/>
    </p>
