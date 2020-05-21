@@ -78,7 +78,7 @@ Green: 1.8VDC supply 'IOVDD' on Safari board
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Power_LEDs.jpeg"/>
    </p>
-3a. If these are all lit up, we are ready to go to the next step which is a continuity test. It enables you to input a voltage to all 16 inputs and check that they are being read by the ADC. To do this test click on this [link](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode). After this proceed with connecting the sensors. 
+3a. If these are all lit up, we are ready to go to the next step which is a continuity test. It enables you to input a voltage to all 16 inputs and check that they are being read by the ADC. To do this test click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Test-Mode). After this proceed with connecting the sensors. 
 
 3b. If the LEDs are not all lit up, there is a problem with a power supply. Using a multimeter and the [schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_schematics_all.pdf), troubleshoot and identify the problem and fix before proceeding.
 
