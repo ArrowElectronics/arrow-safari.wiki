@@ -55,14 +55,23 @@ Leave the Red/VCC wire unconnected as it is not needed
 
 4. Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
+   <img src=""/>
    </p>
 
 C. Power Test
 
-At this point it is a good idea to test the connection before you go any further. 
+Before connecting the sensors it is a good idea to test the power to both the Meerkat and Safari boards first. 
 1. Plug AC-to-DC power supply into AC wall outlet and insert barrel jack into receptacle on the Meerkat board.
-2. Check that all 4 LEDs on the Safari- yellow, green, blue, red- are on.
+2. Check that all 4 LEDs on the Safari- yellow, green, blue, red- are on. These LEDs correspond to the following power supplies:
+</p>
+Yellow: 5VDC output from Meerkat
+</p> </p>
+Green: 1.8VDC output from Meerkat
+Blue: 3.3VDC supply 'AVDD' on Safari board
+Red: 1.8VDC supply 'IOVDD' on Safari board
+<p align="center">
+   <img src=""/>
+   </p>
 3. If these are all lit up, unplug power and proceed with connecting sensors. If they are not all lit, there is a problem. Using a multimeter and the [schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_schematics_all.pdf), troubleshoot and identify problem and fix.
 
 
