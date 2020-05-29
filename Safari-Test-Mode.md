@@ -1,3 +1,5 @@
+{ADD PICTURE OF TERMINAL WINDOW WITH CHANNEL OUTPUTS}
+
 The Safari board's 16 inputs IN0-IN15 can be quickly tested by using the program 'safari_test.exe' found on the [Code](https://github.com/ArrowElectronics/arrow-safari) page of this Wiki. 
 Before running in Test mode, make sure jumpers are set as follows: 
 JP1 and JP3 off, JP2 and JP4 on;
