@@ -13,7 +13,7 @@ Results are viewed graphically on the User's PC using a software GUI.
 
  
 ## Introduction
-The Safari Demonstration Kit features Arrow Electronics’ Safari 96Boards sensor interface mezzanine card configured to monitor the vibration, temperature and pressure produced by an electric motor. 
+The Safari Demonstration Kit features Arrow Electronics’ Safari 96Boards sensor interface mezzanine card configured to monitor vibration, temperature and pressure. 
 
 When used in conjunction with Novtech’s ‘Meerkat’ 96Board featuring an i.MX7 MCU, this demo allows one to view the outputs from the sensors graphically on the User’s PC.
 
