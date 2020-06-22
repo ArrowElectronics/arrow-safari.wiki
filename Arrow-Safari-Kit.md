@@ -3,7 +3,7 @@
 2. [Assembling Kit](#assembling-the-kit)
 3. [Block Diagram](#system-block-diagram)
 ## Kit Contents
-The Arrow Safari Kit comes with almost everything you need to get up and running with a multiple-sensor solution. 
+The Arrow Safari Kit consists of everything you need to get up and running with a multiple-sensor solution.  
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Unassembled.JPG"
    </p>
