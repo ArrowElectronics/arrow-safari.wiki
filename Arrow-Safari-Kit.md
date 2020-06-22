@@ -18,12 +18,13 @@ It consists of the following:
 7. Precision [5.11kohm resistor](https://www.arrow.com/en/products/search?cat=&q=YR1B5K11CC+&r=true) 0.1% 15ppm 1/4W through-hole mount (not shown)
 8. [8GB MicroSD card](https://www.arrow.com/en/products/3259/adafruit-industries) (not shown)
 
+Note: These components are all available from Arrow.com.
+
 The only other requirements are:
 * PC running Windows 10
 * Small pieces of 22-24 gauge wire for connecting RTD temp sensor
 * Internet access for downloading software GUI
 
-Note: These components are all available from Arrow.com.
 
 ## Assembling the Kit
 
