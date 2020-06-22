@@ -7,6 +7,7 @@ The Arrow Safari Kit includes everything you need to get up and running with a m
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Unassembled.JPG"
    </p>
+
 It consists of the following:
 1. Arrow Safari multi-sensor input 96Boards mezzanine card p/n 96B-05SENSORADC-V2.0-ARROW
 2. [Novtech Meerkat 96Board](https://www.arrow.com/en/products/meerkat-001-013-0202/novtech-inc) 
