@@ -38,7 +38,7 @@ The Safari board has the following major components- refer to diagrams:
 #### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 
 ## Configurability
-Safari offers a lot of flexibility for the User from both a hardware and software perspective. 
+Safari offers a lot of flexibility for the User from both a hardware and software perspective: 
 
 ### Hardware Configurability
 The board has 4 multiple-input connectors running along 3 sides. Each connector uses convenient screw-terminals for attaching sensor leads. Additionally, each connector has its own AVdd and GND connections to allow for a simpler and more streamlined layout when connecting multiple sensors. 
