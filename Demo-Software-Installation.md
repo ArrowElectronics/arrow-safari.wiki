@@ -23,4 +23,3 @@ If this happens, click on 'More Info', then 'Run anyway':
    </p>
 
 ### [Next-Safari Demo Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
-### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
