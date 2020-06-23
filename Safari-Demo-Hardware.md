@@ -2,7 +2,7 @@
 2. [Assembling Kit](#assembling-the-kit)
 3. [Block Diagram](#system-block-diagram)
 ## Components
-To run the customer demo here are the recommended components available from Arrow.com: 
+To run the customer demo here are the recommended components (all available at Arrow.com): 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Unassembled.JPG"
    </p>
