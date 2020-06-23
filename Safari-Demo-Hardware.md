@@ -53,7 +53,7 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
 
-4. Assemble Safari board on top of Meerkat board using the mating low-speed and high-speed connectors on each board. 
+4. Assemble Safari board on top of Meerkat board using the mating low-speed connectors on each board. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
