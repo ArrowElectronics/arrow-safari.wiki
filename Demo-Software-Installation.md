@@ -22,6 +22,5 @@ If this happens, click on 'More Info', then 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG"/>
    </p>
 
-### [Next-Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-### [Previous- Arrow Safari Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Kit-Contents)
+### [Next-Safari Demo Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
