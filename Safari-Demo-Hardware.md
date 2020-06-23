@@ -1,4 +1,3 @@
-# Safari Demo Hardware
 1. [Components](#components)
 2. [Assembling Kit](#assembling-the-kit)
 3. [Block Diagram](#system-block-diagram)
