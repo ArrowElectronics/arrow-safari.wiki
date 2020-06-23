@@ -1,5 +1,7 @@
 1. [Components](#components)
-2. [Assembling the Hardware](#assembling-the-hardware)
+2. [Assemble Boards](#assemble-boards)
+3. [Power Test](#power-test)
+4. [Input Continuity Test]()
 3. [Block Diagram](#system-block-diagram)
 ## Components
 To run the customer demo here are the recommended components (all available at Arrow.com): 
@@ -23,7 +25,7 @@ The only other requirements are:
 * Internet access for downloading software GUI
 
 
-## Assembling the Hardware
+## Assemble Boards
 
 A. Insert Memory Card
 
