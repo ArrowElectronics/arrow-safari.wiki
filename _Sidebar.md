@@ -17,6 +17,9 @@
 1. [Introduction](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo#introduction)
 2. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 3. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
+4. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
+5. [Test all Inputs](https://github.com/ArrowElectronics/arrow-safari/wiki/Test-All-Inputs)
+6. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
 3. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 5. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
 5. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
