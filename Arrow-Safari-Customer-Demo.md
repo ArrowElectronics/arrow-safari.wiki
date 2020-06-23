@@ -19,4 +19,4 @@ The Safari Demonstration Kit features Arrow Electronics’ Safari 96Boards senso
 
 This User Guide contains instructions on how to set up and install software, connect the hardware and run the demonstration.
 
-### [Next-Safari Demo Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
+### [Next-Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
