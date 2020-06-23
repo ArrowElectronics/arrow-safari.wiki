@@ -1,5 +1,5 @@
 1. [Components](#components)
-2. [Assembling Kit](#assembling-the-kit)
+2. [Assembling the Hardware](#assembling-the-hardware)
 3. [Block Diagram](#system-block-diagram)
 ## Components
 To run the customer demo here are the recommended components (all available at Arrow.com): 
