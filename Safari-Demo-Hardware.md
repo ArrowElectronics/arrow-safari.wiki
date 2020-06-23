@@ -2,7 +2,7 @@
 2. [Assembling Kit](#assembling-the-kit)
 3. [Block Diagram](#system-block-diagram)
 ## Components
-To run the customer demo here are the recommended components: 
+To run the customer demo here are the recommended components available from Arrow.com: 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Unassembled.JPG"
    </p>
@@ -16,7 +16,6 @@ To run the customer demo here are the recommended components:
 7. Precision [5.11kohm resistor](https://www.arrow.com/en/products/search?cat=&q=YR1B5K11CC+&r=true) 0.1% 15ppm 1/4W through-hole mount (not shown)
 8. [8GB MicroSD card](https://www.arrow.com/en/products/3259/adafruit-industries) (not shown)
 
-Note: These components are all available from Arrow.com.
 
 The only other requirements are:
 * PC running Windows 10
@@ -24,7 +23,7 @@ The only other requirements are:
 * Internet access for downloading software GUI
 
 
-## Assembling the Kit
+## Assembling the Hardware
 
 A. Insert Memory Card
 
