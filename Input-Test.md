@@ -18,6 +18,7 @@ Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enabl
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
    </p>
 
+### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
 
 
 When running in test mode the voltages present on all 16 inputs are displayed and updated sequentially. Voltage displayed for inputs IN0-IN5 and IN8-IN13 should all be 2.5V. Voltage displayed for inputs IN6 and IN7 should both be 1.894V 
