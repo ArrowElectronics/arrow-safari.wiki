@@ -1,6 +1,7 @@
 1. [Components](#components)
 2. [Board Preparation and Assembly](#board-preparation-and-assembly)
 3. [Block Diagram](#system-block-diagram)
+
 ## Components
 To run the customer demo here are the recommended components (all available at Arrow.com): 
 <p align="center">
@@ -29,14 +30,16 @@ A. Insert Memory Card
 
 Insert microSD card containing Linux OS and Safari demo into Meerkat. If you have a blank SD card and need to download image [click here](https://github.com/ArrowElectronics/arrow-safari/wiki/How-to-Update-Image) for instructions. 
 
-B. Boards and USB connection
+B. Set DIP Switch to Boot from SD Card
 
-1. Turn the Meerkat board over and identify the small DPDT DIP switch on the bottom. Make sure both switches 1 and 2 are in the ON position as shown.
+Turn the Meerkat board over and identify the small DPDT DIP switch on the bottom. Make sure both switches 1 and 2 are in the ON position as shown.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat_bottom_DIP.jpeg"/>
    </p>
 
-2. Before connecting the Safari and Meerkat boards together it is necessary to modify one of the connectors. This will provide clearance for the Safari board and allow access to pins which are needed for the UART connection. Very carefully bend the 3 pins on connector J3 located next to the power input jack on the Meerkat board taking special care not to rip it off the board while doing so. 
+C. Bend Connector to Provide Clearance
+
+Before connecting the Safari and Meerkat boards together it is necessary to modify one of the connectors. This will provide clearance for the Safari board and allow access to pins which are needed for the UART connection. Very carefully bend the 3 pins on connector J3 located next to the power input jack on the Meerkat board taking special care not to rip it off the board while doing so. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat_top_pins.jpeg"/>
    </p>
@@ -44,7 +47,7 @@ B. Boards and USB connection
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat_side_pins.jpeg"/>
    </p>
 
-3. Connect the UART-to-USB cable to these 3 pins as follows:
+D. Connect the UART-to-USB cable to these 3 pins as follows:
 Black wire/GND to pin 'B'
 Yellow wire/RXD to pin 'W'
 Orange wire/TXD to pin 'G'
@@ -53,18 +56,18 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
 
-4. Assemble Safari board on top of Meerkat board using the mating low-speed connectors on each board. 
+E. Assemble Safari board on top of Meerkat board using the mating low-speed connectors on each board. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
-5. Set jumpers on top of Safari board as follows: 
+F. Set jumpers on top of Safari board as follows: 
 JP1 and JP3 off, JP2 and JP4 on;
 Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enable the on-board precision voltage reference for the ADC. 
 
 |Jumper|Settings| Description
 -------|--------|-------------
-|JP1|off|bypasses 32k resistor R6A when on
+|JP1|off|bypasses 32k resistor R6A
 |JP2|on|enables resistive divider on input IN6
 |JP3|off|bypasses 32k resistor R7A when on
 |JP4|on|enables resistive divider on input IN7
