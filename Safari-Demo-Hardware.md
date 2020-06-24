@@ -61,9 +61,7 @@ E. Assemble Safari board on top of Meerkat board using the mating low-speed conn
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
-F. Set jumpers on top of Safari board as follows: 
-JP1 and JP3 off, JP2 and JP4 on; this enables the resistive dividers on inputs IN6 and IN7.
-JP5 across pins 1-2 and JP6 across pins 3-4; this enables U5 the on-board precision voltage reference for the ADC. 
+F. Set jumpers on top of Safari board as follows:
 
 |Jumper|Settings| Description
 -------|--------|-------------
@@ -71,8 +69,8 @@ JP5 across pins 1-2 and JP6 across pins 3-4; this enables U5 the on-board precis
 |JP2|on|enables 100k resistor R6B for resistive divider on input IN6
 |JP3|off|enables 30.9k resistor R6A for resistive divider on input IN7
 |JP4|on|enables 100k resistor R6B for resistive divider on input IN7
-|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference
-|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference
+|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
+|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
