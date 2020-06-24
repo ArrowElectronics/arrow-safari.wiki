@@ -14,7 +14,7 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
 
-3. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
+3. Connect the 12V power supply to the Meerkat board.
 
 4. Wait approximately 15 seconds for the Meerkat to fully boot.
 
