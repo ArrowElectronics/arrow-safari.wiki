@@ -31,8 +31,15 @@ Then click 'Run anyway':
    </p>
 <p>
 6. A window will open (Note: it can take up to a minute for this to happen).
-[INSERT SAFARI TEST GUI PIC HERE]
+
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_disconnected.jpg"/>
+   </p>
+
 7. 
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.jpg"/>
+   </p>
 
 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
