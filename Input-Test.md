@@ -24,9 +24,8 @@ Leave the Red/VCC wire unconnected as it is not needed
 |JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
 |JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
 
-[NOTE: INSERT NEW PICTURE WITH CORRECT JUMPER SETTINGS]
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_jumpers.JPG"/>
    </p>
 
 4. Connect the 12V power supply to the Meerkat board. Wait approximately 15 seconds for the Meerkat to fully boot.
