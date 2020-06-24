@@ -59,13 +59,17 @@ Then click 'Run anyway':
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.JPG"/>
    </p>
+
+8. Apply a voltage between 0 and 2.5V to each of the inputs IN0 through IN13. These inputs correspond to channels 0-13. Channel 14 is connected to the on-board voltage reference and should read approximately 2.5V. Channel 15 is connected to GND at the voltage reference and should read 0V. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_running.JPG"/>
    </p>
 
-8. Apply a voltage between 0 and 2.5V to each of the inputs IN0 through IN13. These inputs correspond to channels 0-13. Channel 14 is connected to the on-board voltage reference and should read approximately 2.5V. Channel 15 is connected to GND at the voltage reference and should read 0V. 
 Here are the inputs. 
 [INSERT PICTURE WITH INPUTS CLEARLY MARKED]
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_inputs.JPG"/>
+   </p>
 
 * CAUTION: When applying a voltage make sure you are connecting to one of the inputs and not a power supply or GND. One way to safeguard against damage should you accidentally probe a power supply or GND is to put a small value resistor such as 100 ohms in series with your power supply output as shown:
 [INSERT PICTURE OF WIRE WITH RESISTOR IN SERIES]
