@@ -48,21 +48,12 @@ Before connecting the Safari and Meerkat boards together it is necessary to modi
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Meerkat_side_pins.jpeg"/>
    </p>
 
-D. Connect the UART-to-USB cable to these 3 pins as follows:
-Black wire/GND to pin 'B'
-Yellow wire/RXD to pin 'W'
-Orange wire/TXD to pin 'G'
-Leave the Red/VCC wire unconnected as it is not needed
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
-   </p>
-
-E. Assemble Safari board on top of Meerkat board using the mating low-speed connectors on each board. It should like this: 
+D. Assemble Safari board on top of Meerkat board using the mating low-speed connectors on each board. It should like this: 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
-F. Set jumpers on top of Safari board as follows (see picture below):
+E. Set jumpers on top of Safari board as follows (see picture below):
 
 |Jumper|Settings| Description
 -------|--------|-------------
