@@ -1,3 +1,4 @@
+# Introduction
 In order to demonstrate some of the capabilities of the Safari board an application has been written which, when used along with the recommended hardware allows the user to view the outputs of 3 connected analog sensors in real time on a PC.
 Here are instructions on where to obtain the hardware and software, how to connect the hardware, install the software and run the demonstration.
 
