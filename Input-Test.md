@@ -4,7 +4,16 @@ When running in test mode the voltages present on all 16 inputs are displayed an
 
 ## Instructions
 1. Before running in Test mode, make sure boards are set as follows per instructions given in the [Board Preparation and Assembly](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#board-preparation-and-assembly) section and software program labeled 'safari_test.exe' is downloaded per the [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation) section of this wiki. 
-2. 
+
+2. Connect one end of the UART-to-USB cable to any available port on your PC. Connect the other end to these 3 pins as follows:
+Black wire/GND to pin 'B'
+Yellow wire/RXD to pin 'W'
+Orange wire/TXD to pin 'G'
+Leave the Red/VCC wire unconnected as it is not needed
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
+   </p>
+
 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
 
