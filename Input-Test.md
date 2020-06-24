@@ -65,7 +65,6 @@ Then click 'Run anyway':
    </p>
 
 Here are the inputs. 
-[INSERT PICTURE WITH INPUTS CLEARLY MARKED]
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_inputs.JPG"/>
    </p>
