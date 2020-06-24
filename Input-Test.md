@@ -18,9 +18,6 @@ Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enabl
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
    </p>
 
-### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
-
-
 When running in test mode the voltages present on all 16 inputs are displayed and updated sequentially. Voltage displayed for inputs IN0-IN5 and IN8-IN13 should all be 2.5V. Voltage displayed for inputs IN6 and IN7 should both be 1.894V 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
 
@@ -28,3 +25,5 @@ For details on the registers see On-Chip Registers starting on page 78 of the AD
 Q: The screen says I am connected to the COM port but when I hit 'Start Test' nothing happens </p>
 
 A: Check that microSD card is properly inserted into the Meerkat board. If not, stop test, disconnect from COM port, exit out of 'safari_text.exe' GUI, unplug Meerkat from power supply. Insert microSD card, plug p/s back in, start up safari.exe, reconnect to COM port and rerun test. 
+
+### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
