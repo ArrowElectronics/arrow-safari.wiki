@@ -1,6 +1,5 @@
 The Safari board's 16 inputs IN0-IN15 can be quickly tested by using the program 'safari_test.exe' found on the [Code](https://github.com/ArrowElectronics/arrow-safari) page of this Wiki. To do this you simply run this test, apply a known voltage to each of the inputs and read the outputs on the screen.
 When running in test mode the voltages present on all 16 inputs are displayed and updated sequentially. 
-Voltage displayed for inputs IN0-IN5 and IN8-IN13 should all be 2.5V. Voltage displayed for inputs IN6 and IN7 should both be 1.894V 
 
 ## Instructions
 1. Before running in Test mode, make sure boards are set as follows per instructions given in the [Board Preparation and Assembly](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#board-preparation-and-assembly) section and software program labeled 'safari_test.exe' is downloaded per the [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation) section of this wiki. 
