@@ -61,12 +61,12 @@ Then click 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.JPG"/>
    </p>
 
+8. Apply a voltage between 0 and 2.5V to each of the inputs and check the corresponding number displayed in the window.
 
-For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
+* CAUTION: When applying a voltage make sure you are connecting to one of the inputs and not a power supply or GND. One way to safeguard against damage should you accidentally probe a power supply or GND is to put a small value resistor in series with your power supply output as shown:
+[INSERT PICTURE OF WIRE WITH RESISTOR IN SERIES]
 
-## Troubleshooting
-Q: The screen says I am connected to the COM port but when I hit 'Start Test' nothing happens </p>
-
-A: Check that microSD card is properly inserted into the Meerkat board. If not, stop test, disconnect from COM port, exit out of 'safari_text.exe' GUI, unplug Meerkat from power supply. Insert microSD card, plug p/s back in, start up safari.exe, reconnect to COM port and rerun test. 
+Note: If you don't have an extra power supply available for this test you can take a jumper wire and connect one end to the green IOVDD test point on the Safari board and touch the other end to each of the inputs. This will apply approximately 1.8V.
+[INSERT PICTURE OF JUMPER TO IOVDD]
 
 ### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
