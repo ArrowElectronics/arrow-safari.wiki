@@ -1,5 +1,5 @@
 1. [Components](#components)
-2. [Assemble Boards](#assemble-boards)
+2. [Board Preparation and Assembly](#board-preparation-and-assembly)
 3. [Block Diagram](#system-block-diagram)
 ## Components
 To run the customer demo here are the recommended components (all available at Arrow.com): 
@@ -23,7 +23,7 @@ The only other requirements are:
 * Internet access for downloading software GUI
 
 
-## Assemble Boards
+## Board Preparation and Assembly
 
 A. Insert Memory Card
 
