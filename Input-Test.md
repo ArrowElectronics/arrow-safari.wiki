@@ -70,8 +70,10 @@ Here are the inputs.
    </p>
 
 * CAUTION: When applying a voltage make sure you are connecting to one of the inputs and not a power supply or GND. One way to safeguard against damage should you accidentally probe a power supply or GND is to put a small value resistor such as 100 ohms in series with your power supply output as shown:
-[INSERT PICTURE OF WIRE WITH RESISTOR IN SERIES]
 
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/resistor.jpeg"/>
+   </p>
 Note: If you don't have an extra power supply available for this test you can take a jumper wire and connect one end to the green IOVDD test point on the Safari board and touch the other end to each of the inputs. This will apply approximately 1.8V.
 
 <p align="center">
