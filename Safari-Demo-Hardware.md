@@ -61,7 +61,7 @@ E. Assemble Safari board on top of Meerkat board using the mating low-speed conn
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
-F. Set jumpers on top of Safari board as follows:
+F. Set jumpers on top of Safari board as follows (see picture):
 
 |Jumper|Settings| Description
 -------|--------|-------------
