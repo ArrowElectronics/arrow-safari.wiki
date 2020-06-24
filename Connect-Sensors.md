@@ -18,4 +18,4 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Sensor_Wiring.JPG"
    </p>
 
-You are now ready to move on to the section on running the [customer demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo).
+### [Next- Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
