@@ -33,12 +33,12 @@ Then click 'Run anyway':
 6. A window will open (Note: it can take up to a minute for this to happen).
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_disconnected.jpg"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_disconnected.JPG"/>
    </p>
 
 7. 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.jpg"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.JPG"/>
    </p>
 
 
