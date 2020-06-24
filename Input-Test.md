@@ -18,7 +18,13 @@ Leave the Red/VCC wire unconnected as it is not needed
 
 4. Wait approximately 15 seconds for the Meerkat to fully boot.
 
-5. On your PC click on file 'safari_test.exe'. 
+5. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
+   </p>
+
+## Run the Test
+1. On your PC click on file 'safari_test.exe'. 
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
 </p>
@@ -30,13 +36,13 @@ Then click 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="600" />
    </p>
 <p>
-6. A window will open (Note: it can take up to a minute for this to happen).
+6. A window will open (Note: it can take up to a minute for this to happen). Select the COM port corresponding to this demo and click 'Connect'.
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_disconnected.JPG"/>
    </p>
 
-7. 
+7. Once you see the message 'Connected' go ahead and click on 'Start Test':
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.JPG"/>
    </p>
