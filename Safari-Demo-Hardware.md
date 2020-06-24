@@ -16,6 +16,7 @@ To run the customer demo here are the recommended components (all available at A
 6. Sparkfun [CAB-12977](https://www.arrow.com/en/products/cab-12977/sparkfun-electronics) UART-to-USB cable (not shown) 
 7. Precision [5.11kohm resistor](https://www.arrow.com/en/products/search?cat=&q=YR1B5K11CC+&r=true) 0.1% 15ppm 1/4W through-hole mount (not shown)
 8. [8GB or larger MicroSD card](https://www.arrow.com/en/products/3259/adafruit-industries) (not shown)
+9. Optional: Sensirion [SDP816-125PA](https://www.arrow.com/en/products/sdp816-125pa/sensirion-ag) Differential Pressure Sensor (not shown)
 
 
 The only other requirements are:
