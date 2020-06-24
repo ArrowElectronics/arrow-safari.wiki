@@ -60,7 +60,7 @@ Leave the Red/VCC wire unconnected as it is not needed
 
 
 ## System Block Diagram
-### The Safari Customer Demo is comprised of these components as indicated by the picture:
+### The Safari Customer Demo is comprised of these components as indicated by the picture (sensors not shown):
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
    </p>
