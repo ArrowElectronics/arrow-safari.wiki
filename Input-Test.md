@@ -15,8 +15,10 @@ Leave the Red/VCC wire unconnected as it is not needed
    </p>
 
 3. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
-3. Wait approximately 15 seconds for the Meerkat to fully boot.
-4. On your PC click on file 'safari_test.exe'. Note: it can take up to a minute for this to open.
+
+4. Wait approximately 15 seconds for the Meerkat to fully boot.
+
+5. On your PC click on file 'safari_test.exe'. 
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
 </p>
@@ -28,7 +30,9 @@ Then click 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="600" />
    </p>
 <p>
-
+6. A window will open (Note: it can take up to a minute for this to happen).
+[INSERT SAFARI TEST GUI PIC HERE]
+7. 
 
 
 For details on the registers see On-Chip Registers starting on page 78 of the AD7124-8 datasheet. 
