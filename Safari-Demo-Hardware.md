@@ -65,5 +65,5 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
    </p>
 
-
+### [Next-Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 #### Go to [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
