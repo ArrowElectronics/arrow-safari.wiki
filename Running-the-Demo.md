@@ -9,14 +9,15 @@
 First the kit components must be connected together and software downloaded. If you have not already done this, click on these links [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation) and [Assembling the Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#assembling-the-hardware) and follow the instructions.
 
 ## Making the Connection
-1. Connect the 12V power supply to the Meerkat board. 
-
-2. Wait approximately 15 seconds for the Meerkat to fully boot.
-
-3. Connect the USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
+1. Connect the USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
+
+2. Connect the 12V power supply to the Meerkat board. 
+
+3. Wait approximately 15 seconds for the Meerkat to fully boot.
+
 4. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
