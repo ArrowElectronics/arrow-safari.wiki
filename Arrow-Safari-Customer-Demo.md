@@ -5,8 +5,11 @@ Here are instructions on where to obtain the hardware and software, how to conne
 # Table of Contents
 1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
-3. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-4. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
-5. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
+3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
+4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
+5. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
+6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
+7. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
+8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
 
 ### [Next-Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
