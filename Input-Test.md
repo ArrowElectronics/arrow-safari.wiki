@@ -75,7 +75,7 @@ Here are the inputs.
 Note: If you don't have an extra power supply available for this test you can take a jumper wire and connect one end to the green IOVDD test point on the Safari board and touch the other end to each of the inputs. This will apply approximately 1.8V.
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper.jpeg"/>
    </p>
 
 ### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
