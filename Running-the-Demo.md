@@ -6,7 +6,7 @@
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. First the kit components must be connected together. Click on this link [Assembling the Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#assembling-the-hardware) and follow the instructions if you haven't already done this.
+1. First the kit components must be connected together and software downloaded. If you have not already done this, click on these links [Assembling the Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#assembling-the-hardware) and follow the instructions.
 2. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
 3. Wait approximately 15 seconds for the Meerkat to fully boot.
 4. Launch Safari GUI software by clicking on file 'safari.exe'. 
