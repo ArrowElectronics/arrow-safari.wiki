@@ -14,9 +14,22 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
    </p>
 
-3. Connect the 12V power supply to the Meerkat board.
+3. Set jumpers on top of Safari board as follows (see picture below):
 
-4. Wait approximately 15 seconds for the Meerkat to fully boot.
+|Jumper|Settings| Description
+-------|--------|-------------
+|JP1|off|enables 30.9k resistor R6A for resistive divider on input IN6
+|JP2|on|enables 100k resistor R6B for resistive divider on input IN6
+|JP3|off|enables 30.9k resistor R6A for resistive divider on input IN7
+|JP4|on|enables 100k resistor R6B for resistive divider on input IN7
+|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
+|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
+
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
+   </p>
+
+4. Connect the 12V power supply to the Meerkat board. Wait approximately 15 seconds for the Meerkat to fully boot.
 
 5. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
 <p align="center">
