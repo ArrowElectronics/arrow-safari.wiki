@@ -58,6 +58,22 @@ Leave the Red/VCC wire unconnected as it is not needed
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
+5. Set jumpers on top of Safari board as follows: 
+JP1 and JP3 off, JP2 and JP4 on;
+Jumper for JP5 is across pins 1-2 and jumper for JP6 is across pins 3-4 to enable the on-board precision voltage reference for the ADC. 
+
+|Jumper|Settings| Description
+-------|--------|-------------
+|JP1|off|bypasses 32k resistor R6A when on
+|JP2|on|enables resistive divider on input IN6
+|JP3|off|bypasses 32k resistor R7A when on
+|JP4|on|enables resistive divider on input IN7
+|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference
+|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference
+
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
+   </p>
 
 ## System Block Diagram
 ### The Safari Customer Demo is comprised of these components as indicated by the picture (sensors not shown):
