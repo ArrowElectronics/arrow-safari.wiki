@@ -53,21 +53,7 @@ D. Assemble Safari board on top of Meerkat board using the mating low-speed conn
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg"/>
    </p>
 
-E. Set jumpers on top of Safari board as follows (see picture below):
-
-|Jumper|Settings| Description
--------|--------|-------------
-|JP1|off|enables 30.9k resistor R6A for resistive divider on input IN6
-|JP2|on|enables 100k resistor R6B for resistive divider on input IN6
-|JP3|off|enables 30.9k resistor R6A for resistive divider on input IN7
-|JP4|on|enables 100k resistor R6B for resistive divider on input IN7
-|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
-|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
-
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/test_jumpers.PNG"/>
-   </p>
-
+E. Don't worry about the jumpers on top of the board; we will set these in a subsequent step.
 ## System Block Diagram
 ### The Safari Customer Demo is comprised of these components as indicated by the picture (sensors not shown):
 <p align="center">
