@@ -1,15 +1,28 @@
 ### This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 1. [Initial Setup](#initial-setup)
-2. [Connecting PC to the Demo Kit](#connecting-PC-to-the-demo-kit)
+2. [Making the Connection](#making-the-connection)
 3. [Run the Demo](#run-the-demo)
 4. [Understanding the Data](#understanding-the-data)
 
 ## Initial Setup
-1. First the kit components must be connected together and software downloaded. If you have not already done this, click on these links [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation) and [Assembling the Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#assembling-the-hardware) and follow the instructions.
-2. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
-3. Wait approximately 15 seconds for the Meerkat to fully boot.
-4. Launch Safari GUI software by clicking on file 'safari.exe'. 
+First the kit components must be connected together and software downloaded. If you have not already done this, click on these links [Demo Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation) and [Assembling the Hardware](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware#assembling-the-hardware) and follow the instructions.
+
+## Making the Connection
+1. Connect the 12V power supply to the Meerkat board. Alternatively you can power from your PC by connect a USB cable from the Meerkat to a second USB port on your PC.
+2. Wait approximately 15 seconds for the Meerkat to fully boot.
+3. Connect the USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
+   </p>
+4. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
+   </p>
+
+
+## Run the Demo
+1. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
@@ -23,37 +36,22 @@ Then click 'Run anyway':
    </p>
 <p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-
-## Connecting PC to the Demo Kit
-1. Connect the USB-to-UART cable between connector J3 on the Meerkat board and any available port on your PC.
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/UART_connections.jpg"/>
-   </p>
-2. On your PC running Windows 10 open up Device Manager. Look under 'Ports' to see which COM port the Meerkat is connected to. Note: if there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
-   </p>
-3. In the Serial Connection section of the Setup tab in the GUI, click on 'Refresh' then use the drop-down menu to select the appropriate serial port and click the connect button. 
+2. In the Serial Connection section of the Setup tab in the GUI, click on 'Refresh' then use the drop-down menu to select the appropriate serial port and click the connect button. 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_disconnected.JPG"/>
    </p>
 
-4. Wait approximately 10 seconds for the connection to complete
+3. Wait approximately 10 seconds for the connection to complete as indicated by the word 'Connected':
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_connected.JPG"/>
    </p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-
-
-## Run the Demo
-1. Navigate to the Safari Data tab in the GUI
-2. Click the Start Demo button
+4. Navigate to the Safari Data tab in the GUI
+5. Click the Start Demo button
 <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
       </p>
-3. You should see something similar to this depending on how you move the accelerometer. In this particular plot the accelerometer and temperature sensor are mounted to a motor.
+6. You should see something similar to this. depending on how you move the accelerometer. In this particular plot the accelerometer and temperature sensor are mounted to a motor.
 <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Demo_plots.JPG"/>
       </p> 
