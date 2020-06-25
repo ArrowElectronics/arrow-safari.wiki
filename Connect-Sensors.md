@@ -1,4 +1,4 @@
-The demo software allows you to connect an accelerometer, RTD temperature probe and optional diffential pressure sensor and view the outputs.
+The demo software allows you to connect an accelerometer, RTD temperature probe and optionally a differential pressure sensor and view the outputs.
 Here are instructions for connecting the accelerometer and temperature sensor:
 
 ## Accelerometer 
@@ -17,5 +17,7 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Sensor_Wiring.JPG"
    </p>
+
+## Pressure Sensor
 
 ### [Next- Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
