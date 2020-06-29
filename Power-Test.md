@@ -2,6 +2,7 @@ Before connecting anything to the inputs it is a good idea to test the power to 
 1. Plug AC-to-DC power supply into AC wall outlet and insert barrel jack into receptacle on the Meerkat board.
 2. Check that all 4 LEDs on the Safari- red, blue, yellow, green- are on. These LEDs correspond to the following power supplies:
 </p>
+
 Red: 5VDC output from Meerkat
 </p>
 
