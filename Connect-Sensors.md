@@ -23,7 +23,7 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 2. Connect wires for OCS and GND together (pins 3 and 1- see diagram) then connect to AGND on board
 3. Connect wire from VDD on sensor (pin 2) to AVDD on board
 4. Connect wire from AOUT on sensor (pin 4) to IN6 on board
-5. Make sure jumper is connected across pins on connector JP2 as shown. This enables the resistive divider which scales the pressure sensor's 0-3.3V output to 0-2.5V so it does not exceed the input range of the AD7124 using the 2.5V reference.
+5. Make sure jumper is connected across pins on connector JP2 as shown. This enables the resistive divider which scales the pressure sensor's 0-3.3V output to 0-2.5V so it does not exceed the input range of the AD7124 when used with the on-board 2.5V reference.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper_JP2.JPG"/>
    </p>
