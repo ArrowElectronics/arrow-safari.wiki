@@ -15,14 +15,15 @@ Leave the Red/VCC wire unconnected as it is not needed
 
 3. Set jumpers on top of Safari board as follows (see picture below):
 
-|Jumper|Settings| Description
--------|--------|-------------
-|JP1|on|bypasses 30.9k resistor R6A on input IN6
-|JP2|off|disables 100k resistor R6B for resistive divider on input IN6
-|JP3|on|bypasses 30.9k resistor R6A for resistive divider on input IN7
-|JP4|off|disables 100k resistor R6B for resistive divider on input IN7
-|JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
-|JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
+     |Jumper|Settings| Description
+     -------|--------|-------------
+     |JP1|on|bypasses 30.9k resistor R6A on input IN6
+     |JP2|off|disables 100k resistor R6B for resistive divider on input IN6
+     |JP3|on|bypasses 30.9k resistor R6A for resistive divider on input IN7
+     |JP4|off|disables 100k resistor R6B for resistive divider on input IN7
+     |JP5|across pins 1-2|enables positive output (2.5V) from precision voltage reference U5
+     |JP6|across pins 3-4|enables negative output (GND) from precision voltage reference U5
+
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_jumpers.JPG"/>
