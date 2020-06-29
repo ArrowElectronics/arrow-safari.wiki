@@ -1,5 +1,5 @@
-The demo software allows you to connect an accelerometer, RTD temperature probe and optionally a differential pressure sensor and view the outputs.
-Here are instructions for connecting the accelerometer and temperature sensor:
+The demo software allows you to connect an accelerometer, RTD temperature probe and a differential pressure sensor and view the outputs.
+Here are instructions:
 
 ## Accelerometer 
 
@@ -19,5 +19,14 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
    </p>
 
 ## Pressure Sensor
+1. Connect wiring harness to the pressure sensor
+2. Connect wires for OCS and GND together (pins 3 and 1- see diagram) then connect to AGND on board
+3. Connect wire from VDD on sensor (pin 2) to AVDD on board
+4. Connect wire from AOUT on sensor (pin 4) to IN6 on board
+5. Make sure jumper is connected across pins on connector JP2 as shown. This enables the resistive divider which scales the pressure sensor's 0-3.3V output to 0-2.5V so it does not exceed the input range of the AD7124 using the 2.5V reference.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper2.jpeg"/>
+   </p>
+
 
 ### [Next- Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
