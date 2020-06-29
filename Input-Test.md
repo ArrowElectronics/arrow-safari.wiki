@@ -83,4 +83,5 @@ Note: If you don't have an extra power supply available for this test you can ta
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper.jpeg"/>
    </p>
+
 ### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
