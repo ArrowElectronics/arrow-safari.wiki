@@ -6,7 +6,7 @@ To access desired pages click below or links to the right
 ## [Safari Board](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
 ## [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_top.jpeg"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper2.jpeg"/>
    </p>
 
 ### [Safari FAE Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
