@@ -97,9 +97,6 @@ RTD= (Code x RREF)/ (2^N × Gain)
 Since we know the values of RREF (5.11kohms), N(24 bit ADC) and Gain(16), by reading the Code we can solve for RTD:  <br>
 RTD= (Code x 5.11kohms)/ (224 × 16)  <br>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Theory-of-Operation)
-### [Next- Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
-### [Previous- Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
 
 
