@@ -102,7 +102,7 @@ Note: If you are not seeing these plots go to the [Troubleshooting](https://gith
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Temperature_Data.PNG"/>
       </p>
 
-   c. The third plot labeled 'Pressure' is not used in the Customer Demo. 
+   c. The third plot labeled 'Pressure' is not shown here. 
 
 4. When the Data Format radio button at the bottom Safari Data tab is set to Raw the actual voltages output from the sensors are displayed.
     <p align="center">
