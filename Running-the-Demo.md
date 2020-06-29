@@ -118,8 +118,7 @@ Note: If you are not seeing these plots go to the [Troubleshooting](https://gith
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.PNG"/>
       </p>
- 
-   c. The bottom plot labeled 'Pressure' is not used in the Customer Demo.
+
 
 4. When you are finished with the demo just click the Stop Demo button and close out the GUI by clicking the 'X' in the top right corner.
 <p align="center">
