@@ -60,10 +60,7 @@ Then click 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_connected.JPG"/>
    </p>
 
-8. Apply a voltage between 0 and 2.5V to each of the inputs IN0 through IN13. These inputs correspond to channels 0-13. Channel 14 is connected to the on-board voltage reference and should read approximately 2.5V. Channel 15 is connected to GND at the voltage reference and should read 0V. 
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_running.JPG"/>
-   </p>
+8. Apply a voltage between 0 and 2.5V to each of the inputs IN0 through IN13. These inputs correspond to channels 0-13. See picture below. Channel 14 is connected to the on-board voltage reference and should read approximately 2.5V. Channel 15 is connected to GND at the voltage reference and should read 0V. 
 
 Here are the inputs. 
 <p align="center">
@@ -79,6 +76,9 @@ Note: If you don't have an extra power supply available for this test you can ta
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jumper.jpeg"/>
+   </p>
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_test_running.JPG"/>
    </p>
 
 ### [Next- Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
