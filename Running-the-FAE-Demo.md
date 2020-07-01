@@ -41,7 +41,7 @@ Then click 'Run anyway':
    </p>
 <p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
 ## Connecting to the Demo Kit
 1. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
@@ -58,7 +58,7 @@ Then click 'Run anyway':
 4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
 5. Wait approximately 15 seconds for the demo kit to fully power up.
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
 
 ## Run the Demo
@@ -133,7 +133,7 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
       </p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
+### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 ### [Next- FAE Demo Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Theory-of-Operation)
 ### [Previous- Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
