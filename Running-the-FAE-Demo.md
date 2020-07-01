@@ -22,6 +22,11 @@
    </p>
 
 4. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.
+</p>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/motor_on.JPG" width="600" />
+   </p>
+<p>
+
 5. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
