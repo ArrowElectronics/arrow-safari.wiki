@@ -66,20 +66,6 @@ Then click 'Run anyway':
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
-
-
-1. Navigate to the Safari Data tab in the GUI
-2. Click the Start Demo button in the Safari section of the GUI
-<p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Start.PNG"/>
-      </p>
- 
-3. Click the Stop Demo button to stop the demo
-<p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Stop.PNG"/>
-      </p>
-
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demonstration)
  
 ## Understanding the Data
 1. Navigate to the Safari Data tab in the GUI to view the data
