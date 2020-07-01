@@ -27,20 +27,6 @@
    </p>
 <p>
 
-5. Launch Safari GUI software by clicking on file 'safari.exe'. 
-**Note: it can take up to a minute for this to open.**
-</p>
-Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
-</p>
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/windows_protect.JPG" width="600" />
-   </p>
-<p>
-Then click 'Run anyway':
-</p>
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="600" />
-   </p>
-<p>
-
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
 ## Connecting to the Demo Kit
