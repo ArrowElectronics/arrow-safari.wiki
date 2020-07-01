@@ -44,19 +44,35 @@ Then click 'Run anyway':
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
 ## Connecting to the Demo Kit
-1. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
+1. Launch Safari GUI software by clicking on file 'safari.exe'. 
+**Note: it can take up to a minute for this to open.**
+</p>
+Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
+</p>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/windows_protect.JPG" width="600" />
    </p>
-1. In the Serial section of the Setup tab in the GUI, select the appropriate serial port and click the connect button. (Note: look under Ports using Device Manager on your PC to identify)
+<p>
+Then click 'Run anyway':
+</p>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG" width="600" />
+   </p>
+<p>
+
+2. In the Serial Connection section of the Setup tab in the GUI, click on 'Refresh' then use the drop-down menu to select the appropriate serial port and click the connect button. 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_Connect.PNG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_disconnected.JPG"/>
    </p>
 
-2. Wait approximately 10 seconds for the connection to complete
-3. Selected File-> Reboot. 
-4. On the Safari board push the MCU Reset button located on the edge adjacent to the low-speed 40-pin connector.
-5. Wait approximately 15 seconds for the demo kit to fully power up.
+3. Wait approximately 10 seconds for the connection to complete as indicated by the word 'Connected':
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Serial_port_connected.JPG"/>
+   </p>
+
+4. Navigate to the Safari Data tab in the GUI
+5. Click the Start Demo button
+<p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
+      </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
