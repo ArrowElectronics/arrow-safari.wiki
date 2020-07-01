@@ -12,7 +12,7 @@
    </p>
 <p>
 
-2. Make sure the microSD card is fully inserted into the Meerkat board. [INSERT PIC]
+2. Make sure the microSD card is fully inserted into the Meerkat board.
 </p>
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/SD_card.JPG" width="500" />
    </p>
@@ -21,7 +21,7 @@
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Power_LEDs.jpeg"/>
    </p>
 
-4. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.  [INSERT PIC]
+4. Wait approximately 15 seconds for the demo kit to fully power up. Check that the larger round LED located on the left side of the NXP Motor Control board is glowing blue-green.
 5. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
