@@ -27,9 +27,13 @@
    </p>
 <p>
 
-### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
-## Connecting to the Demo Kit
+5. On your PC running Windows 10 open up Device Manager. Look under 'Ports' and make a note of which COM port the Meerkat is connected to. If there are multiple devices listed, you can unplug the USB cable and plug it back in to identify the right one.
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG"/>
+   </p>
+
+## Run the Demo
 1. Launch Safari GUI software by clicking on file 'safari.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
@@ -63,7 +67,7 @@ Then click 'Run anyway':
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
 
-## Run the Demo
+
 1. Navigate to the Safari Data tab in the GUI
 2. Click the Start Demo button in the Safari section of the GUI
 <p align="center">
