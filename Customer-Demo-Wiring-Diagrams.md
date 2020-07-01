@@ -1,5 +1,5 @@
 ### Connections from the sensors to the Safari board
-#### Note: Colors shown for clarity and do not necessarily correspond to colors of wires supplied with kit
+#### Note: Colors shown for clarity and do not necessarily correspond to actual colors of wires
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_sensor_wiring.png"/>
