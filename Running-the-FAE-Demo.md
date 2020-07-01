@@ -66,9 +66,8 @@ Then click 'Run anyway':
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 
- 
 ## Understanding the Data
-1. Navigate to the Safari Data tab in the GUI to view the data
+1. The 3 plots show vibration of the motor, temperature of the motor, and pressure from the fan in that sequence. The units  
 2. The Data Streaming Method indicates how the GUI software is receiving the data. This field will either indicate “Cloud” if data is being received from Arrow Connect via MQTT or “Serial” if data is being received via the serial port connection to the demo kit or “None” if no data is currently being received.
    1. None
    <p align="center">
