@@ -1,6 +1,5 @@
 1. [Components](#components)
 2. [Board Preparation and Assembly](#board-preparation-and-assembly)
-3. [Block Diagram](#system-block-diagram)
 
 ## Components
 To run the customer demo here are the recommended components (all available at Arrow.com): 
@@ -54,11 +53,6 @@ D. Assemble Safari board on top of Meerkat board using the mating low-speed conn
    </p>
 
 E. Don't worry about the jumpers on top of the board; we will set these in a subsequent step.
-## System Block Diagram
-### The Safari Customer Demo is comprised of these components as indicated by the picture:
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block1.JPG"/>
-   </p>
 
 ### [Next-Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 #### Go to [Home](https://github.com/ArrowElectronics/arrow-safari/wiki)
