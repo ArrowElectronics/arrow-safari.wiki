@@ -7,21 +7,15 @@ The sensors are connected to the Safari board which performs signal processing a
 
 Results are viewed graphically on the User's PC using a software GUI.
 
-To borrow one of these demo kits contact Arrow's [Testdrive](https://arrowelectronics.sharepoint.com/sites/ArrowEngineering/Pages/Testdrive.aspx) department. Analog Devices FAEs contact your local Arrow FAE to arrange. 
+The following contains instructions on how to set up and install software, connect the hardware and run the demonstration.
+
+Arrow FAEs: To borrow one of these demo kits contact Arrow's [Testdrive](https://arrowelectronics.sharepoint.com/sites/ArrowEngineering/Pages/Testdrive.aspx) department. Analog Devices FAEs contact your local Arrow FAE to arrange. 
 
 # Table of Contents
-1. [Introduction](#introduction)
-2. [FAE Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Kit-Contents)
-3. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
-4. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
-5. [Demo Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Theory-of-Operation)
-6. [FAE Demo Troubleshooting and FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Troubleshooting)
-
- 
-## Introduction
-The Safari Demonstration Kit features Arrow Electronics’ Safari 96Boards sensor interface mezzanine card configured to monitor the vibration, temperature and pressure produced by an electric motor. 
-Used in conjunction with Novtech’s ‘Meerkat’ 96Board featuring an i.MX7 MCU, this demo allows one to view the outputs from the sensors graphically on the User’s PC.
-
-This User Guide contains instructions on how to set up and install software, connect the hardware and run the demonstration.
+1. [FAE Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Kit-Contents)
+2. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software)
+3. [Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
+4. [Demo Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Theory-of-Operation)
+5. [FAE Demo Troubleshooting and FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Troubleshooting)
 
 ### [Next- FAE Demo Kit Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Kit-Contents)
