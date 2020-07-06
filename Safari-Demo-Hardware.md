@@ -55,9 +55,9 @@ D. Assemble Safari board on top of Meerkat board using the mating low-speed conn
 
 E. Don't worry about the jumpers on top of the board; we will set these in a subsequent step.
 ## System Block Diagram
-### The Safari Customer Demo is comprised of these components as indicated by the picture (sensors not shown):
+### The Safari Customer Demo is comprised of these components as indicated by the picture:
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%2BMeerkat_Block.PNG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block1.JPG"/>
    </p>
 
 ### [Next-Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
