@@ -1,11 +1,11 @@
-The demo software allows you to connect an accelerometer, RTD temperature probe and a differential pressure sensor and view the outputs.
+The demo software allows you to connect the Analog Devices ADXL203EB accelerometer eval board, Adafruit 3290 RTD temperature probe and Sensirion differential pressure sensor and view the outputs.
 Here are instructions:
 
-## Accelerometer 
+## ADXL203EB Accelerometer Eval Board 
 
 Connect 4-pin connector cable to the ADXL203EB accelerometer board leaving pin ST unconnected. Identify the color of the wire connected to pin +V on the ADLX203EB; connect the other end to Safari board connector J1 pin 1 (AVdd) and tighten down using a small screwdriver. Similarly connect the wire on pin X to J1 pin 2 (IN0) on Safari, and the wire on pin G to J1 pin 4 (ground). See picture below.
 
-## RTD Temperature Probe
+## Adafruit 3290 RTD Temperature Probe
 
 This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and insert into terminal J2 on Safari as shown in these diagrams, tightening down on corresponding screws.
 1. Connect wire between pins IN2 and REF+
@@ -18,7 +18,7 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/sensor_hookup.JPG"
    </p>
 
-## Pressure Sensor
+## Sensirion Differential Pressure Sensor
 1. Connect wiring harness to the pressure sensor
 2. Connect wires for OCS and GND together (pins 3 and 1- see diagram) then connect to AGND on board
 3. Connect wire from VDD on sensor (pin 2) to AVDD on board
