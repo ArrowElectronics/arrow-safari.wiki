@@ -126,4 +126,3 @@ Note: If you are not seeing these plots go to the [Troubleshooting](https://gith
       </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-### [Next-Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
