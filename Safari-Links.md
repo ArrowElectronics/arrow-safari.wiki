@@ -9,4 +9,4 @@
 * [96boards.org](https://www.96boards.org/)
 
 ### [Next- Troubleshooting](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Troubleshooting)
-### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
+### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Appendix)
