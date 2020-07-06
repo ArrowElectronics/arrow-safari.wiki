@@ -2,6 +2,9 @@
 2. [ADC Configuration Settings](#ADC-Configuration-Settings)
 3. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
 
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block1.JPG"/>
+   </p>
 
 ## Description of data flow-
 
