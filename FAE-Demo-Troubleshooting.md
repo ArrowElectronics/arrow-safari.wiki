@@ -46,5 +46,3 @@ Problem: Motor control board does not spin motor, even after pushing button SW2 
 Solution: Board is receiving power but there is something wrong with the control instructions from the Kinetis MCU to the motor control board. Contact ESC for help. You may be able to reprogram the Kinetis board using downloadable files. 
 
 ### [Return to Top](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Troubleshooting)
-
-### [Return to Appendix Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
