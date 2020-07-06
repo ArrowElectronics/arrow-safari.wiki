@@ -1,5 +1,6 @@
-The demo software allows you to connect the Analog Devices ADXL203EB accelerometer eval board, Adafruit 3290 RTD temperature probe and Sensirion differential pressure sensor and view the outputs.
-Here are instructions:
+The demo software allows you to connect the Analog Devices ADXL203EB accelerometer eval board, Adafruit 3290 RTD temperature probe and Sensirion SDP816-125PA differential pressure sensor and view the outputs. Note: in order for the results on the GUI to be displayed in units of g's for acceleration, degC for temperature and Pa for pressure, the formulas for converting the sensor outputs from volts have been pre-programmed into the host Meerkat board.
+
+Here are instructions for connecting the sensors:
 
 ## ADXL203EB Accelerometer Eval Board 
 
