@@ -18,7 +18,7 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/sensor_hookup.JPG"
    </p>
 
-## Sensirion Differential Pressure Sensor
+## Sensirion SDP816-125PA Differential Pressure Sensor
 1. Connect wiring harness to the pressure sensor
 2. Connect wires for OCS and GND together (pins 3 and 1- see diagram) then connect to AGND on board
 3. Connect wire from VDD on sensor (pin 2) to AVDD on board
