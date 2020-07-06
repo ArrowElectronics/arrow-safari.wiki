@@ -97,7 +97,7 @@ Since we know the values of RREF (5.11kohms), N(24 bit ADC) and Gain(16), by rea
 RTD= (Code x 5.11kohms)/ (224 × 16)  <br>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Theory-of-Operation)
-### [Next- Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix)
+### [Next- FAE Demo Troubleshooting and FAQ](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Troubleshooting)
 ### [Previous- Running the Demonstration](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 ### [Return to Demo Table of Contents](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-FAE-Demo)
 
