@@ -84,7 +84,7 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Format_Converted.PNG"/>
       </p>
  
-   a. The top plot shows the reading from the accelerometer. The Y-axis is acceleration measured in G’s and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   a. The top plot shows the reading from the accelerometer. The Y-axis is acceleration measured in g’s and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/accelerometer_plot.JPG"/>
       </p>
