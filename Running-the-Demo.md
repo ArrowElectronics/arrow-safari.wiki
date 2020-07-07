@@ -64,7 +64,7 @@ Then click 'Run anyway':
 4. Navigate to the Safari Data tab in the GUI
 5. Click the Start Demo button
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/start_demo.JPG"/>
       </p>
 6. You should see something similar to this. depending on how you move the accelerometer. In this particular plot the accelerometer and temperature sensor are mounted to a motor.
 <p align="center">
