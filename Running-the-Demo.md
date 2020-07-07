@@ -131,7 +131,7 @@ Note: If you are not seeing these plots go to the [Troubleshooting](https://gith
 
 4. When you are finished with the demo just click the Stop Demo button and close out the GUI by clicking the 'X' in the top right corner.
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Stop_demo.JPG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/stop_demo.JPG"/>
       </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
