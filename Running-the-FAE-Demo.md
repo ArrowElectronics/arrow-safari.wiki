@@ -109,9 +109,14 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_0_Voltage.PNG"/>
       </p>
  
-   b. The next plot, Channel 4 Voltage, shows the raw voltage from the temperature probe as measured on channel 4 of the AD7124. The Y-axis is Voltage and X-axis corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   b. The second plot, Channel 4 Voltage, shows the raw voltage from the temperature probe as measured on channel 4 of the AD7124. The Y-axis is Voltage and X-axis corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.PNG"/>
+      </p>
+
+   c. The third plot, Channel 6 Voltage, shows the raw voltage from the pressure sensor as measured on channel 6 of the AD7124. The Y-axis is Voltage and X-axis corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   <p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_6_Voltage.PNG"/>
       </p>
 
 
