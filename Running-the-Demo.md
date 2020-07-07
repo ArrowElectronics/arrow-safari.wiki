@@ -94,15 +94,19 @@ Note: If you are not seeing these plots go to the [Troubleshooting](https://gith
  
    a. The top plot shows the reading from the accelerometer. The Y-axis is acceleration measured in G’s and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Accelerometer_Data.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/accelerometer_plot.JPG"/>
       </p>
  
    b. The next plot shows the reading from the temperature sensor. The Y-axis is temperature measured in degrees Celsius and the X-axis again corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Temperature_Data.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/temperature_plot.JPG"/>
       </p>
 
-   c. The third plot labeled 'Pressure' is not shown here. 
+   c. The third plot shows the reading from the pressure sensor. The Y-axis is pressure measured in Pascals and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   <p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/pressure_plot.JPG"/>
+      </p>
+ 
 
 4. When the Data Format radio button at the bottom Safari Data tab is set to Raw the actual voltages output from the sensors are displayed.
     <p align="center">
