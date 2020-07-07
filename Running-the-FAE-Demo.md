@@ -79,53 +79,52 @@ Then click 'Run anyway':
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/streaming_none.JPG"/>
       </p>
  
-3. Default setting for all plots is to display the sensor outputs after they have been converted from volts. This is done by the Meerkat board using formulas which have been taken from the datasheets and stored in files.
+3. Default setting for both plots is to display the sensor outputs after they have been converted from volts. This is done by the Meerkat board using formulas which have been taken from the datasheets and stored in files.
    <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Format_Converted.PNG"/>
       </p>
  
-   a. The top plot shows the reading from the accelerometer which is mounted to the motor. The Y-axis is acceleration measured in G’s and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   a. The top plot shows the reading from the accelerometer. The Y-axis is acceleration measured in G’s and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Accelerometer_Data.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/accelerometer_plot.JPG"/>
       </p>
  
-   b. The next plot shows the reading from the temperature sensor which is taped to the motor. The Y-axis is temperature measured in degrees Celsius and the X-axis again corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   b. The next plot shows the reading from the temperature sensor. The Y-axis is temperature measured in degrees Celsius and the X-axis again corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Temperature_Data.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/temperature_plot.JPG"/>
       </p>
 
-   c. The third plot displays the output of the pressure sensor which is mounted to the fan shroud. The Y-axis is pressure measured in Pascals and X-axis indicates the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
-    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Pressure_Data.PNG"/>
+   c. The third plot shows the reading from the pressure sensor. The Y-axis is pressure measured in Pascals and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   <p align="center">
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/pressure_plot.JPG"/>
       </p>
  
+
 4. When the Data Format radio button at the bottom Safari Data tab is set to Raw the actual voltages output from the sensors are displayed.
     <p align="center">
       <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Data_Format_Raw.PNG"/>
       </p>
  
-   a. The top plot, Channel 0 Voltage, shows the raw voltage from the accelerometer as measured on channel 0 of the AD7124. Y-axis is Voltage and X-axis is sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   a. The first plot, Channel 0 Voltage, shows the raw voltage from the accelerometer as measured on channel 0 of the AD7124. Y-axis is Voltage and X-axis is sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_0_Voltage.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_0_Voltage.JPG"/>
       </p>
  
    b. The second plot, Channel 4 Voltage, shows the raw voltage from the temperature probe as measured on channel 4 of the AD7124. The Y-axis is Voltage and X-axis corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_4_Voltage.JPG"/>
       </p>
 
-   c. The third plot, Channel 6 Voltage, shows the raw voltage from the pressure sensor as measured on channel 6 of the AD7124. The Y-axis is Voltage and X-axis corresponds to sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
+   c. The third plot, Channel 6 Voltage, shows the raw voltage from the pressure sensor as measured on channel 6 of the AD7124. The Y-axis is Voltage and the X-axis corresponds to the sample number. The annotation to the right of the plot shows the maximum, mean, and minimum values for the data currently displayed by the plot as well as the last value received. The value of any point on the plot can also be seen by hovering over the desired point.
    <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_6_Voltage.PNG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Channel_6_Voltage.JPG"/>
       </p>
-
+ 
 
 4. When you are finished with the demo just click the Stop Demo button and close out the GUI by clicking the 'X' in the top right corner.
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Stop_demo.JPG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/stop_demo.JPG"/>
       </p>
-
-
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
 ### [Next- FAE Demo Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Theory-of-Operation)
