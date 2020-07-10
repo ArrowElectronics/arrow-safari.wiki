@@ -3,7 +3,8 @@ In order to demonstrate some of the capabilities of the Safari board an applicat
 Here are instructions on where to obtain the hardware and software, how to connect the hardware, install the software and run the demonstration.
 
 # Table of Contents
-1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
+1. [Demo Block Diagram](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo/#Demo-Block-Diagram)
+2. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
