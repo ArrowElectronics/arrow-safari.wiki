@@ -3,7 +3,7 @@
 3. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block1.JPG"/>
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block.JPG"/>
    </p>
 
 ## Description of data flow-
