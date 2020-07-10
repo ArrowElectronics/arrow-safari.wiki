@@ -13,7 +13,7 @@ Here are instructions on where to obtain the hardware and software, how to conne
 7. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
 8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
 
-## Demo Block Diagream
+## Demo Block Diagram
 <p align="center">
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block.JPG"
    </p>
