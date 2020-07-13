@@ -7,8 +7,8 @@
 ### Boards-
 1. Arrow Safari multi-sensor input 96Boards mezzanine card
 2. Novtech Meerkat 96Board
-3. NXP 'Kinetis' MCU board
-4. NXP motor driver board
+3. NXP Kinetis FRDM-KV31F MCU board
+4. NXP FRDM-MC-LVMTR motor driver board
 5. SparkFun FT-231X UART-to-USB board
 ### Sensors-
 6. Analog Devices ADXL203EB accelerometer eval board
