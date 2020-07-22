@@ -14,7 +14,7 @@ Here are instructions on where to obtain the hardware and software, how to conne
 
 ## Demo Block Diagram
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari_Demo_Block.JPG"
+   <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari%20Demonstration%20Kit%20Block%20Diagram.png"
    </p>
 
 
