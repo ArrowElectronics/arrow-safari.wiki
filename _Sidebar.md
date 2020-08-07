@@ -8,6 +8,8 @@
 * [Schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_schematics_all.pdf)
 * [Bill of Materials](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_BOM.xlsx)
 
+### [Safari Jupyter Notebooks](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Jupyter-Notebooks)
+1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/ )
 ### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
