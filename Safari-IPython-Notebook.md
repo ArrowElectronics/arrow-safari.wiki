@@ -8,7 +8,7 @@
 1. [Obtain this repository](#obtain-this-repository)
 2. [Install Anaconda 3](#installing-anaconda)
 3. [Import Safari environment into Anaconda](#importing-safari-environment)
-4. [Start Jupyter notebooks using Safari environment](start-jupyter-notebooks-using-safari-environment)
+4. [Start Jupyter notebook using Safari environment](start-jupyter-notebook)
 5. [Run the IPython notebook](run-the-ipython-notebook)
 
 # Obtain This Repository
@@ -42,7 +42,7 @@
 4. Jupyter will launch a web browser and allow you to run IPython notebooks
 ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jupyter_running.png)
 
-# Running the Notebook
+# Run the IPython Notebook
 1. With Jupyter Notebook running, navigate to the location of Safari_IPython.ipynb, which was downloaded/cloned with this repository.
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
