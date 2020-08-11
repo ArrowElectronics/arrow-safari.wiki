@@ -35,7 +35,7 @@ You can [download](https://github.com/ArrowElectronics/arrow-safari/archive/mast
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
 ![Anaconda Home](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png)
-2. Ensure the **Applications on** dropwodwn menu is set to **Safari**
+2. Ensure the **Applications on** dropdown menu is set to **Safari**
 ![Applications On](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png)
 3. Find the Jupyter Notebook application and select **Launch**
 ![Jupyter Launch](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png)
