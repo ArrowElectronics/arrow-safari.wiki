@@ -5,11 +5,11 @@
 4. Git (optional)
 
 # Installation Overview
-1. Obtain this repository
-2. Install Anaconda 3
-3. Import Safari environment into Anaconda
-4. Start Jupyter notebooks using Safari environment
-5. Run the IPython notebook
+1. [Obtain this repository](#obtain-this-repository)
+2. [Install Anaconda 3](#install-anaconda-3)
+3. [Import Safari environment into Anaconda](import-safari-environment-into-anaconda)
+4. [Start Jupyter notebooks using Safari environment](start-jupyter-notebooks-using-safari-environment)
+5. [Run the IPython notebook](run-the-ipython-notebook)
 
 # Obtain This Repository
 [Download](https://github.com/ArrowElectronics/arrow-safari/archive/master.zip) and extract this repository or if you have Git installed, you can clone it to your local machine. Place in your C:\Users\username\ directory or lower. To clone it using Git, open Git, cd to this directory and enter the following command
@@ -47,6 +47,6 @@
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
-If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
+Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
 3. You are now ready to run the Safari application
 ![Notebook Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_notebook_running.png)
