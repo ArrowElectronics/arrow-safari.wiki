@@ -6,8 +6,8 @@
 
 # Installation Overview
 1. [Obtain this repository](#obtain-this-repository)
-2. [Install Anaconda 3](#install-anaconda-3)
-3. [Import Safari environment into Anaconda](import-safari-environment-into-anaconda)
+2. [Install Anaconda 3](#installing-anaconda)
+3. [Import Safari environment into Anaconda](#importing-safari-environment)
 4. [Start Jupyter notebooks using Safari environment](start-jupyter-notebooks-using-safari-environment)
 5. [Run the IPython notebook](run-the-ipython-notebook)
 
