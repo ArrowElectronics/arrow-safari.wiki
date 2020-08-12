@@ -49,4 +49,4 @@
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
 Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
 3. You are now ready to run the Safari application
-![Notebook Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_notebook_running.png)
+![Notebook Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_notebook_running.PNG)
