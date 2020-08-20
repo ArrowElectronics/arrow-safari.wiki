@@ -44,6 +44,7 @@
 
 # Open the IPython Notebook
 1. With Jupyter Notebook running, navigate to the location of Safari_IPython.ipynb, which was downloaded/cloned with this repository.
+
 ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/ipynb_file.JPG)
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
