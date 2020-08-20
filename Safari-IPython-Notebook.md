@@ -43,12 +43,11 @@
 ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
 
 # Open the IPython Notebook
-1. With Jupyter Notebook running, navigate to the location of Safari_IPython.ipynb, which was downloaded/cloned with this repository.
-
-![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/ipynb_file.JPG)
+1. With Jupyter Notebook running, click on 'arrow-safari-master' to navigate to the location of Safari_IPython.ipynb.
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
 Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
+
 3. Follow the instructions contained in the notebook to download the image and flash the SD card, setup the hardware and run the plotting program.
 ![Notebook Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_notebook_running.PNG)
