@@ -9,7 +9,7 @@
 2. [Install Anaconda 3](#installing-anaconda)
 3. [Import Safari environment into Anaconda](#importing-safari-environment)
 4. [Start Jupyter notebook using Safari environment](#start-jupyter-notebook)
-5. [Run the IPython notebook](#run-the-ipython-notebook)
+5. [Open the IPython notebook](#open-the-ipython-notebook)
 
 # Obtain This Repository
 [Download](https://github.com/ArrowElectronics/arrow-safari/archive/master.zip) and extract this repository or if you have Git installed, you can clone it to your local machine. Place in your C:\Users\username\ directory or lower. To clone it using Git, open Git, cd to this directory and enter the following command
