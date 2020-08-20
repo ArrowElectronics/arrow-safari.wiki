@@ -28,7 +28,7 @@
 3. Name your environment **Safari**
 4. Set the Specification File as **safari_env.yaml** that was downloaded/cloned with this repository
 ![Import Filled](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png)
-5. Select **Import**
+5. Select **Import**. Note: This takes a few minutes- be patient!
 6. Once the import is complete, you will see a new environment named **Safari** in the list of available environments
 ![Import Complete](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png)
 
