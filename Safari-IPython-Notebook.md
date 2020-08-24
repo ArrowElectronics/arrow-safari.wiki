@@ -20,17 +20,28 @@
     - Leave all settings as the default
 2. Launch Anaconda Navigator
 
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+
 # Importing Safari Environment
 1. In Anaconda Navigator, select the **Environments** tab
 ![Anaconda Navigator Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_navigator.png)
 2. Select **Import**
+
 ![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png)
+
 3. Name your environment **Safari**
+
 4. Set the Specification File as **safari_env.yaml** that was downloaded/cloned with this repository
+
 ![Import Filled](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png)
+
 5. Select **Import**. Note: This takes a few minutes- be patient!
+
 6. Once the import is complete, you will see a new environment named **Safari** in the list of available environments
+
 ![Import Complete](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png)
+
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
@@ -42,6 +53,8 @@
 4. Jupyter will launch a web browser and allow you to run IPython notebooks
 ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
 
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+
 # Open the IPython Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari-master' to navigate to the location of Safari_IPython.ipynb.
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
@@ -51,3 +64,5 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 
 3. Follow the instructions contained in the notebook to download the image and flash the SD card, setup the hardware and run the plotting program.
 ![Notebook Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_notebook_running.PNG)
+
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
