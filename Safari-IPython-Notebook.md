@@ -1,3 +1,5 @@
+### Description: Using Jupyter Notebooks you can pull up plots for the various sensors connected to the inputs of the Safari board.
+#### Note: This requires a different image to be placed onto the SD card than is used to run the standalone GUI. Instructions are below.
 # Prerequisites
 1. Windows 10 PC
 2. Meerkat 96Board
