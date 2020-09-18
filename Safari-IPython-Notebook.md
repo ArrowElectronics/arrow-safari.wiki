@@ -28,57 +28,57 @@
 # Installing Anaconda
 1. Download and install [Anaconda](https://www.anaconda.com/products/individual)
     - Leave all settings as the default
+
 2. Launch Anaconda Navigator
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
 # Importing Safari Environment
 1. In Anaconda Navigator, select the **Environments** tab
-![Anaconda Navigator Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_navigator.png)
-2. Select **Import**
+    
+    ![Anaconda Navigator Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_navigator.png)
 
-![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png)
+2. Select **Import**
+    
+    ![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png)
 
 3. Name your environment **Safari**
 
 4. Set the Specification File as **safari_env.yaml** that was downloaded/cloned with this repository
 
-![Import Filled](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png)
+    ![Import Filled](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png)
 
 5. Select **Import**. Note: This takes a few minutes- be patient!
 
 6. Once the import is complete, you will see a new environment named **Safari** in the list of available environments
 
-![Import Complete](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png)
+    ![Import Complete](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png)
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
-![Anaconda Home](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png)
+
+    ![Anaconda Home](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png)
 
 2. Ensure the **Applications on** dropdown menu is set to **Safari**
-![Applications On](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png)
+
+    ![Applications On](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png)
 
 3. Find the Jupyter Notebook application and select **Launch**
-![Jupyter Launch](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png)
+
+    ![Jupyter Launch](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png)
 
 4. Jupyter will launch a web browser and allow you to run IPython notebooks
-![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
+
+    ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
-# Running the Safari Demo Notebook
+# Running the Safari 96Boards Demo
 
 ## Introduction
 This demo is designed to demonstrate the functionality of the AD7124 using Arrow's Safari 96Board mezzanine card.
-
-## Open the IPython Notebook
-1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython.ipynb.
-2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
-    - The notebook should open in a new tab
-![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_IPython_Notebook_Select.PNG)
-Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
 
 ## Required Components:
 1. [Novtech Meerkat 96Board](https://www.arrow.com/en/products/meerkat-001-013-0202/novtech-inc)
@@ -127,6 +127,7 @@ Assemble Safari board on top of Meerkat board using the mating low-speed connect
 ## Power Test
 Before connecting anything to the inputs it is a good idea to test the power to both the Meerkat and Safari boards first.
 1. Plug AC-to-DC power supply into AC wall outlet and insert barrel jack into receptacle on the Meerkat board.
+
 2. Check that all 4 LEDs on the Safari- red, blue, yellow, green- are on. These LEDs correspond to the following power supplies:
        Red: 5VDC output from Meerkat
        Blue: 1.8VDC output from Meerkat
@@ -190,29 +191,15 @@ On your PC running Windows 10 open up Device Manager. Look under 'Ports' and mak
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG" alt="Device Manager Ports"/>
 
-### 5. Run The Cells Below
-Run the cells below in sequence from top to bottom. Upon running the cell which initializes the required classes, a control widget and a pop-up containing data plots will appear.
+## Open the IPython Notebook
+1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython.ipynb.
 
-<span style='color:red'><strong>Please note that there are multiple programs contained in this notebook. There is a Stop Sign located at the end of each program where you should stop for the given program.</strong></span>
+2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
+    - The notebook should open in a new tab
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_IPython_Notebook_Select.PNG)
+Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
 
-To execute a cell:
-1. Select the cell you wish to run by clicking the white space surrounding it. A blue border will appear around the cell.
-
-    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jupyter_cell_selected.PNG" alt="Jupyter Cell Selected"/>
-
-2. Click the <strong>Run</strong> button at the top of the notebook to run the selected cell. Alternatively, you can use the CTRL+Enter keyboard combination to run the selected cell.
-    - You can run the cells with markdown code in them, they have no effect on the program
-    
-3. After the cell has been run, a number indicating the current execution step will be inserted between the brackets on the left side of the cell.
-
-    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jupyter_cell_executed.PNG" alt="Jupyter Cell Executed"/>
-    
-    - Occasionally, after running the cell an asterisk may appear instead of a number, this indicates the cell is busy. Simply run the cell again to force/continue code execution.
-
-    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/jupyter_cell_busy.PNG" alt="Jupyter Cell Busy"/>
-
-
-If you make a mistake or run into problems, click <strong>Kernel -> Restart & Clear Output</strong> in the toolbar at the top of the page and start again. This clears the kernel of any variables or functions that may have been created in the previous program.
+3. Follow the instructions inside the notebook.
 
 <hr style="height:1px">
 
@@ -222,6 +209,7 @@ If you make a mistake or run into problems, click <strong>Kernel -> Restart & Cl
 
 ## Open the IPython Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Modifying_Registers.ipynb.
+
 2. Click the filename **Safari_IPython_Modifying_Registers.ipynb** to launch the notebook.
     - The notebook should open in a new tab
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_Modify_Register_Notebook_Select.PNG)
@@ -229,12 +217,15 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 
 3. Follow the instructions inside the notebook.
 
+<hr style="height:1px">
+
 # Running Test Mode
 
 #### If you would like to run the test mode, which enables all of the channels, follow the steps below
 
 ## Open the IPython Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Test_Mode.ipynb.
+
 2. Click the filename **Safari_IPython_Test_Mode.ipynb** to launch the notebook.
     - The notebook should open in a new tab
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_Test_Mode_Notebook_Select.PNG)
