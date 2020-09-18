@@ -1,6 +1,6 @@
 <p float="left">
-  <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/arrow_logo.jpg" alt="Arrow Logo" width="400" height="200"/>
-  <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/adi_logo.png" alt="ADI Logo" width="400" height="200" align="right"/>
+  <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/arrow_logo.jpg" alt="Arrow Logo" width="200" height="100"/>
+  <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/adi_logo.png" alt="ADI Logo" width="200" height="100" align="right"/>
 </p>
 
 <hr style="height:5px; text-align:bottom">
