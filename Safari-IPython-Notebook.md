@@ -56,26 +56,29 @@
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
 ![Anaconda Home](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png)
+
 2. Ensure the **Applications on** dropdown menu is set to **Safari**
 ![Applications On](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png)
+
 3. Find the Jupyter Notebook application and select **Launch**
 ![Jupyter Launch](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png)
+
 4. Jupyter will launch a web browser and allow you to run IPython notebooks
 ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
-# Open the IPython Notebook
+# Running the Safari Demo Notebook
+
+## Introduction
+This demo is designed to demonstrate the functionality of the AD7124 using Arrow's Safari 96Board mezzanine card.
+
+## Open the IPython Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari-master' to navigate to the location of Safari_IPython.ipynb.
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
 Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
-
-# Running the Safari 96Boards Demo Notebook
-
-## Introduction
-This demo is designed to demonstrate the functionality of the AD7124 using Arrow's Safari 96Board mezzanine card.
 
 ## Required Components:
 1. [Novtech Meerkat 96Board](https://www.arrow.com/en/products/meerkat-001-013-0202/novtech-inc)
@@ -212,5 +215,35 @@ To execute a cell:
 If you make a mistake or run into problems, click <strong>Kernel -> Restart & Clear Output</strong> in the toolbar at the top of the page and start again. This clears the kernel of any variables or functions that may have been created in the previous program.
 
 <hr style="height:1px">
+
+# Modifying the AD7124 On-Chip Registers
+
+#### If you would like to modify the functionality of the AD7124, follow the below steps
+
+## Open the IPython Notebook
+1. With Jupyter Notebook running, click on 'arrow-safari-master' to navigate to the location of Safari_IPython_Modifying_Registers.ipynb.
+2. Click the filename **Safari_IPython_Modifying_Registers.ipynb** to launch the notebook.
+    - The notebook should open in a new tab
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
+Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
+
+1.Restart the kernel and clear the output by clicking <strong>Kernel -> Restart & Clear Output</strong> in the toolbar at the top of the page. This clears the kernel of any variables or functions that may have been created in the previous program.
+
+2.Create a copy of the ad7124_default_config.py file and name it 'ad7124_custom_config.py'. This newly created file will be used for all of the custom modification you would like to make.
+
+# Running Test Mode
+
+#### If you would like to run the test mode, which enables all of the channels, follow the steps below
+
+## Open the IPython Notebook
+1. With Jupyter Notebook running, click on 'arrow-safari-master' to navigate to the location of Safari_IPython_Test_Mode.ipynb.
+2. Click the filename **Safari_IPython_Modifying_Registers_Test_Mode.ipynb** to launch the notebook.
+    - The notebook should open in a new tab
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_directory.png)
+Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
+
+1.Restart the kernel and clear the output by clicking <strong>Kernel -> Restart & Clear Output</strong> in the toolbar at the top of the page. This clears the kernel of any variables or functions that may have been created in the previous program.
+
+2.First we need to import the Serial and Data modules required for the demo. We will also set the Matplotlib backend to provide a pop-up window for our data plots
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
