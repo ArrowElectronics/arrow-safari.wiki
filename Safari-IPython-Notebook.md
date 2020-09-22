@@ -14,7 +14,7 @@
 4. Git (optional)
 
 # Installation Overview
-* Note: These first 3 steps are for initial installation only. Once you have Anaconda installed, open Anaconda Navigator and skip to step #4.
+* Note: These first 3 steps are for initial installation only. If Anaconda is already installed, step #2 may be skipped. If the Safari environment has already been imported into Anaconda, step #3 may be skipped also.
 1. [Obtain this repository](#obtain-this-repository)
 2. [Install Anaconda 3](#installing-anaconda)
 3. [Import Safari environment into Anaconda](#importing-safari-environment)
