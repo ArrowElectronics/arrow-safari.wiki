@@ -41,9 +41,8 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 2. Select **Import**
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png" alt="Import Select" height="600" width="600"/>
 
-3. Name your environment **Safari**
-
-4. Set the Specification File as **safari_env.yaml** that was downloaded/cloned with this repository
+3. In the window that opens name your environment **Safari** as shown in the picture below. 
+4. Click on the folder icon and navigate to C:\Users\username\arrow_demos\arrow-safari-master. Set the Specification File as **safari_env.yaml**.
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png" alt="Import Filled"/>
 
@@ -68,7 +67,11 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png" alt="Jupyter Launch" height="600" width="600"/>
 
-4. Jupyter will launch a web browser and allow you to run IPython notebooks
+4. Select your preferred browser
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/browser_selection.png
+" alt="Browser selection" />
+
+5. Jupyter will launch a web browser and allow you to run IPython notebooks
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG" alt="Jupyter Running" height="600" width="600"/>
 
@@ -96,7 +99,7 @@ This demo is designed to demonstrate the functionality of the AD7124 using Arrow
 For the Safari kit the Meerkat board requires an 8GB microSD card with the necessary software downloaded (flashed) onto it. Here are the instructions for doing this.
 
 1. Obtain 8GB or larger microSD card
-2. Download the image 'safari_v2.img.bz2'
+2. Locate the image 'safari_v2.img.bz2'. It is in your arrow-safari-master folder.
 3. Extract image using winzip, 7zip, etc. File name will now be 'safari_v2.img'
 4. Format microSD card to 'FAT32' using 'SD Card Formatter' or another program
 5. Using balenaEtcher or similar software transfer image from your PC to the memory card
