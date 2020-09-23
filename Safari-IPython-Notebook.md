@@ -104,6 +104,8 @@ For the Safari kit the Meerkat board requires an 8GB microSD card with the neces
 4. Format microSD card to 'FAT32' using [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) or another program
 5. Using [balenaEtcher](https://www.balena.io/etcher/), [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) or similar software transfer image from your PC to the memory card
 
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+
 ## Board Preparation
 ### 1. Insert Memory Card
 Insert microSD card containing Linux OS and Safari demo into Meerkat.
@@ -126,6 +128,9 @@ Assemble Safari board on top of Meerkat board using the mating low-speed connect
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg" alt="Safari Kit Assembled" width="600" height="500"/>
 
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+
+
 ## Power Test
 Before connecting anything to the inputs it is a good idea to test the power to both the Meerkat and Safari boards first.
 1. Plug AC-to-DC power supply into AC wall outlet and insert barrel jack into receptacle on the Meerkat board.
@@ -141,6 +146,8 @@ Before connecting anything to the inputs it is a good idea to test the power to 
 3. Check LEDs
        (a) If these are all lit up, we are ready to go to the next step which is connecting the sensors. Remove power to the Meerkat board before proceeding to this step.
        (b) If the LEDs are not all lit up, there is a problem with a power supply. Using a multimeter and the schematics, troubleshoot and identify the problem and fix before proceeding.
+
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
 ## Safari Sensor Connections
 The demo software allows you to connect the Analog Devices ADXL203EB accelerometer eval board, Adafruit 3290 RTD temperature probe and Sensirion SDP816-125PA differential pressure sensor and view the outputs.
