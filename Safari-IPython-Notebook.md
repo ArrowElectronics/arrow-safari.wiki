@@ -40,7 +40,7 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 
 2. Select **Import**
     
-    ![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png)
+    ![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png =200x200)
 
 3. Name your environment **Safari**
 
