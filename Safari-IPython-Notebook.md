@@ -36,42 +36,41 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 # Importing Safari Environment
 1. In Anaconda Navigator, select the **Environments** tab
     
-    ![Anaconda Navigator Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_navigator.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_navigator.png" alt="Anaconda Import" height="600" width="600"/>
 
 2. Select **Import**
-    
-    ![Import Environment](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png =200x200)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png" alt="Import Select" height="600" width="600"/>
 
 3. Name your environment **Safari**
 
 4. Set the Specification File as **safari_env.yaml** that was downloaded/cloned with this repository
 
-    ![Import Filled](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png" alt="Import Filled"/>
 
 5. Select **Import**. Note: This takes a few minutes- be patient!
 
 6. Once the import is complete, you will see a new environment named **Safari** in the list of available environments
 
-    ![Import Complete](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png" alt="Safari Imported" height="600" width="600"/>
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
 
-    ![Anaconda Home](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home.png" alt="Safari Home" height="600" width="600"/>
 
 2. Ensure the **Applications on** dropdown menu is set to **Safari**
 
-    ![Applications On](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_home_apps.png" alt="Home Apps" height="600" width="600"/>
 
 3. Find the Jupyter Notebook application and select **Launch**
 
-    ![Jupyter Launch](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_safari_jupyter_launch.png" alt="Jupyter Launch" height="600" width="600"/>
 
 4. Jupyter will launch a web browser and allow you to run IPython notebooks
 
-    ![Jupyter Running](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG)
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG" alt="Jupyter Running" height="600" width="600"/>
 
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
 
