@@ -43,7 +43,9 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/anaconda_environments.png" alt="Import Select" height="600" width="600"/>
 
 3. In the window that opens name your environment **Safari** as shown in the picture below. 
-4. Click on the folder icon and navigate to C:\Users\username\arrow_demos\arrow-safari-master. Set the Specification File as **safari_env.yaml**.
+4. Click on the folder icon and navigate to C:\Users\username\arrow_demos\arrow-safari-master\safari_env.yaml.
+
+    <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import.png" alt="Import"/>
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_import_filled.png" alt="Import Filled"/>
 
