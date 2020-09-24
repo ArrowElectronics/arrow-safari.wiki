@@ -53,7 +53,7 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/safari_env_imported.png" alt="Safari Imported" height="600" width="600"/>
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 # Start Jupyter Notebook
 1. After the Safari environment has been imported, Select the **Home** tab
