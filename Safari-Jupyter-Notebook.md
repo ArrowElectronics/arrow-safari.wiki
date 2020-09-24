@@ -5,7 +5,7 @@
 
 <hr style="height:5px; text-align:bottom">
 
-### Description: Using Jupyter Notebooks you can pull up plots for the various sensors connected to the inputs of the Safari board.
+### Description: Using Jupyter Notebook you can pull up plots for the various sensors connected to the inputs of the Safari board.
 ### 
 #### Note: This requires a different image to be placed onto the SD card than is used to run the standalone GUI. Instructions for this are contained in the section [Flashing the SD Card](#flashing-the-sd-card) below.
 # Prerequisites
@@ -19,8 +19,8 @@
 1. [Obtain this repository](#obtain-this-repository)
 2. [Install Anaconda 3](#installing-anaconda)
 3. [Import Safari environment into Anaconda](#importing-safari-environment)
-4. [Start Jupyter notebook using Safari environment](#start-jupyter-notebook)
-5. [Open the IPython notebook](#open-the-ipython-notebook)
+4. [Start Jupyter notebook with the Safari environment](#start-jupyter-notebook)
+5. [Open the Notebook](#open-the-notebook)
 
 # Obtain This Repository
 Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.com/ArrowElectronics/arrow-safari/archive/master.zip) and extract this repository to the newly created directory or if you have Git installed, you can clone it to your local machine. To clone it using Git, open Git, cd to this directory and enter the following command
@@ -32,7 +32,7 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
 
 2. Launch Anaconda Navigator
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 # Importing Safari Environment
 1. In Anaconda Navigator, select the **Environments** tab
@@ -72,11 +72,11 @@ Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/browser_selection.png
 " alt="Browser selection" />
 
-5. Jupyter will launch a web browser and allow you to run IPython notebooks
+5. Jupyter will launch a web browser and allow you to run the Notebook
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG" alt="Jupyter Running" height="600" width="600"/>
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 # Running the Safari 96Boards Demo
 
@@ -105,7 +105,7 @@ For the Safari kit the Meerkat board requires an 8GB microSD card with the neces
 4. Format microSD card to 'FAT32' using [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) or another program
 5. Using [balenaEtcher](https://www.balena.io/etcher/), [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) or similar software transfer image from your PC to the memory card
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 ## Board Preparation
 ### 1. Insert Memory Card
@@ -129,7 +129,7 @@ Assemble Safari board on top of Meerkat board using the mating low-speed connect
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Safari-Kit-Assembled.jpg" alt="Safari Kit Assembled" width="600" height="500"/>
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 
 ## Power Test
@@ -148,7 +148,7 @@ Before connecting anything to the inputs it is a good idea to test the power to 
        (a) If these are all lit up, we are ready to go to the next step which is connecting the sensors. Remove power to the Meerkat board before proceeding to this step.
        (b) If the LEDs are not all lit up, there is a problem with a power supply. Using a multimeter and the schematics, troubleshoot and identify the problem and fix before proceeding.
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
 ## Safari Sensor Connections
 The demo software allows you to connect the Analog Devices ADXL203EB accelerometer eval board, Adafruit 3290 RTD temperature probe and Sensirion SDP816-125PA differential pressure sensor and view the outputs.
@@ -201,7 +201,7 @@ On your PC running Windows 10 open up Device Manager. Look under 'Ports' and mak
 
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG" alt="Device Manager Ports"/>
 
-## Open the IPython Notebook
+## Open the Jupyter Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython.ipynb.
 
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
@@ -217,7 +217,7 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 
 #### If you would like to modify the functionality of the AD7124, follow the below steps
 
-## Open the IPython Notebook
+## Open the Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Modifying_Registers.ipynb.
 
 2. Click the filename **Safari_IPython_Modifying_Registers.ipynb** to launch the notebook.
@@ -233,7 +233,7 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 
 #### If you would like to run the test mode, which enables all of the channels, follow the steps below
 
-## Open the IPython Notebook
+## Open the Jupyter Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Test_Mode.ipynb.
 
 2. Click the filename **Safari_IPython_Test_Mode.ipynb** to launch the notebook.
@@ -243,4 +243,4 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 
 3. Follow the instructions inside the notebook.
 
-### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-IPython-Notebook)
+### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
