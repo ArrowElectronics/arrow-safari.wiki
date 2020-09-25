@@ -103,7 +103,7 @@ For the Safari kit the Meerkat board requires an 8GB microSD card with the neces
 
 1. Obtain 8GB or larger microSD card
 2. Locate the image 'safari_jupyter.img.bz2'. It is in your arrow-safari-master folder.
-3. Extract image using winzip, 7zip, etc. File name will now be 'safari_v2.img'
+3. Extract image using winzip, 7zip, etc. File name will now be 'safari_jupyter.img'
 4. Format microSD card to 'FAT32' using [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) or another program
 5. Using [balenaEtcher](https://www.balena.io/etcher/), [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) or similar software transfer image from your PC to the memory card
 
