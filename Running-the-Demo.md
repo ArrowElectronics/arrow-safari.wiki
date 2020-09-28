@@ -1,4 +1,4 @@
-### This section describes how to run the Safari demo software. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
+### This section describes how to run the Safari demo using the executable program running on a PC. If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 1. [Initial Setup](#initial-setup)
 2. [Making the Connection](#making-the-connection)
