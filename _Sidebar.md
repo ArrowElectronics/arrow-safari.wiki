@@ -10,7 +10,7 @@
 
 ### [Safari Jupyter Notebook](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
 
-### [Safari Customer Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
+### [Safari PC Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Arrow-Safari-Customer-Demo)
 1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
