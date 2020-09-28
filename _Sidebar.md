@@ -15,7 +15,6 @@
 4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
 5. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
 6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-Demo-in-Jupyter-Notebook)
-Extras:
 7. [Modifying the AD7124 Register Settings](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-the-AD7124-Registers)
 8. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation) <br>
 
