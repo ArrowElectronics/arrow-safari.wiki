@@ -1,5 +1,3 @@
-# Modifying the AD7124 On-Chip Registers
-
 #### If you would like to modify the functionality of the AD7124, follow the below steps
 
 ## Open the Notebook
