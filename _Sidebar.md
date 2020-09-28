@@ -22,7 +22,7 @@
 1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
-4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
+4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test-PC-Demo)
 5. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
 6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
 7. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation) <br>
