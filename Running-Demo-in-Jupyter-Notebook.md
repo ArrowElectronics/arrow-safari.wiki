@@ -17,7 +17,8 @@ On your PC running Windows 10 open up Device Manager. Look under 'Ports' and mak
 ![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_IPython_Notebook_Select.PNG)
 Note: If you are unable to locate the files you downloaded/cloned earlier please follow the instructions [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) to change the starting directory of Jupyter.
 
-3. Follow the instructions inside the notebook.
+## 4. Run the program
+ Follow the instructions inside the notebook to plot the sensor data.
 
 <hr style="height:1px">
 
