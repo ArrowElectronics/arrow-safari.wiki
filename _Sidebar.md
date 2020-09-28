@@ -9,7 +9,7 @@
 * [Bill of Materials](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_BOM.xlsx)
 
 ### [Safari Jupyter Notebook](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
-1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook/Software-Installation)
+1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook#Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Test-Mode-in-Jupyter-Notebook)
