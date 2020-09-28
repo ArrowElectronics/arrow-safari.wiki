@@ -23,4 +23,4 @@ Green: 1.8VDC supply 'IOVDD' on Safari board
 3b. If the LEDs are not all lit up, there is a problem with a power supply. Using a multimeter and the [schematics](https://github.com/ArrowElectronics/arrow-safari/blob/master/Safari_v2_schematics_all.pdf), troubleshoot and identify the problem and fix before proceeding.
 
 ### [Input Test- Jupyter Notebook Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Test-Mode-in-Jupyter-Notebook)
-### [Input Test- PC Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
+### [Input Test- PC Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test-PC-Demo)
