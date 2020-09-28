@@ -25,5 +25,5 @@ This is a little tricky. Using 22-26 gauge insulated wire, cut small pieces and 
 3. Connect wire from VDD on sensor (pin 2) to AVDD on board
 4. Connect wire from AOUT on sensor (pin 4) to IN6 on board
 
-### [To Run the Jupyter Notebook Demo click here](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-Demo-in-Jupyter-Notebook)
-### [To Run the PC-based Demo click here](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
+### To Run the Jupyter Notebook Demo click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-Demo-in-Jupyter-Notebook)
+### To Run the PC-based Demo click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
