@@ -10,16 +10,14 @@
 #### Note: This requires a different image to be placed onto the SD card than is used to run the standalone GUI. Instructions for this are contained in the section [Flashing the SD Card](#flashing-the-sd-card) below.
 
 # Table of Contents
-1. [Prerequisites](#prerequisites)
-2. [Software Installation](#Software-Installation)
+1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook/Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
-4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
+4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Test-Mode-in-Jupyter-Notebook)
 5. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
-6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
-7. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
-8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
-
+6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-Demo-in-Jupyter-Notebook)
+7. [Modifying the AD7124 Register Settings](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-the-AD7124-Registers)
+8. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation) <br>
 
 # Prerequisites
 1. Windows 10 PC
