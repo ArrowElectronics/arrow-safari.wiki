@@ -11,7 +11,7 @@
 
 # Table of Contents
 1. [Prerequisites](#prerequisites)
-2. [Software Installation](Software-Installation)
+2. [Software Installation](#Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
