@@ -10,7 +10,7 @@
 #### Note: This requires a different image to be placed onto the SD card than is used to run the standalone GUI. Instructions for this are contained in the section [Flashing the SD Card](#flashing-the-sd-card) below.
 
 # Table of Contents
-1. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook/Software-Installation)
+1. [Software Installation](#Software-Installation)
 2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
 4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Test-Mode-in-Jupyter-Notebook)
