@@ -36,6 +36,10 @@
 5. [Open the Notebook](#open-the-notebook)
 
 # Obtain This Repository
+The repository includes all of the files required to run the plotting application using Jupyter Notebooks, including the image containing the Linux OS and programs which will need to be transferred to the SD card.
+
+Directions:
+
 Create the directory `C:\Users\username\arrow_demos`. [Download](https://github.com/ArrowElectronics/arrow-safari/archive/master.zip) and extract this repository to the newly created directory or if you have Git installed, you can clone it to your local machine. To clone it using Git, open Git, cd to this directory and enter the following command
 <br>`git clone https://github.com/ArrowElectronics/arrow-safari.git` 
 
