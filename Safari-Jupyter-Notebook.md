@@ -8,13 +8,26 @@
 ### Description: Using Jupyter Notebook you can pull up plots for the various sensors connected to the inputs of the Safari board.
 ### 
 #### Note: This requires a different image to be placed onto the SD card than is used to run the standalone GUI. Instructions for this are contained in the section [Flashing the SD Card](#flashing-the-sd-card) below.
+
+# Table of Contents
+1. [Prerequisites](#prerequisites)
+2. [Software Installation](https://github.com/ArrowElectronics/arrow-safari/wiki/Demo-Software-Installation)
+2. [Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
+3. [Power Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Power-Test)
+4. [Input Test](https://github.com/ArrowElectronics/arrow-safari/wiki/Input-Test)
+5. [Connect Sensors](https://github.com/ArrowElectronics/arrow-safari/wiki/Connect-Sensors)
+6. [Running the Demo](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-Demo)
+7. [Theory of Operation](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Theory-of-Operation)
+8. [Appendix](https://github.com/ArrowElectronics/arrow-safari/wiki/Appendix) <br>
+
+
 # Prerequisites
 1. Windows 10 PC
 2. Meerkat 96Board
 3. Safari 96Board Mezzanine Card
 4. Git (optional)
 
-# Installation Overview
+# Software Installation
 * Note: These first 3 steps are for initial installation only. If Anaconda is already installed, step #2 may be skipped. If the Safari environment has already been imported into Anaconda, step #3 may be skipped also.
 1. [Obtain this repository](#obtain-this-repository)
 2. [Install Anaconda 3](#installing-anaconda)
