@@ -10,7 +10,11 @@ On your PC running Windows 10 open up Device Manager. Look under 'Ports' and mak
 <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Device_Mgr_Ports.JPG" alt="Device Manager Ports"/>
 
 ## 3. Open the Jupyter Notebook
-1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython.ipynb.
+1. With Jupyter Notebook running, click on 'arrow-demos' then 'arrow-safari-master' to navigate to the location of Safari_IPython.ipynb.
+
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/arrow_demos_link.JPG)
+
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/arrow_safari_master_link.JPG)
 
 2. Click the filename **Safari_IPython.ipynb** to launch the notebook.
     - The notebook should open in a new tab
