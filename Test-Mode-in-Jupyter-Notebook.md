@@ -2,6 +2,7 @@
 
 ## Open the Jupyter Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Test_Mode.ipynb.
+![Notebook Select](https://github.com/ArrowElectronics/arrow-safari/blob/master/images/arrow_demos_link.JPG)
 
 2. Click the filename **Safari_IPython_Test_Mode.ipynb** to launch the notebook.
     - The notebook should open in a new tab
