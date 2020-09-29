@@ -2,7 +2,7 @@
 
 Note: This step is optional. Care must be taken when modifying registers to make sure inputs are not stressed beyond limits and nothing is damaged. Refer to [AD7124 datasheet](https://www.analog.com/en/products/ad7124-8.html) for register settings, Electrical Characteristics/Absolute Maximums, etc.
 
-_Disclaimer: No guarantees are made for results obtained as a result of modifying register settings. User assumes all risks._
+**_Disclaimer: No guarantees are made for results obtained as a result of modifying register settings. User assumes all risks._**
 
 #### If you would like to modify these settings, for example in order to connect other sensors, follow these steps:
 
