@@ -1,4 +1,4 @@
-#### If you would like to modify the functionality of the AD7124, follow the below steps
+#### The AD7124's internal registers determine the gain, channels selected, output data rate, filters and other parameters. If you would like to modify these settings, for example in order to connect other sensors, follow these steps:
 
 ## Open the Notebook
 1. With Jupyter Notebook running, click on 'arrow-safari' to navigate to the location of Safari_IPython_Modifying_Registers.ipynb.
