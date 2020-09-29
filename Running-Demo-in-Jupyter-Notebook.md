@@ -24,3 +24,4 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 ## 4. Run the program
  Follow the instructions inside the notebook to plot the sensor data.
 
+### The AD7124's internal register setting determine the gain, channels selected, output data rate, filters and all other settings. If you would like more information on how to modify these click [here](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-the-AD7124-Registers)
