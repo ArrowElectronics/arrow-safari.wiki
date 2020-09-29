@@ -94,4 +94,5 @@ Alternatively, if you have Git installed you can clone it to your local machine 
 
     <br/><img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Jupyter_running.JPG" alt="Jupyter Running" height="600" width="600"/>
 
+### [Next-Safari Demo Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
 ### [Go to top of page](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Jupyter-Notebook)
