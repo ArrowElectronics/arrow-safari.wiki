@@ -24,3 +24,4 @@ Note: If you are unable to locate the files you downloaded/cloned earlier please
 ## 4. Run the program
  Follow the instructions inside the notebook to plot the sensor data.
 
+### [Modifying the AD7124's Registers](https://github.com/ArrowElectronics/arrow-safari/wiki/Modifying-the-AD7124-Registers)
