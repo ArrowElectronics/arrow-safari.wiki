@@ -1,4 +1,4 @@
-#### This section describes how to run the Safari demo GUI on a PC. To do so requires that the user has downloaded the executable file 'safari.exe' to their machine per these [instructions](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software). If you encounter problems please refer to the Troubleshooting section in the Appendix. 
+#### This section describes how to run the Safari demo GUI on a PC. To do so requires that the user has downloaded the executable file 'safari_desktop.exe' to their machine per these [instructions](https://github.com/ArrowElectronics/arrow-safari/wiki/FAE-Demo-Software). If you encounter problems please refer to the Troubleshooting section in the Appendix. 
 
 1. [Initial Setup](#initial-setup)
 2. [Connecting to the Demo Kit](#connecting-to-the-demo-kit)
