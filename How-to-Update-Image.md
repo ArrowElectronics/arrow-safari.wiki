@@ -1,4 +1,4 @@
-For the Safari kit the Meerkat board requires an 8GB microSD card with the necessary software downloaded (flashed) onto it. Here are the instructions for doing this:
+For the Safari kit the Meerkat board requires an 8GB microSD card with the necessary software downloaded (flashed) onto it. Here are the instructions for doing this. Note: Each of these steps can take a long time.
 
 1. Obtain 8GB microSD card
 2. Go to the [code portion](https://github.com/ArrowElectronics/arrow-safari) of this wiki and download the image '**safari_desktop.img.bz2**' to run the Customer or FAE Demos, and '**safari_jupyter.img.bz2**' if you are running the Jupyter Notebook demo.
