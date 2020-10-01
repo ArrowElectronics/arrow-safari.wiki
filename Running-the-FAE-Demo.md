@@ -34,7 +34,7 @@
    </p>
 
 ## Run the Demo
-1. Launch Safari GUI software by clicking on file 'safari.exe'. 
+1. Launch Safari GUI software by clicking on file 'safari_desktop.exe'. 
 **Note: it can take up to a minute for this to open.**
 </p>
 Note: Windows' firewall may give you an error message.If this happens, click on 'More Info':
