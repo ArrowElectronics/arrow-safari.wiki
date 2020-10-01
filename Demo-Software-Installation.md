@@ -22,6 +22,6 @@ If this happens, click on 'More Info', then 'Run anyway':
    <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/run_anyway.JPG"/>
    </p>
 
-Do this for both 'safari.exe' and 'safari_test.exe'. 
+Do this for both 'safari_desktop.exe' and 'safari_test.exe'. 
 
 ### [Next-Safari Demo Hardware Components](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Demo-Hardware)
