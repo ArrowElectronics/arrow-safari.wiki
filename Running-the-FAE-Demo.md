@@ -61,7 +61,7 @@ Then click 'Run anyway':
 4. Navigate to the Safari Data tab in the GUI
 5. Click the Start Demo button
 <p align="center">
-      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/Start_demo.JPG"/>
+      <img src="https://github.com/ArrowElectronics/arrow-safari/blob/master/images/start_demo.JPG"/>
       </p>
 
 ### [Return to Top of Page](https://github.com/ArrowElectronics/arrow-safari/wiki/Running-the-FAE-Demo)
