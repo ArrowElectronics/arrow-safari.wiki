@@ -1,3 +1,5 @@
+## 
+
 1. [Description of data flow](#description-of-data-flow)
 2. [ADC Configuration Settings](#ADC-Configuration-Settings)
 3. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
@@ -7,6 +9,13 @@
    </p>
 
 ## Description of data flow-
+The Safari Demo consists of the following:
+* 3 analog output sensors- accelerometer, temperature probe, pressure sensor.
+* Safari board
+* Meerkat board
+* UART-to-USB 
+* Linux OS and the Python programs used by Meerkat SBC board to set registers of ADC on the Safari board, obtain SPI data and convert to UART
+* GUI software running on User's PC which allows user to plot sensors' outputs
 
 1. All Sensors feed LPF which is present on each input on board prior to being input to the AD7124-8. 
 2. On the AD7124-8 each of the 8 inputs (16 single-ended) goes into a MUX where one input is selected at a time to go to the ADC. 
