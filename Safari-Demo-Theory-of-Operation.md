@@ -1,4 +1,4 @@
-## The Safari Demo consists of the following:
+### The Safari Demo consists of the following:
 * 3 analog output sensors- accelerometer, temperature probe, pressure sensor.
 * Safari board
 * Meerkat board
@@ -6,7 +6,7 @@
 * Linux OS and the Python programs used by Meerkat SBC board to set registers of ADC on the Safari board, obtain SPI data and convert to UART
 * GUI software running on User's PC which allows user to plot sensors' outputs
 
-
+### Table of Contents:
 1. [Description of data flow](#description-of-data-flow)
 2. [ADC Configuration Settings](#ADC-Configuration-Settings)
 3. [Sensor conversion formulas](#Sensor-Conversion-Formulas)
